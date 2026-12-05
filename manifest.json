@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "1.2.5",
-  "published_at": "2026-12-06T02:51:02+08:00",
-  "notes": "新增近远景视差中轴横向纠偏（行进中实时 W+A/W+D 拉回手录路线正中轴，从根源杜绝平行偏位贴边钻缝）+ 重锁/过弯闭环对正到4°以内再迈步 + 远距光球防超时擦肩",
+  "version": "1.2.6",
+  "published_at": "2026-12-06T03:14:37+08:00",
+  "notes": "v1.2.6: 修复 Tab 锁敌 20m+ 仍开火（红线中点与全连线走廊测距+收紧远程门禁+开火前双帧复核+下坡贴近不早断）；修复副本剩余时长 28:25 误判为结束倒计时导致误退上一局的问题（仅 <=04:59 且非120分钟末期+双帧确认才退出）",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "3b29b7145223d9127fc058f45bb2167cf2d39622c4e49e25422a37c57e1da310",
+      "sha256": "0a53d9695b1477473a164da1c16fd2baa63754e0de48e9a2bfc609bdd15df7b0",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3b29b7145223__base_library_08b7d3.zip",
-      "blob_path": "files/3b29b7145223__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0a53d9695b14__base_library_08b7d3.zip",
+      "blob_path": "files/0a53d9695b14__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3b29b7145223__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0a53d9695b14__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "05d6b73770efac0e3a1277af7a9db810d006cffb2a65f73eb945a941e1207855",
-      "size": 6140842,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/05d6b73770ef__app.exe",
-      "blob_path": "files/05d6b73770ef__app.exe",
+      "sha256": "5ba5570e8604a8ebf2b71faba250a840ae5c372b013c4613978befb921164e15",
+      "size": 6145554,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/5ba5570e8604__app.exe",
+      "blob_path": "files/5ba5570e8604__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/05d6b73770ef__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5ba5570e8604__app.exe"
       ]
     }
   ],
