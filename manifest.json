@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "1.2.7",
-  "published_at": "2026-12-06T04:30:31+08:00",
-  "notes": "v1.2.7: 根治原地反复转圈（VTR-RELOC 中断刷新坐标锚点+失败指数退避 25s→45s→75s；彻底禁止 ROAD-PIVOT 与 DEPTH-TURN 原地左右乒乓；限制 SLAM-ASTAR 连续脱困次数以便及时切入 6×60° 视觉找大路）",
+  "version": "1.2.8",
+  "published_at": "2026-12-06T04:38:00+08:00",
+  "notes": "v1.2.8: 修复 VTR-RELOC-ROAD 键名拼写 Bug（c_open→center_clear）导致选路对着墙转的问题；走通畅石板大路时严禁中途停步 360° 转圈；手录路线录制间隙（如城堡河岸 #11→#12）正前大路通畅时零转圈直走过隙并静音吸附下段，不再掉头往回走8m钻草；提高过弯容忍避免90°弯误触发 SLAM 脱困",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "a4367ef67d31dd47208cebc8b8071fa54ed371e0bda46137f1d5d13b4c87c589",
+      "sha256": "f0955b74df7496dac55d70dddff3676ce4120696081348240e2dfbedf8c1c550",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a4367ef67d31__base_library_08b7d3.zip",
-      "blob_path": "files/a4367ef67d31__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f0955b74df74__base_library_08b7d3.zip",
+      "blob_path": "files/f0955b74df74__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a4367ef67d31__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f0955b74df74__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "461a3a81f7b12a8d7a711b5c062746ad42b3aa403fc5fabbbe935c5a3dd0a750",
-      "size": 6146491,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/461a3a81f7b1__app.exe",
-      "blob_path": "files/461a3a81f7b1__app.exe",
+      "sha256": "7e7cbb36d8c8ffe2e03d15a638cdced7224ff9a4bb15dc605e34320a7319f680",
+      "size": 6147698,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7e7cbb36d8c8__app.exe",
+      "blob_path": "files/7e7cbb36d8c8__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/461a3a81f7b1__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7e7cbb36d8c8__app.exe"
       ]
     }
   ],
