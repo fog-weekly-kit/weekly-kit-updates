@@ -1,0 +1,278 @@
+{
+  "schema_version": 2,
+  "version": "1.2.0",
+  "published_at": "2026-12-06T01:18:47+08:00",
+  "notes": "文件级增量更新引擎上线（仅下载有变化的文件）；集成全部修复与优化",
+  "files": [
+    {
+      "path": "_internal/base_library.zip",
+      "sha256": "3b911cd76edbb5aeb935f576a5e7d981d0c3844d1b0d3e486f26913856941ab6",
+      "size": 1333717,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3b911cd76edb__base_library_08b7d3.zip",
+      "blob_path": "files/3b911cd76edb__base_library_08b7d3.zip",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3b911cd76edb__base_library_08b7d3.zip"
+      ]
+    },
+    {
+      "path": "assets/lotm_banner.png",
+      "sha256": "755bdccdead95cf2833df0d15c68006f50b15ed349a6eb9f5253f2a73e3a5367",
+      "size": 86856,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/755bdccdead9__lotm_banner_30552e.png",
+      "blob_path": "files/755bdccdead9__lotm_banner_30552e.png",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/755bdccdead9__lotm_banner_30552e.png"
+      ]
+    },
+    {
+      "path": "assets/lotm_card_emblem.png",
+      "sha256": "9a0d6f935f35ed28d58aade8c581ed49f3c3606331af40ad4da4b3d6005c0b62",
+      "size": 18764,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9a0d6f935f35__lotm_card_emblem_f1edd4.png",
+      "blob_path": "files/9a0d6f935f35__lotm_card_emblem_f1edd4.png",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9a0d6f935f35__lotm_card_emblem_f1edd4.png"
+      ]
+    },
+    {
+      "path": "assets/lotm_icon.ico",
+      "sha256": "683584bc24a2b3c184c5a1e4ec64d3e10f6714648ffe62416ac230d635423272",
+      "size": 140354,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/683584bc24a2__lotm_icon_e294ef.ico",
+      "blob_path": "files/683584bc24a2__lotm_icon_e294ef.ico",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/683584bc24a2__lotm_icon_e294ef.ico"
+      ]
+    },
+    {
+      "path": "assets/lotm_icon_256.png",
+      "sha256": "d24c226e75cb32675c791d7cef9d0c41958377a7baa49ae432feb8975bf3c26f",
+      "size": 97305,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d24c226e75cb__lotm_icon_256_68077a.png",
+      "blob_path": "files/d24c226e75cb__lotm_icon_256_68077a.png",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d24c226e75cb__lotm_icon_256_68077a.png"
+      ]
+    },
+    {
+      "path": "models/depth_v2_small.onnx",
+      "sha256": "4192959ed9acf412aa46ed560486d02fd7cbd6629d6813dbc49e33d7a902dae0",
+      "size": 49695569,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4192959ed9ac__depth_v2_small_969284.onnx",
+      "blob_path": "files/4192959ed9ac__depth_v2_small_969284.onnx",
+      "kind": "file"
+    },
+    {
+      "path": "models/segformer_b2_ade.onnx",
+      "sha256": "1f6b4810e6d1989de6c190e6c17ea1c0034f844717405f6b93381ff4167c233c",
+      "size": 55470479,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/1f6b4810e6d1__segformer_b2_ade_9a97d1.onnx",
+      "blob_path": "files/1f6b4810e6d1__segformer_b2_ade_9a97d1.onnx",
+      "kind": "file"
+    },
+    {
+      "path": "models/segformer_id2label.json",
+      "sha256": "bb5e82f09ad400e10da9c7e8479407ef1cd00e1aef31ad6688446a7e6eab0072",
+      "size": 2964,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/bb5e82f09ad4__segformer_id2label_4caed2.json",
+      "blob_path": "files/bb5e82f09ad4__segformer_id2label_4caed2.json",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bb5e82f09ad4__segformer_id2label_4caed2.json"
+      ]
+    },
+    {
+      "path": "models/xfeat_512x288.onnx",
+      "sha256": "64931e4b8e1b52e589482fd8dcf047bc27a5d44ab3aeaaad47c8d2e030c80155",
+      "size": 2731517,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/64931e4b8e1b__xfeat_512x288_dfba1a.onnx",
+      "blob_path": "files/64931e4b8e1b__xfeat_512x288_dfba1a.onnx",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/64931e4b8e1b__xfeat_512x288_dfba1a.onnx"
+      ]
+    },
+    {
+      "path": "packs/f_keycap_tpl.png",
+      "sha256": "140fec1210ab6b7b3e6e2171bb972f861dd9ddab663a1112d7915336be1ee278",
+      "size": 999,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/140fec1210ab__f_keycap_tpl_364964.png",
+      "blob_path": "files/140fec1210ab__f_keycap_tpl_364964.png",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/140fec1210ab__f_keycap_tpl_364964.png"
+      ]
+    },
+    {
+      "path": "packs/fragment_strategy.json",
+      "sha256": "ccb9a85238391251a7978873fd6f75744b70a780726e133260ade3c3524b7b66",
+      "size": 8485,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ccb9a8523839__fragment_strategy_9d6748.json",
+      "blob_path": "files/ccb9a8523839__fragment_strategy_9d6748.json",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ccb9a8523839__fragment_strategy_9d6748.json"
+      ]
+    },
+    {
+      "path": "packs/update_config.json",
+      "sha256": "ea05ae7c133cb4dec837a4104ca06af81f8fbf19de36db5192dce9531582127a",
+      "size": 325,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ea05ae7c133c__update_config_a0bbd7.json",
+      "blob_path": "files/ea05ae7c133c__update_config_a0bbd7.json",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ea05ae7c133c__update_config_a0bbd7.json"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/冰冷废墟.npz",
+      "sha256": "c123b72d2aa98ed433823657695444871be68486ebb91c9dbf122fc0a3bdd90b",
+      "size": 2217937,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c123b72d2aa9__route_fa17c792.npz",
+      "blob_path": "files/c123b72d2aa9__route_fa17c792.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c123b72d2aa9__route_fa17c792.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/城堡河岸.npz",
+      "sha256": "5d0faff1bc8803f5a90dc7abf050fe5b23661c32ab64bf5fcb0c04d9877f64e1",
+      "size": 2341275,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/5d0faff1bc88__route_252a303e.npz",
+      "blob_path": "files/5d0faff1bc88__route_252a303e.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5d0faff1bc88__route_252a303e.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/寂静陵园.npz",
+      "sha256": "7827cbceeec9cf3c289eaa3a5fa6a38574b2684230192889bd07cc07b55e057b",
+      "size": 2141184,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7827cbceeec9__route_5381864b.npz",
+      "blob_path": "files/7827cbceeec9__route_5381864b.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7827cbceeec9__route_5381864b.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/意识岛屿.npz",
+      "sha256": "8b5844448e1584de89b08e38b935fc76cec1031000be3ed85341c8b6a221ca40",
+      "size": 2974309,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/8b5844448e15__route_f98bf7ca.npz",
+      "blob_path": "files/8b5844448e15__route_f98bf7ca.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8b5844448e15__route_f98bf7ca.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/教堂田野.npz",
+      "sha256": "f4074b03fd3c60a7ba08d73334a10a6fef20abf8ad3c46ec7506d769fa5c7063",
+      "size": 2065847,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f4074b03fd3c__route_5ffd5002.npz",
+      "blob_path": "files/f4074b03fd3c__route_5ffd5002.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f4074b03fd3c__route_5ffd5002.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/教堂田野__v2.npz",
+      "sha256": "c9693ab32328e6d19293d4965fd0cbe76c7c8ac8c0b5ba97fd109286fbf28fa6",
+      "size": 2566888,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c9693ab32328__v2_4e956f.npz",
+      "blob_path": "files/c9693ab32328__v2_4e956f.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c9693ab32328__v2_4e956f.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/晦暗庄园.npz",
+      "sha256": "05394169ef1ee4120d6e75a9a1f8eeae541c9a35b9e8fc63d10ad4129dfa6cc7",
+      "size": 3314060,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/05394169ef1e__route_da45ac56.npz",
+      "blob_path": "files/05394169ef1e__route_da45ac56.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/05394169ef1e__route_da45ac56.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/残破村庄.npz",
+      "sha256": "16181e295d17d74a640be7315238ce57ac9ef81e74de4890cdc4b6d89b1c6f73",
+      "size": 3182326,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/16181e295d17__route_4502953b.npz",
+      "blob_path": "files/16181e295d17__route_4502953b.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/16181e295d17__route_4502953b.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/荒野遗迹.npz",
+      "sha256": "a462e8a5a956d8dd82df063f8c236e98eed2ab5d19d4e23a453722469318781e",
+      "size": 3424232,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a462e8a5a956__route_beac7b9d.npz",
+      "blob_path": "files/a462e8a5a956__route_beac7b9d.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a462e8a5a956__route_beac7b9d.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/郊野林地.npz",
+      "sha256": "e21476eb0de2441f95e7127282d82a218330f04db6723f14c6985ac18132574c",
+      "size": 1653250,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e21476eb0de2__route_a95ece35.npz",
+      "blob_path": "files/e21476eb0de2__route_a95ece35.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e21476eb0de2__route_a95ece35.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/雪山脚下.npz",
+      "sha256": "65dc349a84c21f9b2e2599ef9f2f43d4554e2b56edfb764fae1626e29b294cc0",
+      "size": 3251988,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/65dc349a84c2__route_27914286.npz",
+      "blob_path": "files/65dc349a84c2__route_27914286.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/65dc349a84c2__route_27914286.npz"
+      ]
+    },
+    {
+      "path": "使用说明.txt",
+      "sha256": "463dd1d5e3c2614ab420611650041d386d7a60feff3bdce636573b3ad1ae7172",
+      "size": 2908,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/463dd1d5e3c2__readme.txt",
+      "blob_path": "files/463dd1d5e3c2__readme.txt",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/463dd1d5e3c2__readme.txt"
+      ]
+    },
+    {
+      "path": "诡秘之主自动助手.exe",
+      "sha256": "59b31f754866330545a35cba25ac110cd7ad77c6ba0840130094a23235358bf6",
+      "size": 6125593,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/59b31f754866__app.exe",
+      "blob_path": "files/59b31f754866__app.exe",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/59b31f754866__app.exe"
+      ]
+    }
+  ],
+  "delete": []
+}
