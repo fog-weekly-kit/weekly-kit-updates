@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "1.2.0",
-  "published_at": "2026-12-06T01:18:47+08:00",
-  "notes": "文件级增量更新引擎上线（仅下载有变化的文件）；集成全部修复与优化",
+  "version": "1.2.1",
+  "published_at": "2026-12-06T01:41:41+08:00",
+  "notes": "启动自动校验并设置「战斗→目标锁定方式=优先距离最近」；修复 VTR 急弯同帧反复打转与路边石柱侧卡问题",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "3b911cd76edbb5aeb935f576a5e7d981d0c3844d1b0d3e486f26913856941ab6",
+      "sha256": "6a2cf321ec2e7cfb975c5b8d132423677d10c518f80301f68bcf8124e87da56b",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3b911cd76edb__base_library_08b7d3.zip",
-      "blob_path": "files/3b911cd76edb__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/6a2cf321ec2e__base_library_08b7d3.zip",
+      "blob_path": "files/6a2cf321ec2e__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3b911cd76edb__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/6a2cf321ec2e__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "59b31f754866330545a35cba25ac110cd7ad77c6ba0840130094a23235358bf6",
-      "size": 6125593,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/59b31f754866__app.exe",
-      "blob_path": "files/59b31f754866__app.exe",
+      "sha256": "4e9c533445143bf40afb689d8c2129f7a752748f51bdc4412d48f1117bb68baa",
+      "size": 6130626,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4e9c53344514__app.exe",
+      "blob_path": "files/4e9c53344514__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/59b31f754866__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4e9c53344514__app.exe"
       ]
     }
   ],
