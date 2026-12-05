@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "1.2.1",
-  "published_at": "2026-12-06T01:41:41+08:00",
-  "notes": "启动自动校验并设置「战斗→目标锁定方式=优先距离最近」；修复 VTR 急弯同帧反复打转与路边石柱侧卡问题",
+  "version": "1.2.2",
+  "published_at": "2026-12-06T01:51:15+08:00",
+  "notes": "新增「秘偶游历」任务（领取奖励 + 左下角灵线一键派遣）；补全乌托邦窗口化与 2K/4K 多分辨率精准适配",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "6a2cf321ec2e7cfb975c5b8d132423677d10c518f80301f68bcf8124e87da56b",
+      "sha256": "7539cdf045993b7eeef13a6aef88ea47ca8ef2c3fba7a6913308c245015f695c",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/6a2cf321ec2e__base_library_08b7d3.zip",
-      "blob_path": "files/6a2cf321ec2e__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7539cdf04599__base_library_08b7d3.zip",
+      "blob_path": "files/7539cdf04599__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/6a2cf321ec2e__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7539cdf04599__base_library_08b7d3.zip"
       ]
     },
     {
@@ -253,24 +253,24 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "463dd1d5e3c2614ab420611650041d386d7a60feff3bdce636573b3ad1ae7172",
-      "size": 2908,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/463dd1d5e3c2__readme.txt",
-      "blob_path": "files/463dd1d5e3c2__readme.txt",
+      "sha256": "21cd3dd0388b9f1bda3b690251efe88504a063260520da99101173652abbd297",
+      "size": 3357,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/21cd3dd0388b__readme.txt",
+      "blob_path": "files/21cd3dd0388b__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/463dd1d5e3c2__readme.txt"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/21cd3dd0388b__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "4e9c533445143bf40afb689d8c2129f7a752748f51bdc4412d48f1117bb68baa",
-      "size": 6130626,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4e9c53344514__app.exe",
-      "blob_path": "files/4e9c53344514__app.exe",
+      "sha256": "422c2b318f486d338f40b2d0a893e3499f309f19cfe9d42091c0176c9aa07d72",
+      "size": 6136739,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/422c2b318f48__app.exe",
+      "blob_path": "files/422c2b318f48__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4e9c53344514__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/422c2b318f48__app.exe"
       ]
     }
   ],
