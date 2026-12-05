@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "1.2.9",
-  "published_at": "2026-12-06T04:47:05+08:00",
-  "notes": "v1.2.9: 物理级防原地转圈硬约束（连续3次原地转向且正前可通行 C>=0.30 非水强制按 W 直走脱草；C>=0.34 开阔地禁做 ROAD-PIVOT 原地转；手录图禁用漂移 SLAM-ASTAR 脱困；POCKET-BREAKOUT 后刷新 45s 重定位冷却；VTR-REJOIN 补齐闭环精对正防秒掉锁）",
+  "version": "1.2.10",
+  "published_at": "2026-12-06T04:49:33+08:00",
+  "notes": "v1.2.10: 恢复手录图失锁寻路时的「走回红箭头」与「走回前一个安全点」优先找路机制（带路面开阔度校验 100% 防红花误检），叠加物理级防原地转圈硬约束（连转3次且正前通畅强制按W脱草）",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "2ac2ee1035accaca5074e0caf5d83d86de0e85323a7e883cd3d15ac2e4ad9f8c",
+      "sha256": "9dfc7ddbb7d762fd410c6fe90096b5fa5c129f4d674a174673c12fbe693383e5",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/2ac2ee1035ac__base_library_08b7d3.zip",
-      "blob_path": "files/2ac2ee1035ac__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9dfc7ddbb7d7__base_library_08b7d3.zip",
+      "blob_path": "files/9dfc7ddbb7d7__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/2ac2ee1035ac__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9dfc7ddbb7d7__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "d6f358e1524713dbe65e50c3fb0e92c86b541d52cb49cf1b8cd707664c0614d3",
-      "size": 6148367,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d6f358e15247__app.exe",
-      "blob_path": "files/d6f358e15247__app.exe",
+      "sha256": "4dbe5aff0be7f3d3ac892bad40a0fcc6a8858f6239402c2532f1f3b11ec22bc9",
+      "size": 6148762,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4dbe5aff0be7__app.exe",
+      "blob_path": "files/4dbe5aff0be7__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d6f358e15247__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4dbe5aff0be7__app.exe"
       ]
     }
   ],
