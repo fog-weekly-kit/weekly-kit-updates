@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.2.4",
-  "published_at": "2026-12-06T17:27:53+08:00",
-  "notes": "v2.2.4 深度全仓排查修复 7 处隐藏缺陷：1) 修复增量发布器传入完整 GitHub URL 时生成嵌套链接与旧包残留问题；2) 修复俱乐部捐献误将大世界底栏识别为大厅提前开跑；3) 修复从俱乐部大厅接续铁路大亨时卡在过渡态跳过任务；4) 修复乌托邦血量 <10% 时每帧触发慢速 OCR 掉帧风险；5) 启用乌托邦单层 95s/240s 双级卡死看门狗；6) 局内误开 ESC 侧栏自动收回；7) 每 10s 刷新窗口坐标适配拖动缩放",
+  "version": "2.2.6",
+  "published_at": "2026-12-06T18:13:42+08:00",
+  "notes": "v2.2.6 全模块全流程闭环复核与多分辨率/多比例(16:9/16:10/21:9)自适应升级：1) 修复工坊一键收获后误关右侧生产列表抽屉导致排产 0 栏；2) 市场小键盘动态 3x4 网格拟合 + 数量读回防多卖保护；3) 铁路大亨修复 S1.4 休闲入口卡片偏移、城堡内 S+F 靠近肖恩、买卖弹窗对称定位最大按钮、买入物产/卖出物产与策略卡刷新坐标；4) 构建零额外开销通用 OCR 定位 + 点击后像素/语义复核 + 失焦防误点底座",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "74228b0017677aa8c414a0e27474ee9be807e3207de2b4f07b345725814ac271",
+      "sha256": "7415698240d7adc473c8a2085da396be402f2c6cae52bbf39cf847dcb9e1a278",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/74228b001767__base_library_08b7d3.zip",
-      "blob_path": "files/74228b001767__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7415698240d7__base_library_08b7d3.zip",
+      "blob_path": "files/7415698240d7__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/74228b001767__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7415698240d7__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "d446b7a66d4a196d187ad945b87cd9236349a1d41f9fe914bb277eb2c020c2c3",
-      "size": 6063414,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d446b7a66d4a__app.exe",
-      "blob_path": "files/d446b7a66d4a__app.exe",
+      "sha256": "71248930fff74224491473e1e1262aadc1274ee7a112ea832f70b5d1839e59a5",
+      "size": 6084639,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/71248930fff7__app.exe",
+      "blob_path": "files/71248930fff7__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d446b7a66d4a__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/71248930fff7__app.exe"
       ]
     }
   ],
