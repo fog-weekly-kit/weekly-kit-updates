@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.2.2",
-  "published_at": "2026-12-06T17:01:26+08:00",
-  "notes": "v2.2.2 防卡鼠标四重安全保护: 1) motor.mouse_rel 前台窗口门禁, 切到桌面/助手窗口时绝不发送相对鼠标移动; 2) loot_v2 连续2次转向目标像素未动时立即按 ESC 解锁并熔断, 杜绝菜单/光标态死循环拖拽鼠标; 3) 检测到人在乌托邦副本(1/6..6/6)内时自动跳过俱乐部/工坊/铁路任务, 不在副本内乱按 ESC 弹菜单; 4) 停止/退出时释放 ClipCursor、鼠标左右键及全部修饰键",
+  "version": "2.2.3",
+  "published_at": "2026-12-06T17:12:45+08:00",
+  "notes": "v2.2.3 修复工坊任务与副本衔接: 1) 修正乌托邦左上角楼层识别框(40,85,365,155), 勾选俱乐部/工坊/铁路时若角色仍在乌托邦副本内则先自动退出副本回大世界再完整执行; 2) 修复 workshop_task.py 排产时 3 处 ctx.ocr_text 参数错误并增加全仓 AST 门禁; 3) 进城堡改为 F8 直开 + 全右下半屏识别进入城堡 + 22s 读条轮询(读条期间不按 ESC)",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "761821c7c9cf839178be4cd99f9b1c7cc41d7d756fbf924905c72740ac63e635",
+      "sha256": "1d8228b2c4a442a088ba99cb283e19dbca91f593bab4925ff23220146eeae64f",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/761821c7c9cf__base_library_08b7d3.zip",
-      "blob_path": "files/761821c7c9cf__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/1d8228b2c4a4__base_library_08b7d3.zip",
+      "blob_path": "files/1d8228b2c4a4__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/761821c7c9cf__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/1d8228b2c4a4__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "01def06f3ae0e305ebe727374ccf706fb3c8379ce50beece8b78799705fea949",
-      "size": 6059236,
-      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/01def06f3ae0__app.exe",
-      "blob_path": "files/01def06f3ae0__app.exe",
+      "sha256": "8ab522a90a1a9b3b01c8f058b77a5ca19e86f97919b161f355d57f1f0782bf89",
+      "size": 6061847,
+      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/8ab522a90a1a__app.exe",
+      "blob_path": "files/8ab522a90a1a__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/01def06f3ae0__app.exe"
+        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/8ab522a90a1a__app.exe"
       ]
     }
   ],
