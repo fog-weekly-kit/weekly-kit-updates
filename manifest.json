@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.2.1",
-  "published_at": "2026-12-06T16:36:43+08:00",
-  "notes": "v2.2.1: 1) 修复高体型精英/Boss 头顶宽血条(y>=240,w>=88)及终场区域(后12帧)被当远怪跳过的问题, 并识别射向屏幕边缘的侧后方屏外锁敌红线, 杜绝顶着 Boss 跑路不输出; 2) 修复钻进怪堆后白菱形框被怪模/伤害遮挡(lk_y=-1)傻等 3s 不开火的问题, 跳过进战前慢速全屏浮标 OCR 实现 0.15s 瞬发输出; 3) _recover_road_6dir 被捡球打断时不提前扣 45s 冷却, 选卡后未锁 VTR 立即环视锁回主路",
+  "version": "2.2.2",
+  "published_at": "2026-12-06T17:01:26+08:00",
+  "notes": "v2.2.2 防卡鼠标四重安全保护: 1) motor.mouse_rel 前台窗口门禁, 切到桌面/助手窗口时绝不发送相对鼠标移动; 2) loot_v2 连续2次转向目标像素未动时立即按 ESC 解锁并熔断, 杜绝菜单/光标态死循环拖拽鼠标; 3) 检测到人在乌托邦副本(1/6..6/6)内时自动跳过俱乐部/工坊/铁路任务, 不在副本内乱按 ESC 弹菜单; 4) 停止/退出时释放 ClipCursor、鼠标左右键及全部修饰键",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "870b6cf90e187cd9eaa58bc749ea1db165611ed72590aead2612992dd88835ac",
+      "sha256": "761821c7c9cf839178be4cd99f9b1c7cc41d7d756fbf924905c72740ac63e635",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/870b6cf90e18__base_library_08b7d3.zip",
-      "blob_path": "files/870b6cf90e18__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/761821c7c9cf__base_library_08b7d3.zip",
+      "blob_path": "files/761821c7c9cf__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/870b6cf90e18__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/761821c7c9cf__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "322217a227263d4db68dedf0e018ed68a59b19274b89e037a138c109eefb7b98",
-      "size": 6056744,
-      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/322217a22726__app.exe",
-      "blob_path": "files/322217a22726__app.exe",
+      "sha256": "01def06f3ae0e305ebe727374ccf706fb3c8379ce50beece8b78799705fea949",
+      "size": 6059236,
+      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/01def06f3ae0__app.exe",
+      "blob_path": "files/01def06f3ae0__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/322217a22726__app.exe"
+        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/01def06f3ae0__app.exe"
       ]
     }
   ],
