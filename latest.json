@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.2.6",
-  "published_at": "2026-12-06T18:13:42+08:00",
-  "notes": "v2.2.6 全模块全流程闭环复核与多分辨率/多比例(16:9/16:10/21:9)自适应升级：1) 修复工坊一键收获后误关右侧生产列表抽屉导致排产 0 栏；2) 市场小键盘动态 3x4 网格拟合 + 数量读回防多卖保护；3) 铁路大亨修复 S1.4 休闲入口卡片偏移、城堡内 S+F 靠近肖恩、买卖弹窗对称定位最大按钮、买入物产/卖出物产与策略卡刷新坐标；4) 构建零额外开销通用 OCR 定位 + 点击后像素/语义复核 + 失焦防误点底座",
+  "version": "2.2.7",
+  "published_at": "2026-12-06T19:07:07+08:00",
+  "notes": "v2.2.7: 修复铁路管理员差一步F交互与17次串行OCR卡顿；修复乌托邦战后偏航盲走、丁字路口右转红箭头反算左转及低矮围栏0°重复选路",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "7415698240d7adc473c8a2085da396be402f2c6cae52bbf39cf847dcb9e1a278",
+      "sha256": "133cc3e89c031304509fb8b95b48d18a12ea7d5068e8eda6c4bd0d27c4051a91",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7415698240d7__base_library_08b7d3.zip",
-      "blob_path": "files/7415698240d7__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/133cc3e89c03__base_library_08b7d3.zip",
+      "blob_path": "files/133cc3e89c03__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7415698240d7__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/133cc3e89c03__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "71248930fff74224491473e1e1262aadc1274ee7a112ea832f70b5d1839e59a5",
-      "size": 6084639,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/71248930fff7__app.exe",
-      "blob_path": "files/71248930fff7__app.exe",
+      "sha256": "d243795bd6e6f8fe8ac5a8a0bcb92678fe13340407685ef1a9836015de802e7a",
+      "size": 6090803,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d243795bd6e6__app.exe",
+      "blob_path": "files/d243795bd6e6__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/71248930fff7__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d243795bd6e6__app.exe"
       ]
     }
   ],
