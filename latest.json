@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.1.8",
-  "published_at": "2026-12-06T15:48:08+08:00",
-  "notes": "v2.1.8: 1) 修复直道战斗间隙(如晦暗庄园 #30 路=0.90)被远端弯角误触发扫弯的问题, 仅当前帧真实急弯(|td|>=10°)或正前无路才扫弯; 2) _bend_sweep 彻底取消 -115° 单次大甩鼠标, 改为 <=25° 对称小步扫弯+精确回正, 消除鼠标漂移撞墙; 3) SimpleCorridorSensor.hard_blocked 接入建筑/石墙语义(hobs_front>=0.52且walk_front<0.12), 贴墙立刻松W避障不再磨墙",
+  "version": "2.2.0",
+  "published_at": "2026-12-06T16:03:08+08:00",
+  "notes": "v2.2.0 第一性原理导航重构: 1) vtr_engine 删除跨 4 帧切弦的假里程计 pp_bend_deg, 改为严格逐点视觉伺服(消除庄园走廊切内弯撞墙与河岸提前切入芦苇荡); 2) nav_v2 严格按 .npz 图结构 gap_ahead 二分录制断层与连续弯道; 3) 新增本层主路地面材质在线自标定(floor_walk_ema), 石板路图自动贴路拒芦苇、草地/冰面图零误伤; 4) 移除石阶易误判的墙体语义阈值, 改为 0.9s 光流零推进物理防撞",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "11a4d2ae96bc398f76b142292b6b252d4232953ca26bed3f067b01ab9fe3dfc9",
+      "sha256": "78858325c8cead2adcb6874e110f89d5051ad677af88b6587677bdfed5335d55",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/11a4d2ae96bc__base_library_08b7d3.zip",
-      "blob_path": "files/11a4d2ae96bc__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/78858325c8ce__base_library_08b7d3.zip",
+      "blob_path": "files/78858325c8ce__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/11a4d2ae96bc__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/78858325c8ce__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "04c0177cb27fc7702af3203ed14d6d08c51c88b6ea3029d3c0ae76379d1189d4",
-      "size": 6054949,
-      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/04c0177cb27f__app.exe",
-      "blob_path": "files/04c0177cb27f__app.exe",
+      "sha256": "3c83b508fa334e70f7be8cd2b1dae4e515f4e6d0b3095c4ab40d669ee99999ec",
+      "size": 6055606,
+      "url": "https://raw.githubusercontent.com/https://github.com/fog-weekly-kit/weekly-kit-updates.git/main/files/3c83b508fa33__app.exe",
+      "blob_path": "files/3c83b508fa33__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/04c0177cb27f__app.exe"
+        "https://cdn.jsdelivr.net/gh/https://github.com/fog-weekly-kit/weekly-kit-updates.git@main/files/3c83b508fa33__app.exe"
       ]
     }
   ],
