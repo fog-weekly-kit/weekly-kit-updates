@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.1.3",
-  "published_at": "2026-12-06T13:19:13+08:00",
-  "notes": "紧急修复乌托邦 v2 引擎无法进入副本与进本崩溃问题：修正大厅「困难」+「开启副本」OCR 定位与周进度读取、修复记忆碎片单/三选卡键值、修复俯仰角/俯视拾取方法名及多分辨率窗口区域解包。",
+  "version": "2.1.4",
+  "published_at": "2026-12-06T13:40:34+08:00",
+  "notes": "乌托邦 v2 引擎四项实测强化：1) 清怪后屏幕已有「唤醒」立即原地按 F（零多余走位、零切视角、防附近秘偶精粹干扰）；2) 禁用乌托邦内 ~ 吃药；3) 强化去红线 255-min(B,G,R) 3x 测距通道与同行断裂数字拼接（根治 24米→4米 截断）并扩大双帧复核至 <=11m；4) 打完 Boss/终点精英后原地 6×60° 零盲区直寻「下层回廊入口」不再在广场乱跑。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "3636b8d0015158990e96f59e6384d73d263c03726f9a7ca31a632eea8c0a88c5",
+      "sha256": "430acec5e2ecaf3e2bfecd51ea5e79a8b6f0e0d63865defed22023f053487550",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3636b8d00151__base_library_08b7d3.zip",
-      "blob_path": "files/3636b8d00151__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/430acec5e2ec__base_library_08b7d3.zip",
+      "blob_path": "files/430acec5e2ec__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3636b8d00151__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/430acec5e2ec__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "f8d17ebf1e86e0c427046001f0d0e25f098c95d25be421bd8de57a576619c6cc",
-      "size": 6046667,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f8d17ebf1e86__app.exe",
-      "blob_path": "files/f8d17ebf1e86__app.exe",
+      "sha256": "9fc0be0cc13c662996ebb39abbe2463a02c90c57e6a737bba4a1fb0303ea0c6d",
+      "size": 6051297,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9fc0be0cc13c__app.exe",
+      "blob_path": "files/9fc0be0cc13c__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f8d17ebf1e86__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9fc0be0cc13c__app.exe"
       ]
     }
   ],
