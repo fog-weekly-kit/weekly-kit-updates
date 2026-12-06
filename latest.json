@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.1.5",
-  "published_at": "2026-12-06T14:35:20+08:00",
-  "notes": "乌托邦 v2.1.5 修复：1) 修复城堡河岸手录主路跳过远怪在血量<88%时失效的问题，且刚清怪未锁帧时严禁追河对岸远怪，REJOIN 对正增至 4 步；2) 河水防护收严至 front_water>=0.10（覆盖脚前河岸）、追近 W 中实时检水急刹后撤并设置不可绕过的 15s 硬河水禁追；3) 封死 25m→2m/5m (lk_y=469) 误开火漏洞并延长双帧复核至 90ms；4) 接近光球/传送门改为 fast_gate=False 实时中断，消除按 F 前多走一步。",
+  "version": "2.1.6",
+  "published_at": "2026-12-06T14:46:45+08:00",
+  "notes": "乌托邦 v2.1.6 修复：根治城堡河岸 #9/54 左弯失锁后直冲进芦苇荡的问题（仅正前是真实路面且无弯才直走过隙，遇弯或非路立刻按手录弯向 -20°/-40°/-65° 扫弯锁回下一帧），并提高主路贴路权重与植被惩罚。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "f360afb87c117ad57bad15783b66fe87af8bc9ddfb68c1c5be5851f40afb2c55",
+      "sha256": "d360b6186045ec9d1abd741e7da467f8d2b2bd9304be59c63c145f00322557f0",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f360afb87c11__base_library_08b7d3.zip",
-      "blob_path": "files/f360afb87c11__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d360b6186045__base_library_08b7d3.zip",
+      "blob_path": "files/d360b6186045__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f360afb87c11__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d360b6186045__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "7eedce34c4317589a3a6502b9bac6a91269cc021c7baba3843ad8ffb8f4f2d96",
-      "size": 6052312,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7eedce34c431__app.exe",
-      "blob_path": "files/7eedce34c431__app.exe",
+      "sha256": "adba9f0c927ada534c23a5720f2c10de6b64388d55773fc07034dabe185360da",
+      "size": 6052885,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/adba9f0c927a__app.exe",
+      "blob_path": "files/adba9f0c927a__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7eedce34c431__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/adba9f0c927a__app.exe"
       ]
     }
   ],
