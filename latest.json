@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.3.1",
-  "published_at": "2026-12-06T23:22:50+08:00",
-  "notes": "v2.3.1: 移除看门狗自动点脱离卡死弹窗、修复上坡路段找路120度掉头往回跑、修复复苏确认框仅点底部确定按钮",
+  "version": "2.3.2",
+  "published_at": "2026-12-07T02:07:52+08:00",
+  "notes": "v2.3.2: 修复城堡河岸#51/54终点前停步死锁与隔墙撞墙循环、关闭ONNX/OCR忙等自旋并限流线程降低游戏卡顿",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "d9c1067ef38b0049421b7cd2e17c51b8d65f11a888fd29265d3bcd89acdacd49",
+      "sha256": "355029f994195e3d504f04b080ec3e53f4661978ca9aa2bf099f6c4b10046e83",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d9c1067ef38b__base_library_08b7d3.zip",
-      "blob_path": "files/d9c1067ef38b__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/355029f99419__base_library_08b7d3.zip",
+      "blob_path": "files/355029f99419__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d9c1067ef38b__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/355029f99419__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "c582ef6f697631bf8b00c166e79499393b6bc58e58fcca6440e4ed56e864743e",
-      "size": 6098780,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c582ef6f6976__app.exe",
-      "blob_path": "files/c582ef6f6976__app.exe",
+      "sha256": "ef30fc075904b318094e7afcad4cbfd8e9b90b9b1c61f103b461c9fb411e18c3",
+      "size": 6099968,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ef30fc075904__app.exe",
+      "blob_path": "files/ef30fc075904__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c582ef6f6976__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ef30fc075904__app.exe"
       ]
     }
   ],
