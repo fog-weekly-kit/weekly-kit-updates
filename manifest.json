@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.2.7",
-  "published_at": "2026-12-06T19:07:07+08:00",
-  "notes": "v2.2.7: 修复铁路管理员差一步F交互与17次串行OCR卡顿；修复乌托邦战后偏航盲走、丁字路口右转红箭头反算左转及低矮围栏0°重复选路",
+  "version": "2.2.8",
+  "published_at": "2026-12-06T19:21:30+08:00",
+  "notes": "v2.2.8: 工坊改为 ESC -> 城堡 -> 左侧工坊/市场远程直进（零跑图零加载），排产/满额后秒退回主界面无缝衔接下一任务",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "133cc3e89c031304509fb8b95b48d18a12ea7d5068e8eda6c4bd0d27c4051a91",
+      "sha256": "37497a7a3720643d5ef73ec318ba98569a7bff9b5eef83baa55803257a3224ce",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/133cc3e89c03__base_library_08b7d3.zip",
-      "blob_path": "files/133cc3e89c03__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/37497a7a3720__base_library_08b7d3.zip",
+      "blob_path": "files/37497a7a3720__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/133cc3e89c03__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/37497a7a3720__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "d243795bd6e6f8fe8ac5a8a0bcb92678fe13340407685ef1a9836015de802e7a",
-      "size": 6090803,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d243795bd6e6__app.exe",
-      "blob_path": "files/d243795bd6e6__app.exe",
+      "sha256": "a3374f5f6dcc3cec11970a22fcbd4fccbd650051400079841e25a35b005145cc",
+      "size": 6093190,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a3374f5f6dcc__app.exe",
+      "blob_path": "files/a3374f5f6dcc__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d243795bd6e6__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a3374f5f6dcc__app.exe"
       ]
     }
   ],
