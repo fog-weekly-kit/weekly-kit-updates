@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.1.4",
-  "published_at": "2026-12-06T13:40:34+08:00",
-  "notes": "乌托邦 v2 引擎四项实测强化：1) 清怪后屏幕已有「唤醒」立即原地按 F（零多余走位、零切视角、防附近秘偶精粹干扰）；2) 禁用乌托邦内 ~ 吃药；3) 强化去红线 255-min(B,G,R) 3x 测距通道与同行断裂数字拼接（根治 24米→4米 截断）并扩大双帧复核至 <=11m；4) 打完 Boss/终点精英后原地 6×60° 零盲区直寻「下层回廊入口」不再在广场乱跑。",
+  "version": "2.1.5",
+  "published_at": "2026-12-06T14:35:20+08:00",
+  "notes": "乌托邦 v2.1.5 修复：1) 修复城堡河岸手录主路跳过远怪在血量<88%时失效的问题，且刚清怪未锁帧时严禁追河对岸远怪，REJOIN 对正增至 4 步；2) 河水防护收严至 front_water>=0.10（覆盖脚前河岸）、追近 W 中实时检水急刹后撤并设置不可绕过的 15s 硬河水禁追；3) 封死 25m→2m/5m (lk_y=469) 误开火漏洞并延长双帧复核至 90ms；4) 接近光球/传送门改为 fast_gate=False 实时中断，消除按 F 前多走一步。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "430acec5e2ecaf3e2bfecd51ea5e79a8b6f0e0d63865defed22023f053487550",
+      "sha256": "f360afb87c117ad57bad15783b66fe87af8bc9ddfb68c1c5be5851f40afb2c55",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/430acec5e2ec__base_library_08b7d3.zip",
-      "blob_path": "files/430acec5e2ec__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f360afb87c11__base_library_08b7d3.zip",
+      "blob_path": "files/f360afb87c11__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/430acec5e2ec__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f360afb87c11__base_library_08b7d3.zip"
       ]
     },
     {
@@ -264,13 +264,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "9fc0be0cc13c662996ebb39abbe2463a02c90c57e6a737bba4a1fb0303ea0c6d",
-      "size": 6051297,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9fc0be0cc13c__app.exe",
-      "blob_path": "files/9fc0be0cc13c__app.exe",
+      "sha256": "7eedce34c4317589a3a6502b9bac6a91269cc021c7baba3843ad8ffb8f4f2d96",
+      "size": 6052312,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7eedce34c431__app.exe",
+      "blob_path": "files/7eedce34c431__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9fc0be0cc13c__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7eedce34c431__app.exe"
       ]
     }
   ],
