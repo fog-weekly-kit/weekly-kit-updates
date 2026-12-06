@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.1.0",
-  "published_at": "2026-12-06T12:35:13+08:00",
-  "notes": "新增「俱乐部捐献」模块：自动返回俱乐部大厅并前往俱乐部总管开启秘仪奉献，提交全部 4 组材料（缺料仅从 NPC 商店补购，绝不碰交易所），自动确认活力消耗并领取奉献赠礼。",
+  "version": "2.1.1",
+  "published_at": "2026-12-06T12:42:09+08:00",
+  "notes": "「俱乐部捐献」设为默认排序第一位（Ⅰ），老用户升级后自动置顶；升级全流程 OCR 锚点动态定位与按钮自适应采样，全面兼容 720p/1080p/2K/4K 及 16:10/21:9 等不同比例屏幕。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "a0b552791bf4b2851f952b74dd0ac7ee4b128f5415c5ce15447b51c400fd4075",
+      "sha256": "be899e79c83511762850170d611bf0bf3d1ec84b6bfe59a3081a935da8c28263",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a0b552791bf4__base_library_08b7d3.zip",
-      "blob_path": "files/a0b552791bf4__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/be899e79c835__base_library_08b7d3.zip",
+      "blob_path": "files/be899e79c835__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a0b552791bf4__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/be899e79c835__base_library_08b7d3.zip"
       ]
     },
     {
@@ -253,24 +253,24 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "d632dcc1b36b86ef9df1999931a1eee2ebc1c7257c2b497e658d1d3e6db8ebe0",
-      "size": 3598,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d632dcc1b36b__readme.txt",
-      "blob_path": "files/d632dcc1b36b__readme.txt",
+      "sha256": "46f32ef40aae3e8cc8e15409d292edb51a2a11f6bd7fbdf09a59b452fcb8bcce",
+      "size": 3716,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/46f32ef40aae__readme.txt",
+      "blob_path": "files/46f32ef40aae__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d632dcc1b36b__readme.txt"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/46f32ef40aae__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "8f948a6e294c25b18ae55ec1f77264ce51a7c1c887deb636e0df10f0e47e845f",
-      "size": 6043811,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/8f948a6e294c__app.exe",
-      "blob_path": "files/8f948a6e294c__app.exe",
+      "sha256": "b3df9cb900721937e34693c6b2a7f21df0321668b14735460b2246cdc927df1f",
+      "size": 6045945,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/b3df9cb90072__app.exe",
+      "blob_path": "files/b3df9cb90072__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8f948a6e294c__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/b3df9cb90072__app.exe"
       ]
     }
   ],
