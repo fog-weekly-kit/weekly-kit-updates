@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.4.19",
-  "published_at": "2026-12-08T01:46:33+08:00",
-  "notes": "v2.4.19: 根治战斗45°↔75°原地无限点头(walk_steps_since_widen铁律+ty<315稳45°平滑升60°)；10~16米侧后追击怪直入90°全向接战零盲转",
+  "version": "2.4.20",
+  "published_at": "2026-12-08T02:03:34+08:00",
+  "notes": "修复残血 Boss/精英(血条缩至<34px或技能特效遮挡白框)1.2s误判清怪停打: 顶部Boss血条检测下探至1%残血丝(w>=6px), 清怪确认要求3m短连线+Tab 1..14m距离复核",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "0fc142a0ba61e823abf39a318fc5f94841342e96a13f2bc85b9c1f5c9635c262",
+      "sha256": "9281beca2ab11819f7b4a5986e92ce4c874321d0af0a5873ef8b55827abe9087",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0fc142a0ba61__base_library_08b7d3.zip",
-      "blob_path": "files/0fc142a0ba61__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9281beca2ab1__base_library_08b7d3.zip",
+      "blob_path": "files/9281beca2ab1__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0fc142a0ba61__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9281beca2ab1__base_library_08b7d3.zip"
       ]
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "57e231b71afbe65360c257c4aa10a705d0b0a506f50d6dc9fa1cbfcd661eeaed",
-      "size": 8560645,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/57e231b71afb__app.exe",
-      "blob_path": "files/57e231b71afb__app.exe",
+      "sha256": "ac28615a827ed7b1b22524c8e4e2072392780428f89b1ad84f097fd4b50d8ff0",
+      "size": 8560796,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ac28615a827e__app.exe",
+      "blob_path": "files/ac28615a827e__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/57e231b71afb__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ac28615a827e__app.exe"
       ]
     }
   ],
