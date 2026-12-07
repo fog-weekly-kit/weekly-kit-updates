@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.4.12",
-  "published_at": "2026-12-07T23:43:27+08:00",
-  "notes": "v2.4.12: 修复城堡市场出售误点好友配额文字「可出售：100/100」的Bug，精准锁定右下角金色「出售」按钮并拉满600,000周上限",
+  "version": "2.4.13",
+  "published_at": "2026-12-08T00:01:30+08:00",
+  "notes": "v2.4.13: 修复乌托邦终点post_combat_loot_checked卡死导致无法触发360°找门的死锁；修复城堡市场重复点击已展开「我的」行折叠数量框的问题并加强左移金货保护",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "0382cc10d4882d56decb603fb3430a8c481f0eac47648bbc184c0ac25b3211b8",
+      "sha256": "c834c064ecc4217c1715ccdb3379f0549e040c5cc0472f8e3cd5e26f9d342157",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0382cc10d488__base_library_08b7d3.zip",
-      "blob_path": "files/0382cc10d488__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c834c064ecc4__base_library_08b7d3.zip",
+      "blob_path": "files/c834c064ecc4__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0382cc10d488__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c834c064ecc4__base_library_08b7d3.zip"
       ]
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "f18275da587787c6d6041860a1617707e2450036bd956f6ecf72164cb2bb7e0c",
-      "size": 8557480,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f18275da5877__app.exe",
-      "blob_path": "files/f18275da5877__app.exe",
+      "sha256": "01d31f7fd15bf4c9ba5263b2bbc73dcb0971055c26d36ef2dc08eceb2434edd8",
+      "size": 8557801,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/01d31f7fd15b__app.exe",
+      "blob_path": "files/01d31f7fd15b__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f18275da5877__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/01d31f7fd15b__app.exe"
       ]
     }
   ],
