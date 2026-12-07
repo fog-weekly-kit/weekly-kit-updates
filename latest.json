@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.4.19",
-  "published_at": "2026-12-08T01:46:33+08:00",
-  "notes": "v2.4.19: 根治战斗45°↔75°原地无限点头(walk_steps_since_widen铁律+ty<315稳45°平滑升60°)；10~16米侧后追击怪直入90°全向接战零盲转",
+  "version": "2.5.1",
+  "published_at": "2026-12-08T05:09:20+08:00",
+  "notes": "v2.5.1: 新增 3D 稀疏点云 6DoF PnP + Pure-Pursuit 与 1D VTR 双层融合导航引擎（零新增依赖），首批内置晦暗庄园/寂静陵园/残破村庄/郊野林地 4 张高精 3D 地图，自动升维手录路线并支持 360° 全景重定位",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "0fc142a0ba61e823abf39a318fc5f94841342e96a13f2bc85b9c1f5c9635c262",
+      "sha256": "9d43c3f4249337c0614c6877d5be85f5d024c7ba19f883ab6ded3c1cb1de24cb",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0fc142a0ba61__base_library_08b7d3.zip",
-      "blob_path": "files/0fc142a0ba61__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9d43c3f42493__base_library_08b7d3.zip",
+      "blob_path": "files/9d43c3f42493__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0fc142a0ba61__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9d43c3f42493__base_library_08b7d3.zip"
       ]
     },
     {
@@ -183,6 +183,17 @@
       ]
     },
     {
+      "path": "packs/vtr_routes/寂静陵园_3d.npz",
+      "sha256": "33dd68b34ffb151a7547b5891b1c2dd8f284efb347e065bde18d9e015904510e",
+      "size": 2393924,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/33dd68b34ffb__3d_57f2e6.npz",
+      "blob_path": "files/33dd68b34ffb__3d_57f2e6.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/33dd68b34ffb__3d_57f2e6.npz"
+      ]
+    },
+    {
       "path": "packs/vtr_routes/意识岛屿.npz",
       "sha256": "8b5844448e1584de89b08e38b935fc76cec1031000be3ed85341c8b6a221ca40",
       "size": 2974309,
@@ -227,6 +238,17 @@
       ]
     },
     {
+      "path": "packs/vtr_routes/晦暗庄园_3d.npz",
+      "sha256": "0b84f9252119cf54902980245e705325fe3385ac5d68850a88b0a7ffc73abb0c",
+      "size": 1564088,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0b84f9252119__3d_07bfe7.npz",
+      "blob_path": "files/0b84f9252119__3d_07bfe7.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0b84f9252119__3d_07bfe7.npz"
+      ]
+    },
+    {
       "path": "packs/vtr_routes/残破村庄.npz",
       "sha256": "16181e295d17d74a640be7315238ce57ac9ef81e74de4890cdc4b6d89b1c6f73",
       "size": 3182326,
@@ -235,6 +257,17 @@
       "kind": "file",
       "mirrors": [
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/16181e295d17__route_4502953b.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/残破村庄_3d.npz",
+      "sha256": "fdf7e6597962e8a4cfb7ef203636eb50761b3887055d08d5aa549c13c4600619",
+      "size": 5577123,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/fdf7e6597962__3d_a3dc66.npz",
+      "blob_path": "files/fdf7e6597962__3d_a3dc66.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/fdf7e6597962__3d_a3dc66.npz"
       ]
     },
     {
@@ -257,6 +290,17 @@
       "kind": "file",
       "mirrors": [
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e21476eb0de2__route_a95ece35.npz"
+      ]
+    },
+    {
+      "path": "packs/vtr_routes/郊野林地_3d.npz",
+      "sha256": "55ed772198f589f9730e3dbac42f7fbab007692e8141a4e2f7d8890e1b827406",
+      "size": 3576640,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/55ed772198f5__3d_a30f12.npz",
+      "blob_path": "files/55ed772198f5__3d_a30f12.npz",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/55ed772198f5__3d_a30f12.npz"
       ]
     },
     {
@@ -283,13 +327,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "57e231b71afbe65360c257c4aa10a705d0b0a506f50d6dc9fa1cbfcd661eeaed",
-      "size": 8560645,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/57e231b71afb__app.exe",
-      "blob_path": "files/57e231b71afb__app.exe",
+      "sha256": "174f90fe8f35ff04f2bd96d2315459ca6d1205abe0c6a6015d2c8f66d8dfcd19",
+      "size": 8583473,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/174f90fe8f35__app.exe",
+      "blob_path": "files/174f90fe8f35__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/57e231b71afb__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/174f90fe8f35__app.exe"
       ]
     }
   ],
