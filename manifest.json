@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.4.5",
-  "published_at": "2026-12-07T22:12:29+08:00",
-  "notes": "v2.4.5: 消除荒野遗迹/雪山脚下雪地误判河水与VTR原地W↔S抖动; 迷路红箭头45°→90°归中后抬头25°找路; 修复90°俯瞰切角旧帧/8向光流误判撞墙/矮栏杆乱跳与拾球偏移",
+  "version": "2.4.6",
+  "published_at": "2026-12-07T22:34:11+08:00",
+  "notes": "v2.4.6: 恢复并升级360°全向绕怪身后+四处移动破不掉血Bug(4.0s触发, 4档递增零转镜头); 放开屏边x<170血条/锁框盲区; 侧后红线先转正再抬45°防丢屏晃动",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "cfb8f341602d5512a15f0060560d34cf008521fb256a57f6d8d79ed69fa46091",
+      "sha256": "fc29929e4e455872f9cbb21597fa25789a29437f8e6c939b28d49f3d088fc035",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/cfb8f341602d__base_library_08b7d3.zip",
-      "blob_path": "files/cfb8f341602d__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/fc29929e4e45__base_library_08b7d3.zip",
+      "blob_path": "files/fc29929e4e45__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/cfb8f341602d__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/fc29929e4e45__base_library_08b7d3.zip"
       ]
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "2c66ee217bdc61c6b6bda12ad94bff329519a4bc48e44d334dd251adf9c4f8d8",
-      "size": 8550682,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/2c66ee217bdc__app.exe",
-      "blob_path": "files/2c66ee217bdc__app.exe",
+      "sha256": "19721ddca2f47de423c01094bbd44bcc0160f98d64163cf2ca8aae647b8b6508",
+      "size": 8552675,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/19721ddca2f4__app.exe",
+      "blob_path": "files/19721ddca2f4__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/2c66ee217bdc__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/19721ddca2f4__app.exe"
       ]
     }
   ],
