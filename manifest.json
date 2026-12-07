@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.4.20",
-  "published_at": "2026-12-08T02:03:34+08:00",
-  "notes": "修复残血 Boss/精英(血条缩至<34px或技能特效遮挡白框)1.2s误判清怪停打: 顶部Boss血条检测下探至1%残血丝(w>=6px), 清怪确认要求3m短连线+Tab 1..14m距离复核",
+  "version": "2.4.21",
+  "published_at": "2026-12-08T02:18:38+08:00",
+  "notes": "彻底根治晦暗庄园等林荫道偏进路边阴影: SimpleCorridorSensor 改为路面走廊中点居中+消除中心主角遮挡偏置(直路稳走0°正中), VTR 侧拉加树冠景深反转防发散门禁与语义路中回拉",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "9281beca2ab11819f7b4a5986e92ce4c874321d0af0a5873ef8b55827abe9087",
+      "sha256": "f84decf55f543a2db7b012d6b8c97dafdf4063ddea768970ac365abf302595b1",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9281beca2ab1__base_library_08b7d3.zip",
-      "blob_path": "files/9281beca2ab1__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f84decf55f54__base_library_08b7d3.zip",
+      "blob_path": "files/f84decf55f54__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9281beca2ab1__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f84decf55f54__base_library_08b7d3.zip"
       ]
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "ac28615a827ed7b1b22524c8e4e2072392780428f89b1ad84f097fd4b50d8ff0",
-      "size": 8560796,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ac28615a827e__app.exe",
-      "blob_path": "files/ac28615a827e__app.exe",
+      "sha256": "87f3a2244ece39dfb9004f275d5f221890d5b01ab01c3d7ab868818cb7a9ba10",
+      "size": 8563773,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/87f3a2244ece__app.exe",
+      "blob_path": "files/87f3a2244ece__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ac28615a827e__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/87f3a2244ece__app.exe"
       ]
     }
   ],
