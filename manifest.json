@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.4.10",
-  "published_at": "2026-12-07T23:18:57+08:00",
-  "notes": "v2.4.10: 秘偶游历新增自动点击+灵线→灵线装配→一键添加→确认添加完整闭环",
+  "version": "2.4.11",
+  "published_at": "2026-12-07T23:32:09+08:00",
+  "notes": "v2.4.11: 修复城堡河岸误把地图标题当ESC菜单导致退不出副本的问题；修复持VTR路线在主路反走时open_road抑制找路的问题，逆向红箭头升级180°瞬锁VTR",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "3a422ff47579702c29167dd3d10c2d9f679867c3f086c2a544dab9bda45e30df",
+      "sha256": "2d21fc89bca658cc0ae89679b936e8a47926c01c9c87e45d82bb1c046718192f",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3a422ff47579__base_library_08b7d3.zip",
-      "blob_path": "files/3a422ff47579__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/2d21fc89bca6__base_library_08b7d3.zip",
+      "blob_path": "files/2d21fc89bca6__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3a422ff47579__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/2d21fc89bca6__base_library_08b7d3.zip"
       ]
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "55d3f3b9583451aa9e0d0b9947388b96b9ec41496323c49183efd4ed64c4e53b",
-      "size": 8556503,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/55d3f3b95834__app.exe",
-      "blob_path": "files/55d3f3b95834__app.exe",
+      "sha256": "f774c7837372df8b7b1dc56e160713fb1f8a926314a32c0b4ea7e771109eae3c",
+      "size": 8557366,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f774c7837372__app.exe",
+      "blob_path": "files/f774c7837372__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/55d3f3b95834__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f774c7837372__app.exe"
       ]
     }
   ],
