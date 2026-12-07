@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.4.15",
-  "published_at": "2026-12-08T00:40:25+08:00",
-  "notes": "v2.4.15: 城堡河岸三层硬芦苇墙（寻路重罚无路芦苇-3.50、巡航禁入路<0.08芦苇立即急刹找回手录主路、战斗新增COMBAT-V2:REEDS严禁离路追进芦苇荡）",
+  "version": "2.4.16",
+  "published_at": "2026-12-08T00:57:45+08:00",
+  "notes": "v2.4.16: 修复扫路中途连续被远距/隔海目标打断导致0秒重复重进6x60°的问题；同弯道重复失锁放宽14秒顺红箭头拐出",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "d82d0eb38c7463b3e0314256574d368c958ab4bece94d39795a713c1d25694d6",
+      "sha256": "d541c42182bed2066a4d2175c3a1d9a9b4b9f57306f9da5a51f9f6f2dc74bdb5",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d82d0eb38c74__base_library_08b7d3.zip",
-      "blob_path": "files/d82d0eb38c74__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d541c42182be__base_library_08b7d3.zip",
+      "blob_path": "files/d541c42182be__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d82d0eb38c74__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d541c42182be__base_library_08b7d3.zip"
       ]
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "78e242e811118f763be39ce7a478fdb981aaa3695e9a6a671619dd821f110b36",
-      "size": 8559064,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/78e242e81111__app.exe",
-      "blob_path": "files/78e242e81111__app.exe",
+      "sha256": "e675d946971b3a6e1e56487b9f4b0146eb793e3b30ce653b388eb49032d12d02",
+      "size": 8559627,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e675d946971b__app.exe",
+      "blob_path": "files/e675d946971b__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/78e242e81111__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e675d946971b__app.exe"
       ]
     }
   ],
