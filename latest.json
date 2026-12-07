@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.4.8",
-  "published_at": "2026-12-07T23:01:34+08:00",
-  "notes": "v2.4.8: 根治红箭头寻路失败后镜头歪斜导致反着走回出生点(45°起步即启用topdown红箭头识别+失败必按yaw精确还原原朝向)",
+  "version": "2.4.9",
+  "published_at": "2026-12-07T23:12:36+08:00",
+  "notes": "v2.4.9: 90°近身0次OCR瞬发开火+测距OCR提速8倍(根治站怪旁发呆2-4秒); 按高赞攻略改造工坊300%蓝产排产与市场优先卖普通高溢价品; 修复非16:9二次缩放与市场盲点出售; 45°偏侧先居中再抬俯角",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "d573e44ebbfa3e5ab3d04998570485e2f568684920c45350f6f6ef41593681c8",
+      "sha256": "0507f85d072fc40d3f53a300a24a82e8ae78a6d7e8c58fb14d6f4ad4e494b3ad",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d573e44ebbfa__base_library_08b7d3.zip",
-      "blob_path": "files/d573e44ebbfa__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0507f85d072f__base_library_08b7d3.zip",
+      "blob_path": "files/0507f85d072f__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d573e44ebbfa__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0507f85d072f__base_library_08b7d3.zip"
       ]
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "e7ae1239f625dcf9f5656190e79c9df889ebfd1e119e6f48844098c2c98cf61c",
-      "size": 8553987,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e7ae1239f625__app.exe",
-      "blob_path": "files/e7ae1239f625__app.exe",
+      "sha256": "bcfc9b03a2a2ed89363d0fef2956a36fc8edb5bdba99aa54d456513d824d699f",
+      "size": 8554333,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/bcfc9b03a2a2__app.exe",
+      "blob_path": "files/bcfc9b03a2a2__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e7ae1239f625__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bcfc9b03a2a2__app.exe"
       ]
     }
   ],
