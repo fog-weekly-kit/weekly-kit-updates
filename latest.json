@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.7.0",
-  "published_at": "2026-12-09T02:26:39+08:00",
-  "notes": "v2.7.0: 乌托邦导航全面升级为 3D 6DoF PnP 主控 + 1D 断层兜底架构；彻底删除旧版 1D 视差侧推 [NAV-V2:CENTER]，新增铺装路面无路草丛 1D REJOIN 否决护栏；重制纯净满密度 晦暗庄园 3D 地图（34,765 路标，0% 塌缩，清除 #23..#27 路边黑坡污染帧），根治第一关急弯跑偏进黑坡问题。",
+  "version": "2.7.1",
+  "published_at": "2026-12-09T02:38:59+08:00",
+  "notes": "v2.7.1: 3D 6DoF 导航新增一次性大角度一步到位转向（±175°×0.96，告别 45°/60° 小步凑角）；新增 FOLLOW_3D 滞回锁门禁（入锁≥20 / 维持≥12）防单帧瞬落让 1D 接管；新增 Pure-Pursuit 前向局部窗 [hw-4..hw+14] 杜绝回环图跨环跳段；同步全量 486 视角纯净版 晦暗庄园 3D 地图（含传送门与固定光球坐标）。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "932baadd493965fc83f994e9df0730a8e6d1550d4a04a88002be41253566d53b",
+      "sha256": "1e4dd5941c3c2d30de9cf227fef1e3752d99224ce785c2f81b0084e158a3acf4",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/932baadd4939__base_library_08b7d3.zip",
-      "blob_path": "files/932baadd4939__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/1e4dd5941c3c__base_library_08b7d3.zip",
+      "blob_path": "files/1e4dd5941c3c__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/932baadd4939__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/1e4dd5941c3c__base_library_08b7d3.zip"
       ]
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "path": "packs/vtr_routes/晦暗庄园_3d.npz",
-      "sha256": "fbea3eb4c622590955878261c69234927e33a824dbf0d36f8a0dfa42fdbfe617",
-      "size": 5555675,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/fbea3eb4c622__3d_07bfe7.npz",
-      "blob_path": "files/fbea3eb4c622__3d_07bfe7.npz",
+      "sha256": "dd69153c0a0d9734ea1b0f65afe9a0eea776740bc70e552686e8fb9c3858dbe8",
+      "size": 5556652,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/dd69153c0a0d__3d_07bfe7.npz",
+      "blob_path": "files/dd69153c0a0d__3d_07bfe7.npz",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/fbea3eb4c622__3d_07bfe7.npz"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/dd69153c0a0d__3d_07bfe7.npz"
       ]
     },
     {
@@ -393,13 +393,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "aa4a124be80d78db9d57a5a58d01d72e1fabba20df15393c05f5fee9d8bfcd86",
-      "size": 8594019,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/aa4a124be80d__app.exe",
-      "blob_path": "files/aa4a124be80d__app.exe",
+      "sha256": "279a552af9d757a2fbbf8d13743cc32114b9b78516af2c1e05ef593495656a75",
+      "size": 8594510,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/279a552af9d7__app.exe",
+      "blob_path": "files/279a552af9d7__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/aa4a124be80d__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/279a552af9d7__app.exe"
       ]
     }
   ],
