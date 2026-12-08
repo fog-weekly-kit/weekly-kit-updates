@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.6.1",
-  "published_at": "2026-12-08T22:15:53+08:00",
-  "notes": "v2.6.1: 修复城堡内铁路大亨右侧发车抽屉(出发)与顶部装扮广场共存导致围着肖恩反复走动问题+城堡空地第2步直调自动寻路+退出自动关抽屉不阻塞乌托邦按I",
+  "version": "2.6.2",
+  "published_at": "2026-12-09T01:32:07+08:00",
+  "notes": "v2.6.2: 修复大世界首次进城堡铁路大亨未自动寻路(自动二次点击直达肖恩)+修复城堡河岸滑入芦苇荡NO-REEDS自锁(连触3次背水跳越矮石坎爬回石板路)",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "18f9e8bc1dd2e7b5a1eabfe92173c02d6053a0661cbc999168e5d77a32ae7bfd",
+      "sha256": "162847342404cc73cf8c72d441f24d9d0297341605e470b525a92fc8990bd1dd",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/18f9e8bc1dd2__base_library_08b7d3.zip",
-      "blob_path": "files/18f9e8bc1dd2__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/162847342404__base_library_08b7d3.zip",
+      "blob_path": "files/162847342404__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/18f9e8bc1dd2__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/162847342404__base_library_08b7d3.zip"
       ]
     },
     {
@@ -393,13 +393,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "0e8eb74b2d2ff70f35b51ee25160977e86481f012574685b571138a7d2d1898d",
-      "size": 8591607,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0e8eb74b2d2f__app.exe",
-      "blob_path": "files/0e8eb74b2d2f__app.exe",
+      "sha256": "b025e2566dbd3b4955fcac7d43062216c1f64760557aaca2438b06a5478a33dc",
+      "size": 8592576,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/b025e2566dbd__app.exe",
+      "blob_path": "files/b025e2566dbd__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0e8eb74b2d2f__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/b025e2566dbd__app.exe"
       ]
     }
   ],
