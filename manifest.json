@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.6.0",
-  "published_at": "2026-12-08T20:49:10+08:00",
-  "notes": "v2.6.0: 全10生态纯净3D稀疏点云地图10/10全满贯+7图固定3D剧情脚本(非光球波次零空检/传送门坐标直指)+庄园#36灯柱BEND-UNPIN+意识岛屿#19交替横移脱困+远距传送门25度预靠近+战后0.18s极速回正(实测单层压至4分钟档零异常)",
+  "version": "2.6.1",
+  "published_at": "2026-12-08T22:15:53+08:00",
+  "notes": "v2.6.1: 修复城堡内铁路大亨右侧发车抽屉(出发)与顶部装扮广场共存导致围着肖恩反复走动问题+城堡空地第2步直调自动寻路+退出自动关抽屉不阻塞乌托邦按I",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "bf87bf5b8063cda24b883c2eb7eec3930f748873314738a69a369b520a752c98",
+      "sha256": "18f9e8bc1dd2e7b5a1eabfe92173c02d6053a0661cbc999168e5d77a32ae7bfd",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/bf87bf5b8063__base_library_08b7d3.zip",
-      "blob_path": "files/bf87bf5b8063__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/18f9e8bc1dd2__base_library_08b7d3.zip",
+      "blob_path": "files/18f9e8bc1dd2__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bf87bf5b8063__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/18f9e8bc1dd2__base_library_08b7d3.zip"
       ]
     },
     {
@@ -393,13 +393,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "a606b66e94e8cc18f793ba83fb1044cd26c26e2913971b806a892663cfc61354",
-      "size": 8591331,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a606b66e94e8__app.exe",
-      "blob_path": "files/a606b66e94e8__app.exe",
+      "sha256": "0e8eb74b2d2ff70f35b51ee25160977e86481f012574685b571138a7d2d1898d",
+      "size": 8591607,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0e8eb74b2d2f__app.exe",
+      "blob_path": "files/0e8eb74b2d2f__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a606b66e94e8__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0e8eb74b2d2f__app.exe"
       ]
     }
   ],
