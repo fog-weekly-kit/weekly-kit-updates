@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.7.2",
-  "published_at": "2026-12-09T02:46:03+08:00",
-  "notes": "v2.7.2: 恢复严格线性 <=12px/step 大角度一次到位微步（3ms/步），彻底消除游戏鼠标加速过冲；新增 3D 地图加载期手风琴折叠自检与单点尖刺剥离（sanitize_zone_polyline），自动跳过折叠区防止假 -150° 甩尾。",
+  "version": "2.7.3",
+  "published_at": "2026-12-09T03:05:30+08:00",
+  "notes": "v2.7.3: 修复新进层出生点(origin_locked, hw=0)被中后段3D分区反甩+174.8°撞墙问题；收紧跨断层切弦护栏(>8帧且>12m或>16m)；新增跑图零卡顿3D盲区自动采帧(hloc_feedback)与4项质检门禁离线增量补图闭环(hloc_auto_upgrade)；新增日志逐秒问题诊断引擎(log_audit --diagnose)与看门狗反跑/撞墙/出生点停滞实时告警。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "4b246bb51db39773543ed3aeaf00d2087e4c79208dce1e3b82c722dd584c5336",
+      "sha256": "8ca46dfe7580a1b29bc94abb11e17aa3cd65cf7ba32ccea5fe808186152db6a1",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4b246bb51db3__base_library_08b7d3.zip",
-      "blob_path": "files/4b246bb51db3__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/8ca46dfe7580__base_library_08b7d3.zip",
+      "blob_path": "files/8ca46dfe7580__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4b246bb51db3__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8ca46dfe7580__base_library_08b7d3.zip"
       ]
     },
     {
@@ -393,13 +393,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "f8f75dfb5f62e7a6081199300238ce029a7b09df6b39deacee1aed331aa84d90",
-      "size": 8596144,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f8f75dfb5f62__app.exe",
-      "blob_path": "files/f8f75dfb5f62__app.exe",
+      "sha256": "7111b994e8860157ca3e369e6e023d0feef232803f9805e2eb37bc1749f3288b",
+      "size": 8603839,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7111b994e886__app.exe",
+      "blob_path": "files/7111b994e886__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f8f75dfb5f62__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7111b994e886__app.exe"
       ]
     }
   ],
