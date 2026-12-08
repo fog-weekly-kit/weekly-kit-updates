@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.7.1",
-  "published_at": "2026-12-09T02:38:59+08:00",
-  "notes": "v2.7.1: 3D 6DoF 导航新增一次性大角度一步到位转向（±175°×0.96，告别 45°/60° 小步凑角）；新增 FOLLOW_3D 滞回锁门禁（入锁≥20 / 维持≥12）防单帧瞬落让 1D 接管；新增 Pure-Pursuit 前向局部窗 [hw-4..hw+14] 杜绝回环图跨环跳段；同步全量 486 视角纯净版 晦暗庄园 3D 地图（含传送门与固定光球坐标）。",
+  "version": "2.7.2",
+  "published_at": "2026-12-09T02:46:03+08:00",
+  "notes": "v2.7.2: 恢复严格线性 <=12px/step 大角度一次到位微步（3ms/步），彻底消除游戏鼠标加速过冲；新增 3D 地图加载期手风琴折叠自检与单点尖刺剥离（sanitize_zone_polyline），自动跳过折叠区防止假 -150° 甩尾。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "1e4dd5941c3c2d30de9cf227fef1e3752d99224ce785c2f81b0084e158a3acf4",
+      "sha256": "4b246bb51db39773543ed3aeaf00d2087e4c79208dce1e3b82c722dd584c5336",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/1e4dd5941c3c__base_library_08b7d3.zip",
-      "blob_path": "files/1e4dd5941c3c__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4b246bb51db3__base_library_08b7d3.zip",
+      "blob_path": "files/4b246bb51db3__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/1e4dd5941c3c__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4b246bb51db3__base_library_08b7d3.zip"
       ]
     },
     {
@@ -393,13 +393,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "279a552af9d757a2fbbf8d13743cc32114b9b78516af2c1e05ef593495656a75",
-      "size": 8594510,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/279a552af9d7__app.exe",
-      "blob_path": "files/279a552af9d7__app.exe",
+      "sha256": "f8f75dfb5f62e7a6081199300238ce029a7b09df6b39deacee1aed331aa84d90",
+      "size": 8596144,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f8f75dfb5f62__app.exe",
+      "blob_path": "files/f8f75dfb5f62__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/279a552af9d7__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f8f75dfb5f62__app.exe"
       ]
     }
   ],
