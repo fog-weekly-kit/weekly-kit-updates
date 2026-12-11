@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.7.26",
-  "published_at": "2026-12-12T03:23:06+08:00",
-  "notes": "v2.7.26: 回滚带全局副作用的提前切区与粉球早刹改动（恢复原丝滑巡航与100%开局粉球拾取），保留全部已验证精准修复。",
+  "version": "2.7.27",
+  "published_at": "2026-12-12 05:35:17 +08:00",
+  "notes": "v2.7.27 实机全通关验证版：1) 齐腰木栅栏/围栏死角连续4轮3D失锁强制物理脱困(90°→135°→165°)；2) 6/6 Boss战防厚血/护盾阶段4.4s误断一键辅助(放宽至12.0s并支持头顶血条回退)；3) 全流程1/6→6/6零阵亡零告警通关实测通过。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "6b9fab37e97ac1ff7b9b92c1882c1efd16f8840bd7aaabd94bbe4d2065768409",
+      "sha256": "70d535027f17fd5191bb3e7e08818a9025da7157347a655846edede84feae01f",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/6b9fab37e97a__base_library_08b7d3.zip",
-      "blob_path": "files/6b9fab37e97a__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/70d535027f17__base_library_08b7d3.zip",
+      "blob_path": "files/70d535027f17__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/6b9fab37e97a__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/70d535027f17__base_library_08b7d3.zip"
       ]
     },
     {
@@ -393,13 +393,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "61ac80610660cace19e46dd79a89fbea8d6d7c85928b0abb96fc7c11f767321d",
-      "size": 8745726,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/61ac80610660__app.exe",
-      "blob_path": "files/61ac80610660__app.exe",
+      "sha256": "fd62671e0352c62a2666f0be968c976b8913051af782a541853e616ccf20d785",
+      "size": 8745987,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/fd62671e0352__app.exe",
+      "blob_path": "files/fd62671e0352__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/61ac80610660__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/fd62671e0352__app.exe"
       ]
     }
   ],
