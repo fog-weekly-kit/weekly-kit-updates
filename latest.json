@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.7.23",
-  "published_at": "2026-12-11T23:20:08+08:00",
-  "notes": "v2.7.23: 自动剪除稀疏跳帧毒区与晦暗庄园Z7/意识岛屿Z5腐坏尾段（根治1/6路灯空气墙与2/6倒走），修复战后漏球（遍历全部未完成节点+0.48s刷新等待+6x60°零盲区快扫），根治Boss瞬移至背后时盲跑远离与空锚点误开火，防26m误读10m早翻90°并统一>=42°退战机械归零25°。",
+  "version": "2.7.25",
+  "published_at": "2026-12-12T03:11:27+08:00",
+  "notes": "v2.7.25: 禁掉多区无缝贴合处的旧直行盲跑过桥脚本（根治城堡河岸#6撞石墙）并收紧护送上限至2.0s；取消捡球强跳hw并将全前向失锁兜底放宽至hw-8（根治教堂田野#22误锁Z4主区）；修复停火与末怪倒地竞态误冲BOSS-CHARGE越过光球、boss_killed必扫光球与45°下26m误读11m；晦暗庄园#30改guard_wave消24s空转、开局粉球刹停提前至y>=585。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "b8c3ebcc9283a39acfeb8af1083fab67e654180f365c82dbf39da04406a2747f",
+      "sha256": "2b3724a39b05b723e369ad521b8e8b966f4b22415a292c3680b2caab12de7062",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/b8c3ebcc9283__base_library_08b7d3.zip",
-      "blob_path": "files/b8c3ebcc9283__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/2b3724a39b05__base_library_08b7d3.zip",
+      "blob_path": "files/2b3724a39b05__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/b8c3ebcc9283__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/2b3724a39b05__base_library_08b7d3.zip"
       ]
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "path": "packs/vtr_routes/晦暗庄园_3d.npz",
-      "sha256": "192d40197b5a1499bad01152a4d95d7d6efb663640be96a0b96866314920249e",
-      "size": 11077224,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/192d40197b5a__3d_07bfe7.npz",
-      "blob_path": "files/192d40197b5a__3d_07bfe7.npz",
+      "sha256": "221d57300af9ef29a1a523f5189939665c3ffd1ede90b9af744b182a69b2c902",
+      "size": 11077252,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/221d57300af9__3d_07bfe7.npz",
+      "blob_path": "files/221d57300af9__3d_07bfe7.npz",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/192d40197b5a__3d_07bfe7.npz"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/221d57300af9__3d_07bfe7.npz"
       ]
     },
     {
@@ -393,13 +393,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "ed2550b19e687480bf926803b77e719bf5c96b6ed4af76fcef46de078e5bcfad",
-      "size": 8744379,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ed2550b19e68__app.exe",
-      "blob_path": "files/ed2550b19e68__app.exe",
+      "sha256": "f10db7b76d792bff0f85a4fa651a47b6d825018f2fcb3c836564b899361934da",
+      "size": 8745792,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f10db7b76d79__app.exe",
+      "blob_path": "files/f10db7b76d79__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ed2550b19e68__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f10db7b76d79__app.exe"
       ]
     }
   ],
