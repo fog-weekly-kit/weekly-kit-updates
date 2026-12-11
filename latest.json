@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.7.25",
-  "published_at": "2026-12-12T03:11:27+08:00",
-  "notes": "v2.7.25: 禁掉多区无缝贴合处的旧直行盲跑过桥脚本（根治城堡河岸#6撞石墙）并收紧护送上限至2.0s；取消捡球强跳hw并将全前向失锁兜底放宽至hw-8（根治教堂田野#22误锁Z4主区）；修复停火与末怪倒地竞态误冲BOSS-CHARGE越过光球、boss_killed必扫光球与45°下26m误读11m；晦暗庄园#30改guard_wave消24s空转、开局粉球刹停提前至y>=585。",
+  "version": "2.7.26",
+  "published_at": "2026-12-12T03:23:06+08:00",
+  "notes": "v2.7.26: 回滚带全局副作用的提前切区与粉球早刹改动（恢复原丝滑巡航与100%开局粉球拾取），保留全部已验证精准修复。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "2b3724a39b05b723e369ad521b8e8b966f4b22415a292c3680b2caab12de7062",
+      "sha256": "6b9fab37e97ac1ff7b9b92c1882c1efd16f8840bd7aaabd94bbe4d2065768409",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/2b3724a39b05__base_library_08b7d3.zip",
-      "blob_path": "files/2b3724a39b05__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/6b9fab37e97a__base_library_08b7d3.zip",
+      "blob_path": "files/6b9fab37e97a__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/2b3724a39b05__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/6b9fab37e97a__base_library_08b7d3.zip"
       ]
     },
     {
@@ -393,13 +393,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "f10db7b76d792bff0f85a4fa651a47b6d825018f2fcb3c836564b899361934da",
-      "size": 8745792,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f10db7b76d79__app.exe",
-      "blob_path": "files/f10db7b76d79__app.exe",
+      "sha256": "61ac80610660cace19e46dd79a89fbea8d6d7c85928b0abb96fc7c11f767321d",
+      "size": 8745726,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/61ac80610660__app.exe",
+      "blob_path": "files/61ac80610660__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f10db7b76d79__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/61ac80610660__app.exe"
       ]
     }
   ],
