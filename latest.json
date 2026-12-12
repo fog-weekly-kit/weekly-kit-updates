@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.7.27",
-  "published_at": "2026-12-12 05:35:17 +08:00",
-  "notes": "v2.7.27 实机全通关验证版：1) 齐腰木栅栏/围栏死角连续4轮3D失锁强制物理脱困(90°→135°→165°)；2) 6/6 Boss战防厚血/护盾阶段4.4s误断一键辅助(放宽至12.0s并支持头顶血条回退)；3) 全流程1/6→6/6零阵亡零告警通关实测通过。",
+  "version": "2.8.0",
+  "published_at": "2026-12-12 12:01:42 +08:00",
+  "notes": "v2.8.0 多机与全职业通用版：1) 进本自动 0.6s 视角灵敏度标定（兼容不同 DPI/灵敏度）；2) 职业攻击射程一键切换（远程 12m / 中距 9m / 近战 5m）；3) 非 16:9 画面启动提示；4) 脱敏日志自动/手动一键回传（角色名/UID/路径本地自动打码）。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "70d535027f17fd5191bb3e7e08818a9025da7157347a655846edede84feae01f",
+      "sha256": "e691b0ac7670cd241bed9e9687ed64d95d01af5b6672f4d25280a03449d99e36",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/70d535027f17__base_library_08b7d3.zip",
-      "blob_path": "files/70d535027f17__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e691b0ac7670__base_library_08b7d3.zip",
+      "blob_path": "files/e691b0ac7670__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/70d535027f17__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e691b0ac7670__base_library_08b7d3.zip"
       ]
     },
     {
@@ -136,6 +136,17 @@
       "kind": "file",
       "mirrors": [
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/6a2ff6b15705__fragment_strategy_9d6748.json"
+      ]
+    },
+    {
+      "path": "packs/telemetry.key",
+      "sha256": "0c5861c71f29417478da469f617d3f022f25ed7fbd6c736e6b0dad3fdd22c776",
+      "size": 126,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0c5861c71f29__telemetry_d5e5ad.key",
+      "blob_path": "files/0c5861c71f29__telemetry_d5e5ad.key",
+      "kind": "file",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0c5861c71f29__telemetry_d5e5ad.key"
       ]
     },
     {
@@ -393,13 +404,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "fd62671e0352c62a2666f0be968c976b8913051af782a541853e616ccf20d785",
-      "size": 8745987,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/fd62671e0352__app.exe",
-      "blob_path": "files/fd62671e0352__app.exe",
+      "sha256": "658d2872d7c4c36c817a85369d40cbb46e46bb6109bca81ab1ea690a99a46818",
+      "size": 8784448,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/658d2872d7c4__app.exe",
+      "blob_path": "files/658d2872d7c4__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/fd62671e0352__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/658d2872d7c4__app.exe"
       ]
     }
   ],
