@@ -1,5 +1,6 @@
 {
   "manifest_urls": [
+    "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/manifest.json",
     "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/manifest.json",
     "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/manifest.json"
   ],
