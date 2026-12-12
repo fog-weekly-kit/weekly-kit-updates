@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.8.0",
-  "published_at": "2026-12-12 12:01:42 +08:00",
-  "notes": "v2.8.0 多机与全职业通用版：1) 进本自动 0.6s 视角灵敏度标定（兼容不同 DPI/灵敏度）；2) 职业攻击射程一键切换（远程 12m / 中距 9m / 近战 5m）；3) 非 16:9 画面启动提示；4) 脱敏日志自动/手动一键回传（角色名/UID/路径本地自动打码）。",
+  "version": "2.8.1",
+  "published_at": "2026-12-12T12:57:04+08:00",
+  "notes": "v2.8.1: 精准化顶部 Boss 血条检测，彻底修复 5/6 城堡河岸红花瓣空气墙与 3/6 陵园秋叶误判 boss_hud 引发的导航中断抖动，保留 100%~1% 残血 Boss 检测（1080p/720p/900p/1440p）。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "e691b0ac7670cd241bed9e9687ed64d95d01af5b6672f4d25280a03449d99e36",
+      "sha256": "8cbfb75194e6dcd6aa11063d8a8edf0585a08cd01baa05dcd8b93ae4a9fb3bef",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e691b0ac7670__base_library_08b7d3.zip",
-      "blob_path": "files/e691b0ac7670__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/8cbfb75194e6__base_library_08b7d3.zip",
+      "blob_path": "files/8cbfb75194e6__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e691b0ac7670__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8cbfb75194e6__base_library_08b7d3.zip"
       ]
     },
     {
@@ -404,13 +404,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "658d2872d7c4c36c817a85369d40cbb46e46bb6109bca81ab1ea690a99a46818",
-      "size": 8784448,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/658d2872d7c4__app.exe",
-      "blob_path": "files/658d2872d7c4__app.exe",
+      "sha256": "4c6cae6073c1969915d314f0f3435ea1dc19bed1023eafd2be279ddae96fa1c1",
+      "size": 8785210,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4c6cae6073c1__app.exe",
+      "blob_path": "files/4c6cae6073c1__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/658d2872d7c4__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4c6cae6073c1__app.exe"
       ]
     }
   ],
