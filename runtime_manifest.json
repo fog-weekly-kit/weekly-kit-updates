@@ -1,78 +1,85 @@
 {
   "schema_version": 1,
-  "published_at": "2026-12-12T13:48:54+08:00",
+  "published_at": "2026-12-12T16:44:50+08:00",
   "file_count": 1049,
   "zip_size": 114004681,
-  "zip_sha256": "c991d70daa271d820bb4d68f9f0b1abffda42e6c98d5fd3193190b8dbaf53824",
+  "zip_sha256": "01d1383a901eb7938db7e8e2ea7a68d8a1aaa8eeb84700810b3772e20b4c3399",
   "chunks": [
     {
       "index": 1,
       "size": 18874368,
-      "sha256": "be068fb9542e0729183ed120fdcebf96b55524ffa0e9106f1b0d4690fd6faf61",
-      "blob_path": "runtime/c991d70daa27__part01.bin",
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/c991d70daa27__part01.bin",
+      "sha256": "3b38b68c143653116e77698431e617dd670f45ca63adcffe9dedd1c420455f74",
+      "blob_path": "runtime/01d1383a901e__part01.bin",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/01d1383a901e__part01.bin",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/c991d70daa27__part01.bin"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/runtime/01d1383a901e__part01.bin",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/01d1383a901e__part01.bin"
       ]
     },
     {
       "index": 2,
       "size": 18874368,
       "sha256": "950905f7693e675f107cd5e14c30f60d2fd555fe420cec2e6bd80cec1773ee71",
-      "blob_path": "runtime/c991d70daa27__part02.bin",
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/c991d70daa27__part02.bin",
+      "blob_path": "runtime/01d1383a901e__part02.bin",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/01d1383a901e__part02.bin",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/c991d70daa27__part02.bin"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/runtime/01d1383a901e__part02.bin",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/01d1383a901e__part02.bin"
       ]
     },
     {
       "index": 3,
       "size": 18874368,
-      "sha256": "205c8bc4f247b682d1e113fe874dcfa4a3f4e2595a0bca69e888aaf77c7486b6",
-      "blob_path": "runtime/c991d70daa27__part03.bin",
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/c991d70daa27__part03.bin",
+      "sha256": "ff33b60b7c96a94ad03cc8d5f908a1f7c7b15f92546adcb6f60da7db5d9b14bf",
+      "blob_path": "runtime/01d1383a901e__part03.bin",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/01d1383a901e__part03.bin",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/c991d70daa27__part03.bin"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/runtime/01d1383a901e__part03.bin",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/01d1383a901e__part03.bin"
       ]
     },
     {
       "index": 4,
       "size": 18874368,
-      "sha256": "da729dc8a3befa7c78ecb3c83fff57aa944f9c5a8b8d8483dd81e326862b1d53",
-      "blob_path": "runtime/c991d70daa27__part04.bin",
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/c991d70daa27__part04.bin",
+      "sha256": "e5c7001b855f79afce5d074a0a5ef64a488f7b30e55300bfe8830339f390bfbf",
+      "blob_path": "runtime/01d1383a901e__part04.bin",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/01d1383a901e__part04.bin",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/c991d70daa27__part04.bin"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/runtime/01d1383a901e__part04.bin",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/01d1383a901e__part04.bin"
       ]
     },
     {
       "index": 5,
       "size": 18874368,
-      "sha256": "fd2d35c1c56b7c93d72abc06718f5dd0845cb308a7a28d5125e7a5aaaf4e768a",
-      "blob_path": "runtime/c991d70daa27__part05.bin",
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/c991d70daa27__part05.bin",
+      "sha256": "b37c323a7b01e2c6440cb7e0855811ce3c9fc177c0a625995f86cccc7d0dfc8d",
+      "blob_path": "runtime/01d1383a901e__part05.bin",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/01d1383a901e__part05.bin",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/c991d70daa27__part05.bin"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/runtime/01d1383a901e__part05.bin",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/01d1383a901e__part05.bin"
       ]
     },
     {
       "index": 6,
       "size": 18874368,
-      "sha256": "fd9b5b03bbf9619b3443c25e579505fe6a283f4945b13841b6686839a3ca86ae",
-      "blob_path": "runtime/c991d70daa27__part06.bin",
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/c991d70daa27__part06.bin",
+      "sha256": "ade74ba9eef8234233c3c2047ebf8407623edd96e9c6d4def15fe2e699a20649",
+      "blob_path": "runtime/01d1383a901e__part06.bin",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/01d1383a901e__part06.bin",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/c991d70daa27__part06.bin"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/runtime/01d1383a901e__part06.bin",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/01d1383a901e__part06.bin"
       ]
     },
     {
       "index": 7,
       "size": 758473,
-      "sha256": "2b8dd27d887a1a3fa17673ab0f26c269ae837f3a6317e9df0975d9119d7d53b8",
-      "blob_path": "runtime/c991d70daa27__part07.bin",
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/c991d70daa27__part07.bin",
+      "sha256": "0da85312765cd5869aada3484e0a7567bf14979ba98036566af056b6538543a2",
+      "blob_path": "runtime/01d1383a901e__part07.bin",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/runtime/01d1383a901e__part07.bin",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/c991d70daa27__part07.bin"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/runtime/01d1383a901e__part07.bin",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/runtime/01d1383a901e__part07.bin"
       ]
     }
   ]
