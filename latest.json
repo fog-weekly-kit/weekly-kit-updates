@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.8.2",
-  "published_at": "2026-12-12T13:45:01+08:00",
-  "notes": "v2.8.2: 新增授权验证码激活与远程吊销机制（绑定本机硬件指纹，支持在线下载器一键免二次激活）。",
+  "version": "2.8.3",
+  "published_at": "2026-12-12T14:05:31+08:00",
+  "notes": "v2.8.3: 修复俱乐部「秘仪奉献」领取赠礼误点横幅左侧说明文字 (1622, 185) 的问题，严格精准命中右侧金色「领取」按钮 (1801, 198) 并支持未领到自动补点。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "5323ef674296b26fe9a0163b053156a7c0dde2709f9585d4241e09e54cdc5aa5",
+      "sha256": "e0955ac97889f8b35a4e98ce00d21ea0f56a10efd6c503ae17bee61627634d6b",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/5323ef674296__base_library_08b7d3.zip",
-      "blob_path": "files/5323ef674296__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e0955ac97889__base_library_08b7d3.zip",
+      "blob_path": "files/e0955ac97889__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5323ef674296__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e0955ac97889__base_library_08b7d3.zip"
       ]
     },
     {
@@ -404,13 +404,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "3a3c96dd4b2a34aca8442f55e8a48d533acca22779cb9311c38a51b2eb4ada83",
-      "size": 8798068,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3a3c96dd4b2a__app.exe",
-      "blob_path": "files/3a3c96dd4b2a__app.exe",
+      "sha256": "c68ef617314f51161226b87d3518b4329c8b2c60fedb52d51aa2f0a2f53a8539",
+      "size": 8798995,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c68ef617314f__app.exe",
+      "blob_path": "files/c68ef617314f__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3a3c96dd4b2a__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c68ef617314f__app.exe"
       ]
     }
   ],
