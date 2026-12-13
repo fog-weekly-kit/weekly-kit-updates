@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.5",
+  "version": "2.8.6",
   "published_at": "2026-12-12T16:43:50+08:00",
-  "notes": "v2.8.5: 全面接入国内阿里云 OSS 高速下载主节点（保留 GitHub/jsDelivr 自动兜底），首次安装与一键更新提速数十倍。",
+  "notes": "v2.8.6 乌托邦专项防卡死修复：\n1. 修复脚后方「残存记忆」在 25°↔45° 切换时因裁剪下界丢失导致的原地乒乓卡死（放宽浮标裁剪底边，贴身脚后目标直接 90° 俯瞰拾取）\n2. 修复意识岛屿八角石台 Z6 #56 弱内点被大角度阈值拒收与镂空栏杆误判开阔地问题（12×30° 环视顺带记录地面红箭头，直指楼梯口）\n3. 修复 1/6 晦暗庄园阵亡复活后卡在出生点石柱凉亭问题（出生点复苏自动锁定朝向并稳步走出凉亭，同时兼容石柱遮挡的开局粉球标签）\n4. 修复视角灵敏度自动标定首帧失败后不再重试的问题，未标定时将在后续空闲归零时自动补测适配本机分辨率/DPI",
   "files": [
     {
       "path": "_internal/base_library.zip",
@@ -447,16 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "d022e81f99acac744cfe9e2a9fededd5b5794d431603a56fda6d201e79ba1078",
-      "size": 8800894,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d022e81f99ac__app.exe",
-      "blob_path": "files/d022e81f99ac__app.exe",
+      "sha256": "8acd9efde6e06b997112c80ae3b110f9b65d79eb281ce31a09090fb0606648b3",
+      "size": 8853767,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/8acd9efde6e0__app.exe",
+      "blob_path": "files/8acd9efde6e0__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/d022e81f99ac__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d022e81f99ac__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/8acd9efde6e0__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8acd9efde6e0__app.exe"
       ]
     }
   ],
-  "delete": []
+  "delete": [],
+  "released_at": "2026-12-14 01:07:09 +08:00"
 }
