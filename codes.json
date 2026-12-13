@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "salt": "lotm-wk-v1",
-  "updated_at": "2026-12-12T16:42:15+08:00",
+  "updated_at": "2026-12-13T20:47:57+08:00",
   "codes": [
     {
       "id": "c01",
@@ -42,6 +42,18 @@
     {
       "id": "c07",
       "hash": "72f119f281b2e08d3529c34cfa81f7f097b91a774bf991e19053f4d257acb9f8",
+      "expires_at": "",
+      "revoked": false
+    },
+    {
+      "id": "c08",
+      "hash": "83e91755a929a7b856b185093d09e3aba9e92ee0eacf670719b17d4c5e45f034",
+      "expires_at": "",
+      "revoked": false
+    },
+    {
+      "id": "c09",
+      "hash": "2ef58d294e53bb2edf725ea977883336caf9f3093c9aa19762a8d20945960a21",
       "expires_at": "",
       "revoked": false
     }
