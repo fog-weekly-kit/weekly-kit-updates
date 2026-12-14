@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.8",
+  "version": "2.8.9",
   "published_at": "2026-12-12T16:43:50+08:00",
-  "notes": "v2.8.8 紧急回滚修复：\n1. 彻底回滚 v2.8.6 引入的 3D 环视弱红箭头覆盖脱困转角补丁，完全恢复 v2.8.5 稳定寻路逻辑（修复教堂田野等花草地图误认假红箭头撞墙）\n2. 完整保留脚后光球 90° 拾取修复、复活出亭、铁路大亨防卡死与策略优化、工坊 MAX 出售、启动自动更新及全任务自动脱敏日志",
+  "notes": "v2.8.9 单点隔离修复：\n1. 仅针对「意识岛屿」八角石台段 (hw=#52..#62) 做严格单点隔离修复，支持弱纹理 Z6 锁回与楼梯口红箭头导向脱困，对其他 9 张图及本图其余路段物理 0 影响",
   "files": [
     {
       "path": "_internal/base_library.zip",
@@ -447,17 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "87571e953066c5e6fabccd9d7d46122e87a4fd50d962437eab86d9570fe93ce8",
-      "size": 8856538,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/87571e953066__app.exe",
-      "blob_path": "files/87571e953066__app.exe",
+      "sha256": "0664afaf7337643a096cb34875c153936c17c88f06cefc2f353ab0082fc8c69c",
+      "size": 8857206,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0664afaf7337__app.exe",
+      "blob_path": "files/0664afaf7337__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/87571e953066__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/87571e953066__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0664afaf7337__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0664afaf7337__app.exe"
       ]
     }
   ],
   "delete": [],
-  "released_at": "2026-12-14 21:11:59 +08:00"
+  "released_at": "2026-12-14 21:29:37 +08:00"
 }
