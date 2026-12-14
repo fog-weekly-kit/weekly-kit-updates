@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.8.11",
-  "published_at": "2026-12-14T22:44:11+08:00",
-  "notes": "v2.8.11 精确修复：\n1. 乌托邦光球：补全入战红线直打（TETHER_IN_RANGE）爆发清怪后的战后拾球触发，并修复提前开怪（如 5/6 残破村庄 #2 清 WP#1）漏判光球问题；\n2. 战斗射程与防 OCR 远距空打：远程默认射程 15m（保留 9m/5m），小怪/Boss/入战红线统一接入 90ms 双帧 OCR 防截断复核；\n3. 3D 寻路保持纯净 v2.8.5（零启发式补丁）。",
+  "version": "2.8.12",
+  "published_at": "2026-12-14T23:00:35+08:00",
+  "notes": "v2.8.12 紧急修复：\n1. 修复「远程默认 (15m)」因包含子串 5m 被误解析为 5m 近战的解析 Bug；\n2. 包含 v2.8.10/2.8.11 的全部修复（提前开怪/入战红线爆发光球修复、15m 防 OCR 远距截断双帧复核、纯净 v2.8.5 3D 寻路）。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "724185023dc59bc0a572129d5692029026d23e763565bdf71d891e2f8ccdd8a7",
+      "sha256": "d71dd609145fe0d92bd879a0f01f3b959ba5fdea305a0c9de5f8e723b72bdea5",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/724185023dc5__base_library_08b7d3.zip",
-      "blob_path": "files/724185023dc5__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d71dd609145f__base_library_08b7d3.zip",
+      "blob_path": "files/d71dd609145f__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/724185023dc5__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/724185023dc5__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/d71dd609145f__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d71dd609145f__base_library_08b7d3.zip"
       ]
     },
     {
@@ -447,17 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "2400b25a737ab0fbe90fa72165583b8b5cbf42d8581bd701da3acf1d59963d19",
-      "size": 8857406,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/2400b25a737a__app.exe",
-      "blob_path": "files/2400b25a737a__app.exe",
+      "sha256": "38276ba6167610391f7819d1c8a4b7356a26d31b67d3dea60593af82ded57a00",
+      "size": 8857461,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/38276ba61676__app.exe",
+      "blob_path": "files/38276ba61676__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/2400b25a737a__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/2400b25a737a__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/38276ba61676__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/38276ba61676__app.exe"
       ]
     }
   ],
   "delete": [],
-  "released_at": "2026-12-14T22:44:11+08:00"
+  "released_at": "2026-12-14T23:00:35+08:00"
 }
