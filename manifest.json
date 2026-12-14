@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.7",
+  "version": "2.8.8",
   "published_at": "2026-12-12T16:43:50+08:00",
-  "notes": "v2.8.7 全面升级（启动自动更新 + 全任务自动日志 + 铁路/工坊修复）：\n1. 新增启动自动增量更新：以后每次打开助手检测到新版会自动秒更重启，无需再手动点更新\n2. 全任务自动脱敏日志回收：覆盖工坊/市场/铁路/俱乐部/秘偶/乌托邦，出现失败、跳过、异常或中途手动急停自动回传现场日志\n3. 修复铁路大亨协议未达标「结束本局」界面卡死不退出的问题，并按攻略优化缺现金流时的绿价变现、稳健协议兜底与策略卡停刷\n4. 优化城堡市场全卖库存直点 MAX 并收紧数量读回框，避免误拼读旁边数字反复重输",
+  "notes": "v2.8.8 紧急回滚修复：\n1. 彻底回滚 v2.8.6 引入的 3D 环视弱红箭头覆盖脱困转角补丁，完全恢复 v2.8.5 稳定寻路逻辑（修复教堂田野等花草地图误认假红箭头撞墙）\n2. 完整保留脚后光球 90° 拾取修复、复活出亭、铁路大亨防卡死与策略优化、工坊 MAX 出售、启动自动更新及全任务自动脱敏日志",
   "files": [
     {
       "path": "_internal/base_library.zip",
@@ -447,17 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "176acb88d3499bb9d8e7fe89bf0471078444415d94a290ef09ff6ab2328218d4",
-      "size": 8857378,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/176acb88d349__app.exe",
-      "blob_path": "files/176acb88d349__app.exe",
+      "sha256": "87571e953066c5e6fabccd9d7d46122e87a4fd50d962437eab86d9570fe93ce8",
+      "size": 8856538,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/87571e953066__app.exe",
+      "blob_path": "files/87571e953066__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/176acb88d349__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/176acb88d349__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/87571e953066__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/87571e953066__app.exe"
       ]
     }
   ],
   "delete": [],
-  "released_at": "2026-12-14 18:44:36 +08:00"
+  "released_at": "2026-12-14 21:11:59 +08:00"
 }
