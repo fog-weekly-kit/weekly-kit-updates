@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.6",
+  "version": "2.8.7",
   "published_at": "2026-12-12T16:43:50+08:00",
-  "notes": "v2.8.6 乌托邦专项防卡死修复：\n1. 修复脚后方「残存记忆」在 25°↔45° 切换时因裁剪下界丢失导致的原地乒乓卡死（放宽浮标裁剪底边，贴身脚后目标直接 90° 俯瞰拾取）\n2. 修复意识岛屿八角石台 Z6 #56 弱内点被大角度阈值拒收与镂空栏杆误判开阔地问题（12×30° 环视顺带记录地面红箭头，直指楼梯口）\n3. 修复 1/6 晦暗庄园阵亡复活后卡在出生点石柱凉亭问题（出生点复苏自动锁定朝向并稳步走出凉亭，同时兼容石柱遮挡的开局粉球标签）\n4. 修复视角灵敏度自动标定首帧失败后不再重试的问题，未标定时将在后续空闲归零时自动补测适配本机分辨率/DPI",
+  "notes": "v2.8.7 全面升级（启动自动更新 + 全任务自动日志 + 铁路/工坊修复）：\n1. 新增启动自动增量更新：以后每次打开助手检测到新版会自动秒更重启，无需再手动点更新\n2. 全任务自动脱敏日志回收：覆盖工坊/市场/铁路/俱乐部/秘偶/乌托邦，出现失败、跳过、异常或中途手动急停自动回传现场日志\n3. 修复铁路大亨协议未达标「结束本局」界面卡死不退出的问题，并按攻略优化缺现金流时的绿价变现、稳健协议兜底与策略卡停刷\n4. 优化城堡市场全卖库存直点 MAX 并收紧数量读回框，避免误拼读旁边数字反复重输",
   "files": [
     {
       "path": "_internal/base_library.zip",
@@ -447,17 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "8acd9efde6e06b997112c80ae3b110f9b65d79eb281ce31a09090fb0606648b3",
-      "size": 8853767,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/8acd9efde6e0__app.exe",
-      "blob_path": "files/8acd9efde6e0__app.exe",
+      "sha256": "176acb88d3499bb9d8e7fe89bf0471078444415d94a290ef09ff6ab2328218d4",
+      "size": 8857378,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/176acb88d349__app.exe",
+      "blob_path": "files/176acb88d349__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/8acd9efde6e0__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8acd9efde6e0__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/176acb88d349__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/176acb88d349__app.exe"
       ]
     }
   ],
   "delete": [],
-  "released_at": "2026-12-14 01:07:09 +08:00"
+  "released_at": "2026-12-14 18:44:36 +08:00"
 }
