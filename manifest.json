@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.8.13",
-  "published_at": "2026-12-15T00:15:58+08:00",
-  "notes": "v2.8.13 3D 地图补录更新：\n1. 补录「城堡河岸」帐篷岔路口→右拐石阶上桥（#3..#11）123 视角 3D 连续桥接区（Z12，9743 路标，align=1.00），彻底消除过桥前接缝撞墙问题（零寻路代码改动）。",
+  "version": "2.8.14",
+  "published_at": "2026-12-15T00:56:41+08:00",
+  "notes": "v2.8.14 全图 3D 接缝加固 & 6/6 Boss 广场修复：\n1. 5 张图新增 8 处跨缝 3D 连续桥接区：意识岛屿八角台(#51..#66, 214视角)、郊野林地(#12..#32, 361视角)、城堡河岸(#38..#48, 51视角)、寂静陵园(#0..#9, 166视角)、教堂田野(#18..#30, 79视角)，零寻路代码改动；\n2. 修复 6/6 终局广场看门狗误触发 360° 找门以及 Boss 首帧未见血条秒退落回原地转圈的问题。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "b7bfcf842771ee715623a1864e4dfa081112c28bd0ac5cc620eb3a15c5d42103",
+      "sha256": "e37874848c66446c838c7aad3c721cecb7b26047f09b69912dd9e88fd42e08f1",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/b7bfcf842771__base_library_08b7d3.zip",
-      "blob_path": "files/b7bfcf842771__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e37874848c66__base_library_08b7d3.zip",
+      "blob_path": "files/e37874848c66__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/b7bfcf842771__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/b7bfcf842771__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/e37874848c66__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e37874848c66__base_library_08b7d3.zip"
       ]
     },
     {
@@ -219,14 +219,14 @@
     },
     {
       "path": "packs/vtr_routes/城堡河岸_3d.npz",
-      "sha256": "de24fb3b1b1bd2600c60162f94347fc7bd59de7f08216c9418503b79379b8a3f",
-      "size": 6505267,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/de24fb3b1b1b__3d_614c74.npz",
-      "blob_path": "files/de24fb3b1b1b__3d_614c74.npz",
+      "sha256": "b70be6bafe08cc594cc2f0568f12399553a9aeddab21314dc631e71c1ecc623d",
+      "size": 7023311,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/b70be6bafe08__3d_614c74.npz",
+      "blob_path": "files/b70be6bafe08__3d_614c74.npz",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/de24fb3b1b1b__3d_614c74.npz",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/de24fb3b1b1b__3d_614c74.npz"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/b70be6bafe08__3d_614c74.npz",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/b70be6bafe08__3d_614c74.npz"
       ]
     },
     {
@@ -243,14 +243,14 @@
     },
     {
       "path": "packs/vtr_routes/寂静陵园_3d.npz",
-      "sha256": "ff11de0f3ef83dfd306a450adbed134445606a0a74bc0e87e268d9ad987b80ab",
-      "size": 7408097,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ff11de0f3ef8__3d_57f2e6.npz",
-      "blob_path": "files/ff11de0f3ef8__3d_57f2e6.npz",
+      "sha256": "9ab76153e602c4dc4e46ae8de3c2dd7720a389a89f7ad466fb13b784954fd705",
+      "size": 8757877,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9ab76153e602__3d_57f2e6.npz",
+      "blob_path": "files/9ab76153e602__3d_57f2e6.npz",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ff11de0f3ef8__3d_57f2e6.npz",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ff11de0f3ef8__3d_57f2e6.npz"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9ab76153e602__3d_57f2e6.npz",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9ab76153e602__3d_57f2e6.npz"
       ]
     },
     {
@@ -267,14 +267,14 @@
     },
     {
       "path": "packs/vtr_routes/意识岛屿_3d.npz",
-      "sha256": "4e5142f51dc64e04473a4179ffe77dafd912554651b1ae6d61cf1c1ea5d52973",
-      "size": 9132032,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4e5142f51dc6__3d_a92ebf.npz",
-      "blob_path": "files/4e5142f51dc6__3d_a92ebf.npz",
+      "sha256": "b416bc62b36252b5e16effa3fabb5b06aaa833d49feb7606076ffa447b9e7fa8",
+      "size": 10895644,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/b416bc62b362__3d_a92ebf.npz",
+      "blob_path": "files/b416bc62b362__3d_a92ebf.npz",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/4e5142f51dc6__3d_a92ebf.npz",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4e5142f51dc6__3d_a92ebf.npz"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/b416bc62b362__3d_a92ebf.npz",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/b416bc62b362__3d_a92ebf.npz"
       ]
     },
     {
@@ -291,14 +291,14 @@
     },
     {
       "path": "packs/vtr_routes/教堂田野_3d.npz",
-      "sha256": "1af09a5f7e5154534463b0b9eb199820c98a12229c77404b7c5b5184779b85ff",
-      "size": 4642559,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/1af09a5f7e51__3d_8a6607.npz",
-      "blob_path": "files/1af09a5f7e51__3d_8a6607.npz",
+      "sha256": "9b2eeda9c52e4994a0e98df6c2d33eb566eabe2d84714f991522f181898a24aa",
+      "size": 5206746,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9b2eeda9c52e__3d_8a6607.npz",
+      "blob_path": "files/9b2eeda9c52e__3d_8a6607.npz",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/1af09a5f7e51__3d_8a6607.npz",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/1af09a5f7e51__3d_8a6607.npz"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9b2eeda9c52e__3d_8a6607.npz",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9b2eeda9c52e__3d_8a6607.npz"
       ]
     },
     {
@@ -399,14 +399,14 @@
     },
     {
       "path": "packs/vtr_routes/郊野林地_3d.npz",
-      "sha256": "053e7143ad4c5337a008a5ea3ef3f3f692828ad6131cad32a3cb86ecf08b3e3b",
-      "size": 8808028,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/053e7143ad4c__3d_a30f12.npz",
-      "blob_path": "files/053e7143ad4c__3d_a30f12.npz",
+      "sha256": "0c3ed0a550a5da47942e467e31eeace7cde6b510ccc5ce2b7dc1bc5454d91095",
+      "size": 13420189,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0c3ed0a550a5__3d_a30f12.npz",
+      "blob_path": "files/0c3ed0a550a5__3d_a30f12.npz",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/053e7143ad4c__3d_a30f12.npz",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/053e7143ad4c__3d_a30f12.npz"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0c3ed0a550a5__3d_a30f12.npz",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0c3ed0a550a5__3d_a30f12.npz"
       ]
     },
     {
@@ -447,17 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "15fe4b70f5063bdd317da844b27eecf54264c83d458cd0d45d292e0e3d0086f9",
-      "size": 8857461,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/15fe4b70f506__app.exe",
-      "blob_path": "files/15fe4b70f506__app.exe",
+      "sha256": "5baaeef14448cbb25274997f93b7764fbaf67993162a5b3208042b32e9a011f8",
+      "size": 8857820,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/5baaeef14448__app.exe",
+      "blob_path": "files/5baaeef14448__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/15fe4b70f506__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/15fe4b70f506__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/5baaeef14448__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5baaeef14448__app.exe"
       ]
     }
   ],
   "delete": [],
-  "released_at": "2026-12-15T00:15:58+08:00"
+  "released_at": "2026-12-15T00:56:41+08:00"
 }
