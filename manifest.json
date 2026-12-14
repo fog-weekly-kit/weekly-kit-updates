@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.8.12",
-  "published_at": "2026-12-14T23:00:35+08:00",
-  "notes": "v2.8.12 紧急修复：\n1. 修复「远程默认 (15m)」因包含子串 5m 被误解析为 5m 近战的解析 Bug；\n2. 包含 v2.8.10/2.8.11 的全部修复（提前开怪/入战红线爆发光球修复、15m 防 OCR 远距截断双帧复核、纯净 v2.8.5 3D 寻路）。",
+  "version": "2.8.13",
+  "published_at": "2026-12-15T00:15:58+08:00",
+  "notes": "v2.8.13 3D 地图补录更新：\n1. 补录「城堡河岸」帐篷岔路口→右拐石阶上桥（#3..#11）123 视角 3D 连续桥接区（Z12，9743 路标，align=1.00），彻底消除过桥前接缝撞墙问题（零寻路代码改动）。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "d71dd609145fe0d92bd879a0f01f3b959ba5fdea305a0c9de5f8e723b72bdea5",
+      "sha256": "b7bfcf842771ee715623a1864e4dfa081112c28bd0ac5cc620eb3a15c5d42103",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d71dd609145f__base_library_08b7d3.zip",
-      "blob_path": "files/d71dd609145f__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/b7bfcf842771__base_library_08b7d3.zip",
+      "blob_path": "files/b7bfcf842771__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/d71dd609145f__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d71dd609145f__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/b7bfcf842771__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/b7bfcf842771__base_library_08b7d3.zip"
       ]
     },
     {
@@ -219,14 +219,14 @@
     },
     {
       "path": "packs/vtr_routes/城堡河岸_3d.npz",
-      "sha256": "732747967e78a8fb8b052dc22967bd518e2e65155ff7ad5a31ed87c652215c98",
-      "size": 5169256,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/732747967e78__3d_614c74.npz",
-      "blob_path": "files/732747967e78__3d_614c74.npz",
+      "sha256": "de24fb3b1b1bd2600c60162f94347fc7bd59de7f08216c9418503b79379b8a3f",
+      "size": 6505267,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/de24fb3b1b1b__3d_614c74.npz",
+      "blob_path": "files/de24fb3b1b1b__3d_614c74.npz",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/732747967e78__3d_614c74.npz",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/732747967e78__3d_614c74.npz"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/de24fb3b1b1b__3d_614c74.npz",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/de24fb3b1b1b__3d_614c74.npz"
       ]
     },
     {
@@ -447,17 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "38276ba6167610391f7819d1c8a4b7356a26d31b67d3dea60593af82ded57a00",
+      "sha256": "15fe4b70f5063bdd317da844b27eecf54264c83d458cd0d45d292e0e3d0086f9",
       "size": 8857461,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/38276ba61676__app.exe",
-      "blob_path": "files/38276ba61676__app.exe",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/15fe4b70f506__app.exe",
+      "blob_path": "files/15fe4b70f506__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/38276ba61676__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/38276ba61676__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/15fe4b70f506__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/15fe4b70f506__app.exe"
       ]
     }
   ],
   "delete": [],
-  "released_at": "2026-12-14T23:00:35+08:00"
+  "released_at": "2026-12-15T00:15:58+08:00"
 }
