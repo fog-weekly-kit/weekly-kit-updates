@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.8.19",
-  "published_at": "2026-12-15T17:28:21+08:00",
-  "notes": "v2.8.19: 修复Windows中文目录下f_keycap_tpl.png加载为None导致开局粉球冲过头和巡航F检测降速的问题。",
+  "version": "2.8.20",
+  "published_at": "2026-12-15T18:43:51+08:00",
+  "notes": "v2.8.20: 根治冰冷废墟等地图终局#45→#46误判3D空白桥撞空气墙、行进中单帧跨区误跳污染hw、及离路大转向后盲滑走偏的问题。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "0469a27b74eaf7eea5c5ea551fcece8ccc4398099c1ecd43ca50788f16453162",
+      "sha256": "bf666fd32c0c29ba76bff96e1b8fdbaa4a12d2bd27281b8f8aa7bee6d39bdb26",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0469a27b74ea__base_library_08b7d3.zip",
-      "blob_path": "files/0469a27b74ea__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/bf666fd32c0c__base_library_08b7d3.zip",
+      "blob_path": "files/bf666fd32c0c__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0469a27b74ea__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bf666fd32c0c__base_library_08b7d3.zip"
       ]
     },
     {
@@ -404,13 +404,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "3309102578d0428f1ad74475e2562c0f0a07ecd945b152754cf58bc6921d9ebb",
-      "size": 8863499,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3309102578d0__app.exe",
-      "blob_path": "files/3309102578d0__app.exe",
+      "sha256": "31f04a3b8578355d30e7236221bbac22904a36b3d28ac01c675da78cdd57d6e8",
+      "size": 8863967,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/31f04a3b8578__app.exe",
+      "blob_path": "files/31f04a3b8578__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3309102578d0__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/31f04a3b8578__app.exe"
       ]
     }
   ],
