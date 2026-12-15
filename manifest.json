@@ -12,6 +12,7 @@
       "blob_path": "files/bf666fd32c0c__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/bf666fd32c0c__base_library_08b7d3.zip",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bf666fd32c0c__base_library_08b7d3.zip"
       ]
     },
@@ -23,6 +24,7 @@
       "blob_path": "files/755bdccdead9__lotm_banner_30552e.png",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/755bdccdead9__lotm_banner_30552e.png",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/755bdccdead9__lotm_banner_30552e.png"
       ]
     },
@@ -34,6 +36,7 @@
       "blob_path": "files/9a0d6f935f35__lotm_card_emblem_f1edd4.png",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9a0d6f935f35__lotm_card_emblem_f1edd4.png",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9a0d6f935f35__lotm_card_emblem_f1edd4.png"
       ]
     },
@@ -45,6 +48,7 @@
       "blob_path": "files/683584bc24a2__lotm_icon_e294ef.ico",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/683584bc24a2__lotm_icon_e294ef.ico",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/683584bc24a2__lotm_icon_e294ef.ico"
       ]
     },
@@ -56,6 +60,7 @@
       "blob_path": "files/d24c226e75cb__lotm_icon_256_68077a.png",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/d24c226e75cb__lotm_icon_256_68077a.png",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d24c226e75cb__lotm_icon_256_68077a.png"
       ]
     },
@@ -67,6 +72,7 @@
       "blob_path": "files/090f04abcd9d__PP-OCRv6_det_small_cba190.onnx",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/090f04abcd9d__PP-OCRv6_det_small_cba190.onnx",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/090f04abcd9d__PP-OCRv6_det_small_cba190.onnx"
       ]
     },
@@ -76,7 +82,10 @@
       "size": 21234383,
       "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/6f327246b503__PP-OCRv6_rec_small_1e1749.onnx",
       "blob_path": "files/6f327246b503__PP-OCRv6_rec_small_1e1749.onnx",
-      "kind": "file"
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/6f327246b503__PP-OCRv6_rec_small_1e1749.onnx"
+      ]
     },
     {
       "path": "models/depth_v2_small.onnx",
@@ -84,7 +93,10 @@
       "size": 49695569,
       "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4192959ed9ac__depth_v2_small_969284.onnx",
       "blob_path": "files/4192959ed9ac__depth_v2_small_969284.onnx",
-      "kind": "file"
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/4192959ed9ac__depth_v2_small_969284.onnx"
+      ]
     },
     {
       "path": "models/segformer_b2_ade.onnx",
@@ -92,7 +104,10 @@
       "size": 55470479,
       "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/1f6b4810e6d1__segformer_b2_ade_9a97d1.onnx",
       "blob_path": "files/1f6b4810e6d1__segformer_b2_ade_9a97d1.onnx",
-      "kind": "file"
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/1f6b4810e6d1__segformer_b2_ade_9a97d1.onnx"
+      ]
     },
     {
       "path": "models/segformer_id2label.json",
@@ -102,6 +117,7 @@
       "blob_path": "files/bb5e82f09ad4__segformer_id2label_4caed2.json",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/bb5e82f09ad4__segformer_id2label_4caed2.json",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bb5e82f09ad4__segformer_id2label_4caed2.json"
       ]
     },
@@ -113,6 +129,7 @@
       "blob_path": "files/64931e4b8e1b__xfeat_512x288_dfba1a.onnx",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/64931e4b8e1b__xfeat_512x288_dfba1a.onnx",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/64931e4b8e1b__xfeat_512x288_dfba1a.onnx"
       ]
     },
@@ -124,6 +141,7 @@
       "blob_path": "files/140fec1210ab__f_keycap_tpl_364964.png",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/140fec1210ab__f_keycap_tpl_364964.png",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/140fec1210ab__f_keycap_tpl_364964.png"
       ]
     },
@@ -135,6 +153,7 @@
       "blob_path": "files/6a2ff6b15705__fragment_strategy_9d6748.json",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/6a2ff6b15705__fragment_strategy_9d6748.json",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/6a2ff6b15705__fragment_strategy_9d6748.json"
       ]
     },
@@ -146,6 +165,7 @@
       "blob_path": "files/0c5861c71f29__telemetry_d5e5ad.key",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0c5861c71f29__telemetry_d5e5ad.key",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0c5861c71f29__telemetry_d5e5ad.key"
       ]
     },
@@ -157,6 +177,7 @@
       "blob_path": "files/5f80d697535e__update_config_a0bbd7.json",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/5f80d697535e__update_config_a0bbd7.json",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5f80d697535e__update_config_a0bbd7.json"
       ]
     },
@@ -168,6 +189,7 @@
       "blob_path": "files/c123b72d2aa9__route_fa17c792.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/c123b72d2aa9__route_fa17c792.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c123b72d2aa9__route_fa17c792.npz"
       ]
     },
@@ -179,6 +201,7 @@
       "blob_path": "files/bd65253e9cec__3d_c8e92a.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/bd65253e9cec__3d_c8e92a.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bd65253e9cec__3d_c8e92a.npz"
       ]
     },
@@ -190,6 +213,7 @@
       "blob_path": "files/5d0faff1bc88__route_252a303e.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/5d0faff1bc88__route_252a303e.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5d0faff1bc88__route_252a303e.npz"
       ]
     },
@@ -201,6 +225,7 @@
       "blob_path": "files/b70be6bafe08__3d_614c74.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/b70be6bafe08__3d_614c74.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/b70be6bafe08__3d_614c74.npz"
       ]
     },
@@ -212,6 +237,7 @@
       "blob_path": "files/7827cbceeec9__route_5381864b.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/7827cbceeec9__route_5381864b.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7827cbceeec9__route_5381864b.npz"
       ]
     },
@@ -223,6 +249,7 @@
       "blob_path": "files/9ab76153e602__3d_57f2e6.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9ab76153e602__3d_57f2e6.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9ab76153e602__3d_57f2e6.npz"
       ]
     },
@@ -234,6 +261,7 @@
       "blob_path": "files/8b5844448e15__route_f98bf7ca.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/8b5844448e15__route_f98bf7ca.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8b5844448e15__route_f98bf7ca.npz"
       ]
     },
@@ -245,6 +273,7 @@
       "blob_path": "files/ae48b2c9aed0__3d_a92ebf.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ae48b2c9aed0__3d_a92ebf.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ae48b2c9aed0__3d_a92ebf.npz"
       ]
     },
@@ -256,6 +285,7 @@
       "blob_path": "files/f4074b03fd3c__route_5ffd5002.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/f4074b03fd3c__route_5ffd5002.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f4074b03fd3c__route_5ffd5002.npz"
       ]
     },
@@ -267,6 +297,7 @@
       "blob_path": "files/dded35f72713__3d_8a6607.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/dded35f72713__3d_8a6607.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/dded35f72713__3d_8a6607.npz"
       ]
     },
@@ -278,6 +309,7 @@
       "blob_path": "files/c9693ab32328__v2_4e956f.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/c9693ab32328__v2_4e956f.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c9693ab32328__v2_4e956f.npz"
       ]
     },
@@ -289,6 +321,7 @@
       "blob_path": "files/05394169ef1e__route_da45ac56.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/05394169ef1e__route_da45ac56.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/05394169ef1e__route_da45ac56.npz"
       ]
     },
@@ -300,6 +333,7 @@
       "blob_path": "files/0b13e85b7217__3d_07bfe7.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0b13e85b7217__3d_07bfe7.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0b13e85b7217__3d_07bfe7.npz"
       ]
     },
@@ -311,6 +345,7 @@
       "blob_path": "files/16181e295d17__route_4502953b.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/16181e295d17__route_4502953b.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/16181e295d17__route_4502953b.npz"
       ]
     },
@@ -322,6 +357,7 @@
       "blob_path": "files/9da2f28fc2ec__3d_a3dc66.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9da2f28fc2ec__3d_a3dc66.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9da2f28fc2ec__3d_a3dc66.npz"
       ]
     },
@@ -333,6 +369,7 @@
       "blob_path": "files/a462e8a5a956__route_beac7b9d.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a462e8a5a956__route_beac7b9d.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a462e8a5a956__route_beac7b9d.npz"
       ]
     },
@@ -344,6 +381,7 @@
       "blob_path": "files/ea0e27275d20__3d_eb1ca1.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ea0e27275d20__3d_eb1ca1.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ea0e27275d20__3d_eb1ca1.npz"
       ]
     },
@@ -355,6 +393,7 @@
       "blob_path": "files/e21476eb0de2__route_a95ece35.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/e21476eb0de2__route_a95ece35.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e21476eb0de2__route_a95ece35.npz"
       ]
     },
@@ -366,6 +405,7 @@
       "blob_path": "files/0c3ed0a550a5__3d_a30f12.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0c3ed0a550a5__3d_a30f12.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0c3ed0a550a5__3d_a30f12.npz"
       ]
     },
@@ -377,6 +417,7 @@
       "blob_path": "files/65dc349a84c2__route_27914286.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/65dc349a84c2__route_27914286.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/65dc349a84c2__route_27914286.npz"
       ]
     },
@@ -388,6 +429,7 @@
       "blob_path": "files/5dfa49eab709__3d_60ebca.npz",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/5dfa49eab709__3d_60ebca.npz",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5dfa49eab709__3d_60ebca.npz"
       ]
     },
@@ -399,6 +441,7 @@
       "blob_path": "files/ed357ca1a00c__readme.txt",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ed357ca1a00c__readme.txt",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ed357ca1a00c__readme.txt"
       ]
     },
@@ -410,6 +453,7 @@
       "blob_path": "files/31f04a3b8578__app.exe",
       "kind": "file",
       "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/31f04a3b8578__app.exe",
         "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/31f04a3b8578__app.exe"
       ]
     }
