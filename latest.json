@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "2.8.15",
-  "published_at": "2026-12-15T13:56:06+08:00",
-  "notes": "v2.8.15: 补建晦暗庄园(#29..#42/#49..#63)与教堂田野(#39..#48)3D走廊桥接区；新增3D稳锁离路隔栏切线平行绕行；修复6/6看门狗属性异常退出。",
+  "version": "2.8.16",
+  "published_at": "2026-12-15T15:05:50+08:00",
+  "notes": "v2.8.16: 开局自动检查并切为「动作模式」且自动开启「一键辅助」，同时校验「目标锁定=优先距离最近」。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "0a9f3f0701ce7524474d62255e83818889a888a451bd09e03e7eb772a99762f0",
+      "sha256": "d0754b3e1317c75f897427b0929e08005773de1648fa4af4253777dcfe3fc947",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0a9f3f0701ce__base_library_08b7d3.zip",
-      "blob_path": "files/0a9f3f0701ce__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d0754b3e1317__base_library_08b7d3.zip",
+      "blob_path": "files/d0754b3e1317__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0a9f3f0701ce__base_library_08b7d3.zip"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d0754b3e1317__base_library_08b7d3.zip"
       ]
     },
     {
@@ -404,13 +404,13 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "0c42b90cf3b580a860b0c12b4b5ca392c0eb24fc81f12162fb435b257053460c",
-      "size": 8859870,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0c42b90cf3b5__app.exe",
-      "blob_path": "files/0c42b90cf3b5__app.exe",
+      "sha256": "f220277b113b6203219a57d65d1ac3d77a450a9c06f23ac0cceb4df6dc05c8d3",
+      "size": 8862837,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f220277b113b__app.exe",
+      "blob_path": "files/f220277b113b__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0c42b90cf3b5__app.exe"
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f220277b113b__app.exe"
       ]
     }
   ],
