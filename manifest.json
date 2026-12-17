@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.25",
-  "published_at": "2026-12-17T18:43:30+08:00",
-  "notes": "贸易战实机全闭环校准版：修复车轮减税导致总负重识别偏右、地图闪电图标误读体力、点前往后地图在途态检测，以及卖出页签真实利润率防亏本保护。",
+  "version": "2.8.26",
+  "published_at": "2026-12-18T01:09:09+08:00",
+  "notes": "S2 贸易战升级：新增匿名多端实时行情共享池（扫站/跑商自动汇总各站报价与税率，零个人信息）；战报弹窗新增一键「拉取好友汇总」（无需切游戏窗口，0.5秒合成全图跨区最优路线与高价出货点并自动复制）；补全 S2 贝城 4 站拓扑适配。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "bf91db98f1d05a1848c8ea6311c60c0a1f39831fac60b69d0ca4f85b39d9d846",
-      "size": 8930968,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/bf91db98f1d0__app.exe",
-      "blob_path": "files/bf91db98f1d0__app.exe",
+      "sha256": "9d52e1e3bef2d000206a2c3535a22f6d9e3ac085d18c719858c0e97e89c8179c",
+      "size": 8943276,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9d52e1e3bef2__app.exe",
+      "blob_path": "files/9d52e1e3bef2__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/bf91db98f1d0__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bf91db98f1d0__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9d52e1e3bef2__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9d52e1e3bef2__app.exe"
       ]
     }
   ],
