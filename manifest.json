@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.26",
-  "published_at": "2026-12-18T01:09:09+08:00",
-  "notes": "S2 贸易战升级：新增匿名多端实时行情共享池（扫站/跑商自动汇总各站报价与税率，零个人信息）；战报弹窗新增一键「拉取好友汇总」（无需切游戏窗口，0.5秒合成全图跨区最优路线与高价出货点并自动复制）；补全 S2 贝城 4 站拓扑适配。",
+  "version": "2.8.27",
+  "published_at": "2026-12-18T04:19:42+08:00",
+  "notes": "新增「秩序世界 · 有限自动跑图」功能（顶栏「✦ 自动跑图」入口，所有激活用户可用）：自动调用大地图「探秘→索引→追踪并寻路」批量清理往日瞬间、原著瞬间、足迹追寻、异象之物、寻猫奇遇记、灵体之线与诡变宝箱；奇怪的宝箱自动识别并选择最高成功率选项并清守护怪；遇到被地形阻挡需跳跃或复杂解谜的点位自动放弃并记录坐标清单，支持一键复制方便手动补齐。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "9d52e1e3bef2d000206a2c3535a22f6d9e3ac085d18c719858c0e97e89c8179c",
-      "size": 8943276,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9d52e1e3bef2__app.exe",
-      "blob_path": "files/9d52e1e3bef2__app.exe",
+      "sha256": "0193b28cf2ffe7ee1a92ed781093614f8b96df3bfdc4d7eeb95f7e91d25329f2",
+      "size": 8986602,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0193b28cf2ff__app.exe",
+      "blob_path": "files/0193b28cf2ff__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9d52e1e3bef2__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9d52e1e3bef2__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0193b28cf2ff__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0193b28cf2ff__app.exe"
       ]
     }
   ],
