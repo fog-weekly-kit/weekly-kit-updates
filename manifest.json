@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.24",
-  "published_at": "2026-12-17T16:11:11+08:00",
-  "notes": "贸易战正式加入主任务执行序列（支持勾选、拖动排序与 Home 顺序执行），同时保留右上角「贸易战战报」一键导出群聊文案。",
+  "version": "2.8.25",
+  "published_at": "2026-12-17T18:43:30+08:00",
+  "notes": "贸易战实机全闭环校准版：修复车轮减税导致总负重识别偏右、地图闪电图标误读体力、点前往后地图在途态检测，以及卖出页签真实利润率防亏本保护。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "53852d6b4ff6bea62c6ac9f090cd48c4b4899cd36b0e359e592bbccee00b54c5",
-      "size": 8929715,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/53852d6b4ff6__app.exe",
-      "blob_path": "files/53852d6b4ff6__app.exe",
+      "sha256": "bf91db98f1d05a1848c8ea6311c60c0a1f39831fac60b69d0ca4f85b39d9d846",
+      "size": 8930968,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/bf91db98f1d0__app.exe",
+      "blob_path": "files/bf91db98f1d0__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/53852d6b4ff6__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/53852d6b4ff6__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/bf91db98f1d0__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bf91db98f1d0__app.exe"
       ]
     }
   ],
