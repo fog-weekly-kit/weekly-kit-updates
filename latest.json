@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.23",
-  "published_at": "2026-12-17T16:03:29+08:00",
-  "notes": "新增 S2 贸易战（税收风云）行情战报导出与自动跑商功能（支持双边税后最优路线、高税避雷、每日双倍委托与防死锁车队升级）。",
+  "version": "2.8.24",
+  "published_at": "2026-12-17T16:11:11+08:00",
+  "notes": "贸易战正式加入主任务执行序列（支持勾选、拖动排序与 Home 顺序执行），同时保留右上角「贸易战战报」一键导出群聊文案。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "06e036008ccb85c3d07b3ebbf5300d687b15702dd721cfddfef167e0737162f1",
-      "size": 8929494,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/06e036008ccb__app.exe",
-      "blob_path": "files/06e036008ccb__app.exe",
+      "sha256": "53852d6b4ff6bea62c6ac9f090cd48c4b4899cd36b0e359e592bbccee00b54c5",
+      "size": 8929715,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/53852d6b4ff6__app.exe",
+      "blob_path": "files/53852d6b4ff6__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/06e036008ccb__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/06e036008ccb__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/53852d6b4ff6__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/53852d6b4ff6__app.exe"
       ]
     }
   ],
