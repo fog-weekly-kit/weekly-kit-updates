@@ -1,21 +1,9 @@
 {
   "schema_version": 2,
-  "version": "2.8.21",
-  "published_at": "2026-12-16T23:06:13+08:00",
-  "notes": "v2.8.21: 铁路大亨高分囤货倍增流重构（校准1080p策略卡刷新按钮y=840与剩刷徽标rec-only识别、滚动3站贝叶斯推理100%确定率77%、双站金货与实时持仓估值、保神卡省刷新防提前清仓与现金流护航）。",
+  "version": "2.8.22",
+  "published_at": "2026-12-17T15:57:11+08:00",
+  "notes": "稳定性优化与界面兼容性改进。",
   "files": [
-    {
-      "path": "_internal/base_library.zip",
-      "sha256": "e6fafae72a18375b020d451cdef12fa3905eb51883dac0b825670a1f73c4d225",
-      "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e6fafae72a18__base_library_08b7d3.zip",
-      "blob_path": "files/e6fafae72a18__base_library_08b7d3.zip",
-      "kind": "file",
-      "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/e6fafae72a18__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e6fafae72a18__base_library_08b7d3.zip"
-      ]
-    },
     {
       "path": "assets/lotm_banner.png",
       "sha256": "755bdccdead95cf2833df0d15c68006f50b15ed349a6eb9f5253f2a73e3a5367",
@@ -447,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "8f481a75e9c3aa85de20d97cbe0eda19bec31749e5c0253b1b35f761779d1ff1",
-      "size": 8877854,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/8f481a75e9c3__app.exe",
-      "blob_path": "files/8f481a75e9c3__app.exe",
+      "sha256": "72dd970ab636464f915e95539c9a467126a34ab50ca208745e1df8635da0bd6a",
+      "size": 8929418,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/72dd970ab636__app.exe",
+      "blob_path": "files/72dd970ab636__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/8f481a75e9c3__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8f481a75e9c3__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/72dd970ab636__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/72dd970ab636__app.exe"
       ]
     }
   ],
