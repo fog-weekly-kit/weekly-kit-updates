@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.29",
-  "published_at": "2026-12-18T11:52:11+08:00",
-  "notes": "有限自动跑图实机打磨升级 + 贸易战中级商队费用护栏：1) 到达任何箱子/点位前强制双重校验按 T 下车；2) 奇怪的宝箱全链路打通：自动选最高成功率选项 → 点击左侧 D20 骰子掷骰 → 遇重掷卡弹窗自动点「取消」绝不消耗重掷卡 → 失败触发守护怪时 360° 扫清并立刻原地/直走捡取宝箱，不直接开地图走人；3) 修复跨区域切换自动点传送点与滚轮解包，并给中级/高级商队升级费用加上 >=500 防误读护栏。",
+  "version": "2.8.30",
+  "published_at": "2026-12-18T15:52:35+08:00",
+  "notes": "S2 贸易战策略重大升级：新增「枯竭站自动转场低税邻站」机制——当当前站点因全服抢购出现价格倒挂、无盈利路线且体力 >= 40 时，自动 1 跳切换至税率最低的未访邻站（优先 2% 低税站）寻找新低价货源与每日双倍委托（实机 26 分钟 4 趟净赚 +8,407 货钞），不再原地干等浪费体力。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "a218053b2bc2557f23580dcc8ae5504f1ec654118e7f2d45380d9f4db79a2008",
-      "size": 8992400,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a218053b2bc2__app.exe",
-      "blob_path": "files/a218053b2bc2__app.exe",
+      "sha256": "80190ff22a3a90a84b08ae4b5bfd375fae4b67658b21bfb1c7b465715862dacd",
+      "size": 8993993,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/80190ff22a3a__app.exe",
+      "blob_path": "files/80190ff22a3a__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a218053b2bc2__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a218053b2bc2__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/80190ff22a3a__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/80190ff22a3a__app.exe"
       ]
     }
   ],
