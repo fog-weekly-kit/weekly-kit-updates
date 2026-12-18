@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.27",
-  "published_at": "2026-12-18T04:19:42+08:00",
-  "notes": "新增「秩序世界 · 有限自动跑图」功能（顶栏「✦ 自动跑图」入口，所有激活用户可用）：自动调用大地图「探秘→索引→追踪并寻路」批量清理往日瞬间、原著瞬间、足迹追寻、异象之物、寻猫奇遇记、灵体之线与诡变宝箱；奇怪的宝箱自动识别并选择最高成功率选项并清守护怪；遇到被地形阻挡需跳跃或复杂解谜的点位自动放弃并记录坐标清单，支持一键复制方便手动补齐。",
+  "version": "2.8.28",
+  "published_at": "2026-12-18T11:26:21+08:00",
+  "notes": "1) S2 贸易战自动升级支持初级商队满级后自动切至「中级商队 / 高级商队」页签继续安全升级；2) 有限自动跑图优化：远距离驾车寻路延长至 58 秒不中断（4.5 秒滑动窗口遇卡阻仍秒弃），敌方红血条改用水平细长实心矩形几何校验彻底屏蔽苹果园红叶误触发，未抵达目标前绝不盲目交互。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "0193b28cf2ffe7ee1a92ed781093614f8b96df3bfdc4d7eeb95f7e91d25329f2",
-      "size": 8986602,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0193b28cf2ff__app.exe",
-      "blob_path": "files/0193b28cf2ff__app.exe",
+      "sha256": "73014c150cdfaa7b1ece6f9d559588b78a0ca8ebc76eff9a2f591c288aafb3fc",
+      "size": 8989175,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/73014c150cdf__app.exe",
+      "blob_path": "files/73014c150cdf__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0193b28cf2ff__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0193b28cf2ff__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/73014c150cdf__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/73014c150cdf__app.exe"
       ]
     }
   ],
