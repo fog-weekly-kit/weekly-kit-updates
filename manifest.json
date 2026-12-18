@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.31",
-  "published_at": "2026-12-19T02:31:56+08:00",
-  "notes": "S2 贸易战防空车发车护栏：每次采购完成后强制双重校验总负重真实上升，若恰好撞上 5 分钟整点调价导致系统退单（负重未增加），自动取消发车并重新扫描最新行情重买，彻底杜绝空车白耗 20 体力。",
+  "version": "2.8.32",
+  "published_at": "2026-12-19T03:08:39+08:00",
+  "notes": "S2 贸易战高产值跨区套利升级：1) 校准 24 站地图图标点击与实机连线拓扑，完整支持廷根/贝城/雪山/花海/小镇/金秋湖全图扫税；2) 卖出列表增加滚屏扫全行，不再漏扫第 5 行及后续解锁特产；3) 新增蓝阶高单价特产枢纽（小镇西部/雪山北部/金秋湖西，产出天鹅绒手套/丝绸礼帽等）顺路带货开拓与低产值圈破圈策略，冲刺 3500~5500+/20体 暴利线。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "a8e329916378449791599353cc616e4d200eeebe4251784e172b31bc042cde4a",
-      "size": 8994607,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a8e329916378__app.exe",
-      "blob_path": "files/a8e329916378__app.exe",
+      "sha256": "5729440c8a1eecf78f8d883afa38e805ad639937d84c35caff1c127f2508b711",
+      "size": 8998517,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/5729440c8a1e__app.exe",
+      "blob_path": "files/5729440c8a1e__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a8e329916378__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a8e329916378__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/5729440c8a1e__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5729440c8a1e__app.exe"
       ]
     }
   ],
