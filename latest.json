@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.28",
-  "published_at": "2026-12-18T11:26:21+08:00",
-  "notes": "1) S2 贸易战自动升级支持初级商队满级后自动切至「中级商队 / 高级商队」页签继续安全升级；2) 有限自动跑图优化：远距离驾车寻路延长至 58 秒不中断（4.5 秒滑动窗口遇卡阻仍秒弃），敌方红血条改用水平细长实心矩形几何校验彻底屏蔽苹果园红叶误触发，未抵达目标前绝不盲目交互。",
+  "version": "2.8.29",
+  "published_at": "2026-12-18T11:52:11+08:00",
+  "notes": "有限自动跑图实机打磨升级 + 贸易战中级商队费用护栏：1) 到达任何箱子/点位前强制双重校验按 T 下车；2) 奇怪的宝箱全链路打通：自动选最高成功率选项 → 点击左侧 D20 骰子掷骰 → 遇重掷卡弹窗自动点「取消」绝不消耗重掷卡 → 失败触发守护怪时 360° 扫清并立刻原地/直走捡取宝箱，不直接开地图走人；3) 修复跨区域切换自动点传送点与滚轮解包，并给中级/高级商队升级费用加上 >=500 防误读护栏。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "73014c150cdfaa7b1ece6f9d559588b78a0ca8ebc76eff9a2f591c288aafb3fc",
-      "size": 8989175,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/73014c150cdf__app.exe",
-      "blob_path": "files/73014c150cdf__app.exe",
+      "sha256": "a218053b2bc2557f23580dcc8ae5504f1ec654118e7f2d45380d9f4db79a2008",
+      "size": 8992400,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a218053b2bc2__app.exe",
+      "blob_path": "files/a218053b2bc2__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/73014c150cdf__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/73014c150cdf__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a218053b2bc2__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a218053b2bc2__app.exe"
       ]
     }
   ],
