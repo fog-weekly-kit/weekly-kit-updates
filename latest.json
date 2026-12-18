@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.30",
-  "published_at": "2026-12-18T15:52:35+08:00",
-  "notes": "S2 贸易战策略重大升级：新增「枯竭站自动转场低税邻站」机制——当当前站点因全服抢购出现价格倒挂、无盈利路线且体力 >= 40 时，自动 1 跳切换至税率最低的未访邻站（优先 2% 低税站）寻找新低价货源与每日双倍委托（实机 26 分钟 4 趟净赚 +8,407 货钞），不再原地干等浪费体力。",
+  "version": "2.8.31",
+  "published_at": "2026-12-19T02:31:56+08:00",
+  "notes": "S2 贸易战防空车发车护栏：每次采购完成后强制双重校验总负重真实上升，若恰好撞上 5 分钟整点调价导致系统退单（负重未增加），自动取消发车并重新扫描最新行情重买，彻底杜绝空车白耗 20 体力。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "80190ff22a3a90a84b08ae4b5bfd375fae4b67658b21bfb1c7b465715862dacd",
-      "size": 8993993,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/80190ff22a3a__app.exe",
-      "blob_path": "files/80190ff22a3a__app.exe",
+      "sha256": "a8e329916378449791599353cc616e4d200eeebe4251784e172b31bc042cde4a",
+      "size": 8994607,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a8e329916378__app.exe",
+      "blob_path": "files/a8e329916378__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/80190ff22a3a__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/80190ff22a3a__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a8e329916378__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a8e329916378__app.exe"
       ]
     }
   ],
