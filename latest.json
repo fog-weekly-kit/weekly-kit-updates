@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.35",
-  "published_at": "2026-12-19T18:53:27+08:00",
-  "notes": "S2 贸易战破圈直冲 1% 蓝货黄金走廊：将全图 1% 蓝货黄金走廊主动迁徙（雪山北部 1% 手套 / 小镇西部 1% 双蓝货）提至常规单程选线之前——只要还在古堡/金秋湖等非 1% 蓝货区、双倍委托已清完且体力 >=60，单趟未达蓝货暴利线（4.5/负重/20体）即主动顺路低价带货迁往 1% 蓝货枢纽，不再被 1,500 级绿货线长期粘住。",
+  "version": "2.9.0",
+  "published_at": "2026-12-19T19:20:45+08:00",
+  "notes": "v2.9.0 双重大升级：1) 新增顶栏「⚔ 战场防挂机」工具：战场人机局自动开启并长按「一键辅助」持续输出，实时 OCR 识别挂机提示并平滑转动鼠标解除，切窗或对局结算自动松键保护，按 End 随时停止；2) 贸易战彻底重构为「纯单排永久价差图谱 + UCB 信息价值自适应引擎」：永久沉淀各站 [最低~最高] 价格带告别 10 分钟失忆，0 体力剪枝只探 1%~4% 高潜力蓝货核心站，探完 VOI 自动归零按实测均值收敛锁死全图真第一走廊，无朋友同步照样独立跑出全局最优。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "fe2af07d9d3c04e517b7d67ba3c8d108898700df03a7213bcee7797f7d223b5a",
-      "size": 9004629,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/fe2af07d9d3c__app.exe",
-      "blob_path": "files/fe2af07d9d3c__app.exe",
+      "sha256": "c5982a5f47e04e039083de5fbc2027ea2df023ebe9e67dc8d78911bd3796cd9a",
+      "size": 9025559,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c5982a5f47e0__app.exe",
+      "blob_path": "files/c5982a5f47e0__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/fe2af07d9d3c__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/fe2af07d9d3c__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/c5982a5f47e0__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c5982a5f47e0__app.exe"
       ]
     }
   ],
