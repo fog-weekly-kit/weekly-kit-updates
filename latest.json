@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.33",
-  "published_at": "2026-12-19T03:47:11+08:00",
-  "notes": "S2 贸易战最赚钱终极优化：1) 开图单次全图 OCR 动态定位 24 站菱形图标，彻底杜绝地图点歪；2) 自动使用每日 5 次免费「快速到达」（零药剂、2 秒瞬移锁价避免路途掉价）；3) 按负重动态抬高发车盈利底线 + 高位自动原地等 5 分钟整点刷新抓低价，杜绝 7%↔7% 双高税烂单贱卖体力；4) 优先切入 2%~4% 低税蓝货枢纽（小镇西部/雪山北部/花海西部/廷根）并修复未测税率覆盖真实低税的 Bug。",
+  "version": "2.8.34",
+  "published_at": "2026-12-19T12:31:46+08:00",
+  "notes": "S2 贸易战全图利润最大化升级：1) 修复清仓卖货与升级车队后重扫页面覆盖清空「今日剩余双倍委托」的 Bug，确保每日 3 单高额双倍委托一单不漏；2) 严格校验本趟单程每20体净利达到动态盈利底线，不再被往返均分拉高骗过发车；3) 基于全图 16 已解锁站普查结果新增「1% 低税蓝货黄金走廊主动迁徙」（优先切入雪山北部 1% 手套 / 小镇西部 1% 双蓝货 ↔ 花海西部 1% 互补圈）。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "bd8b126649a2df7fc9c6fc0654dd7d4f31e6dad5a160cb4f1639d04fbc8f4344",
-      "size": 9001550,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/bd8b126649a2__app.exe",
-      "blob_path": "files/bd8b126649a2__app.exe",
+      "sha256": "ce7a88da3350a662985ce95d27638c890d71423e7130f9021d1beb863954f22e",
+      "size": 9003722,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ce7a88da3350__app.exe",
+      "blob_path": "files/ce7a88da3350__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/bd8b126649a2__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/bd8b126649a2__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ce7a88da3350__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ce7a88da3350__app.exe"
       ]
     }
   ],
