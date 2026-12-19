@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.8.34",
-  "published_at": "2026-12-19T12:31:46+08:00",
-  "notes": "S2 贸易战全图利润最大化升级：1) 修复清仓卖货与升级车队后重扫页面覆盖清空「今日剩余双倍委托」的 Bug，确保每日 3 单高额双倍委托一单不漏；2) 严格校验本趟单程每20体净利达到动态盈利底线，不再被往返均分拉高骗过发车；3) 基于全图 16 已解锁站普查结果新增「1% 低税蓝货黄金走廊主动迁徙」（优先切入雪山北部 1% 手套 / 小镇西部 1% 双蓝货 ↔ 花海西部 1% 互补圈）。",
+  "version": "2.8.35",
+  "published_at": "2026-12-19T18:53:27+08:00",
+  "notes": "S2 贸易战破圈直冲 1% 蓝货黄金走廊：将全图 1% 蓝货黄金走廊主动迁徙（雪山北部 1% 手套 / 小镇西部 1% 双蓝货）提至常规单程选线之前——只要还在古堡/金秋湖等非 1% 蓝货区、双倍委托已清完且体力 >=60，单趟未达蓝货暴利线（4.5/负重/20体）即主动顺路低价带货迁往 1% 蓝货枢纽，不再被 1,500 级绿货线长期粘住。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "ce7a88da3350a662985ce95d27638c890d71423e7130f9021d1beb863954f22e",
-      "size": 9003722,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ce7a88da3350__app.exe",
-      "blob_path": "files/ce7a88da3350__app.exe",
+      "sha256": "fe2af07d9d3c04e517b7d67ba3c8d108898700df03a7213bcee7797f7d223b5a",
+      "size": 9004629,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/fe2af07d9d3c__app.exe",
+      "blob_path": "files/fe2af07d9d3c__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ce7a88da3350__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ce7a88da3350__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/fe2af07d9d3c__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/fe2af07d9d3c__app.exe"
       ]
     }
   ],
