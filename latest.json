@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.9.4",
-  "published_at": "2026-12-20T13:53:47+08:00",
-  "notes": "v2.9.4 紧急修复新版本乌托邦剧院进本后「循环按 I 切换界面」问题：游戏新版本在乌托邦左上角 HUD 顶部新增了「乌托邦剧院·困难」标题行，导致「回廊1/6」与计时器下移至 y=152~188。本版已将全库 3 处楼层/计时器识别框扩宽至 y=95~215（兼容新旧版 HUD），并增加左上角「乌托邦剧院/秘偶精粹」副本在场双保险，彻底杜绝进本后误判重新打开世界冒险。",
+  "version": "2.9.5",
+  "published_at": "2026-12-20T14:02:20+08:00",
+  "notes": "v2.9.5 紧急修复新版本乌托邦选卡界面卡死问题：游戏新版本在选卡界面底部新增了左侧「放弃」按钮，将金色「确定」按钮移至 (1114, 952) 且「已有碎片」移至左下角。本版已将选卡确认按钮改为宽域金色连通块自适应定位，完整兼容新旧布局与三选一/唯一祝福卡片，彻底解决卡在选卡界面按 ESC 无法推进的问题。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "6f9e611c03039acc2da3ec753b6185bb14949f0599f473145b1cdf46f14fff2e",
-      "size": 9038839,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/6f9e611c0303__app.exe",
-      "blob_path": "files/6f9e611c0303__app.exe",
+      "sha256": "3248a65227f90a2a8632004c905aca6a1fa104d4144fc4160c456678e4672160",
+      "size": 9039112,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3248a65227f9__app.exe",
+      "blob_path": "files/3248a65227f9__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/6f9e611c0303__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/6f9e611c0303__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3248a65227f9__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3248a65227f9__app.exe"
       ]
     }
   ],
