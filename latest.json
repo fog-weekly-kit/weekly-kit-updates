@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.9.5",
-  "published_at": "2026-12-20T14:02:20+08:00",
-  "notes": "v2.9.5 紧急修复新版本乌托邦选卡界面卡死问题：游戏新版本在选卡界面底部新增了左侧「放弃」按钮，将金色「确定」按钮移至 (1114, 952) 且「已有碎片」移至左下角。本版已将选卡确认按钮改为宽域金色连通块自适应定位，完整兼容新旧布局与三选一/唯一祝福卡片，彻底解决卡在选卡界面按 ESC 无法推进的问题。",
+  "version": "2.9.6",
+  "published_at": "2026-12-20T14:35:52+08:00",
+  "notes": "v2.9.6 修复乌托邦「在 Boss 面前原地转圈」问题：1) 锁敌红线检测新增纯红相位门禁 (b <= g + 28)，100% 剔除友方召唤兽（如「通灵巨兽」）洋红/粉红鬃毛误拼假红线引发的反复打断与乱转；2) 找门环视连续遇假怪中断后自动进入 25 秒冷却，且本层 Boss 未击杀前看门狗禁止触发 360° 找门，改为 Tab 索敌继续推进击杀 Boss。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "3248a65227f90a2a8632004c905aca6a1fa104d4144fc4160c456678e4672160",
-      "size": 9039112,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3248a65227f9__app.exe",
-      "blob_path": "files/3248a65227f9__app.exe",
+      "sha256": "3d54f80e3b4bc2a2abe9e59fbbab55e173b5dc39e3df03ac835793f266e8d1de",
+      "size": 9039618,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3d54f80e3b4b__app.exe",
+      "blob_path": "files/3d54f80e3b4b__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3248a65227f9__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3248a65227f9__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3d54f80e3b4b__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3d54f80e3b4b__app.exe"
       ]
     }
   ],
