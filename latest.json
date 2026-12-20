@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.9.6",
-  "published_at": "2026-12-20T14:35:52+08:00",
-  "notes": "v2.9.6 修复乌托邦「在 Boss 面前原地转圈」问题：1) 锁敌红线检测新增纯红相位门禁 (b <= g + 28)，100% 剔除友方召唤兽（如「通灵巨兽」）洋红/粉红鬃毛误拼假红线引发的反复打断与乱转；2) 找门环视连续遇假怪中断后自动进入 25 秒冷却，且本层 Boss 未击杀前看门狗禁止触发 360° 找门，改为 Tab 索敌继续推进击杀 Boss。",
+  "version": "2.9.7",
+  "published_at": "2026-12-20T14:44:36+08:00",
+  "notes": "v2.9.7 修复乌托邦 6/6 通关退回城堡大厅后残留 6/6 状态、误把大厅训练木桩当成副本怪攻击的问题：连续 3 次检测不到楼层标签、乌托邦面板与副本生态名时自动重置楼层状态并按 I 续开下一轮。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "3d54f80e3b4bc2a2abe9e59fbbab55e173b5dc39e3df03ac835793f266e8d1de",
-      "size": 9039618,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3d54f80e3b4b__app.exe",
-      "blob_path": "files/3d54f80e3b4b__app.exe",
+      "sha256": "04100f124e2d98cfbb8146b41a2bd5e0f49e08bfbb0125e10a5d6297a2c80f7e",
+      "size": 9039783,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/04100f124e2d__app.exe",
+      "blob_path": "files/04100f124e2d__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3d54f80e3b4b__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3d54f80e3b4b__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/04100f124e2d__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/04100f124e2d__app.exe"
       ]
     }
   ],
