@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.9.1",
-  "published_at": "2026-12-20T00:06:43+08:00",
-  "notes": "v2.9.1 新增贸易战「三层 Idle 安全评估自动续跑」：在贸易战控制台可勾选闲置自动续跑，体力耗尽后进入零输入静默守护，仅当同时满足【1) 预估体力恢复达标（默认 60 体）】、【2) Windows 系统键鼠无操作 ≥ 10 分钟（GetLastInputInfo）】、【3) 游戏处于安全区或贸易战界面且无副本/战场/剧情/红血条战斗】时才自动续跑，绝不打扰你正在打本或正常使用电脑。",
+  "version": "2.9.2",
+  "published_at": "2026-12-20T12:31:12+08:00",
+  "notes": "v2.9.2 升级贸易战「高价紫/蓝特产逆向寻源 + 双向互利环线」引擎：1) 卖出列表动态多屏扫描，完整记录新解锁紫色特产（珐琅开信刀/凛冬黑兰德/蕾丝领花/琥珀虾干）高价收购行情；2) 看到本站高价收购紫/蓝特产时，自动反查产地并结合永久图谱配出顺路满仓货（严禁空车），计算去程顺路货 + 回程拉紫货的往返综合利润，自动锁定双向互为产销的顶级黄金环线；3) 紫货解锁后自动对旧记录单货核心低税站触发一次补采，并强化地图站点点击多点容错校验，防止点歪或卡片未弹出。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "663434716de5cfc4c7a2e6177f981420f3aa121a84591def8d1dac324822fcb5",
-      "size": 9030844,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/663434716de5__app.exe",
-      "blob_path": "files/663434716de5__app.exe",
+      "sha256": "f8db6833263f686e87e12f9b832770b97421a895bc64d7ab9544211b8c11447c",
+      "size": 9037260,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f8db6833263f__app.exe",
+      "blob_path": "files/f8db6833263f__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/663434716de5__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/663434716de5__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/f8db6833263f__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f8db6833263f__app.exe"
       ]
     }
   ],
