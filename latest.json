@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.9.7",
-  "published_at": "2026-12-20T14:44:36+08:00",
-  "notes": "v2.9.7 修复乌托邦 6/6 通关退回城堡大厅后残留 6/6 状态、误把大厅训练木桩当成副本怪攻击的问题：连续 3 次检测不到楼层标签、乌托邦面板与副本生态名时自动重置楼层状态并按 I 续开下一轮。",
+  "version": "2.9.8",
+  "published_at": "2026-12-20T14:58:08+08:00",
+  "notes": "v2.9.8 彻底修复两个乌托邦关键问题：1) 根治退本回俱乐部大厅后打训练木桩与跑 3D 找路：_exit_finished_dungeon 不再仅凭左上角绿血条判退本（俱乐部大厅也有绿血条），改为严格核验左上角无回廊/乌托邦面板后立即清空楼层态与 3D 地图，并在右上角识别到「大厅/城堡」时瞬时重置状态；2) 修复 1/6 晦暗庄园暗影树丛滑离主路反复撞树：放宽近脚大红箭头检测尺寸与范围，3D 连续失锁时直接借红箭头与四向实测开阔主路脱困回轨。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "04100f124e2d98cfbb8146b41a2bd5e0f49e08bfbb0125e10a5d6297a2c80f7e",
-      "size": 9039783,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/04100f124e2d__app.exe",
-      "blob_path": "files/04100f124e2d__app.exe",
+      "sha256": "c8c842b556bde0878c148b481838e8c14852df36965399420c131aad0d4629e3",
+      "size": 9042195,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c8c842b556bd__app.exe",
+      "blob_path": "files/c8c842b556bd__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/04100f124e2d__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/04100f124e2d__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/c8c842b556bd__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c8c842b556bd__app.exe"
       ]
     }
   ],
