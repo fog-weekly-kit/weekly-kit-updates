@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.9.2",
-  "published_at": "2026-12-20T12:31:12+08:00",
-  "notes": "v2.9.2 升级贸易战「高价紫/蓝特产逆向寻源 + 双向互利环线」引擎：1) 卖出列表动态多屏扫描，完整记录新解锁紫色特产（珐琅开信刀/凛冬黑兰德/蕾丝领花/琥珀虾干）高价收购行情；2) 看到本站高价收购紫/蓝特产时，自动反查产地并结合永久图谱配出顺路满仓货（严禁空车），计算去程顺路货 + 回程拉紫货的往返综合利润，自动锁定双向互为产销的顶级黄金环线；3) 紫货解锁后自动对旧记录单货核心低税站触发一次补采，并强化地图站点点击多点容错校验，防止点歪或卡片未弹出。",
+  "version": "2.9.3",
+  "published_at": "2026-12-20T12:43:56+08:00",
+  "notes": "v2.9.3 优化贸易战货仓收益与满仓装货逻辑：1) 顺路带货改为严格按「单位货仓绝对净利（单位货仓货值 × 预期利润率）」排序，高货值紫/蓝货优先于低货值绿货，并禁止无实测高价买家时盲目满仓买红价货；2) 修复多品种拼仓补满残余负重时主力货触发 35 次点击上限导致装不满的缺陷，主路/委托/顺路带货全部改为按单位负重收益降序依次一键满仓装满。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "f8db6833263f686e87e12f9b832770b97421a895bc64d7ab9544211b8c11447c",
-      "size": 9037260,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f8db6833263f__app.exe",
-      "blob_path": "files/f8db6833263f__app.exe",
+      "sha256": "7485e09e73b37a6712cd2005b8bdb5ea9e7c9e238034895939ded8871731ebd1",
+      "size": 9038531,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7485e09e73b3__app.exe",
+      "blob_path": "files/7485e09e73b3__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/f8db6833263f__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f8db6833263f__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/7485e09e73b3__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7485e09e73b3__app.exe"
       ]
     }
   ],
