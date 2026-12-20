@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.9.8",
-  "published_at": "2026-12-20T14:58:08+08:00",
-  "notes": "v2.9.8 彻底修复两个乌托邦关键问题：1) 根治退本回俱乐部大厅后打训练木桩与跑 3D 找路：_exit_finished_dungeon 不再仅凭左上角绿血条判退本（俱乐部大厅也有绿血条），改为严格核验左上角无回廊/乌托邦面板后立即清空楼层态与 3D 地图，并在右上角识别到「大厅/城堡」时瞬时重置状态；2) 修复 1/6 晦暗庄园暗影树丛滑离主路反复撞树：放宽近脚大红箭头检测尺寸与范围，3D 连续失锁时直接借红箭头与四向实测开阔主路脱困回轨。",
+  "version": "2.9.9",
+  "published_at": "2026-12-21T00:55:25+08:00",
+  "notes": "v2.9.9 强化贸易战行情清洗与收益独立核算：1) 拦截并自动清洗跨行切页残影导致的离谱脏收购价（如 >3.2× 买价的异常报价）及「未知站点」记录；2) 单趟纯跑商利润与每日双倍委托任务奖励严格分开独立核算，遇到纯紫货暴利线高于委托总收益时优先跑纯跑商；3) 已身处 0%~1% 顶级紫货核心站高盈利时，不再为 3 跳外次级站点绕远跑偏。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "c8c842b556bde0878c148b481838e8c14852df36965399420c131aad0d4629e3",
-      "size": 9042195,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c8c842b556bd__app.exe",
-      "blob_path": "files/c8c842b556bd__app.exe",
+      "sha256": "e87b62565a3986a9daa5fe4fc111153e8b6a0ed28d7147f127b76f05a01084a7",
+      "size": 9044432,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e87b62565a39__app.exe",
+      "blob_path": "files/e87b62565a39__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/c8c842b556bd__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c8c842b556bd__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/e87b62565a39__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e87b62565a39__app.exe"
       ]
     }
   ],
