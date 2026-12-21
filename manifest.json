@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "version": "2.9.10",
-  "published_at": "2026-12-21T14:06:19+08:00",
-  "notes": "v2.9.10: 乌托邦剧院进层自动机械归零最远视距(根治滚轮视距漂移导致3D内点暴跌与撞墙转圈)；修复战后跨6帧重锁时高水位路标冻结在旧区引发的反复12×30°重锁；适配S2赛季每周进度1600上限(自动识别界面真实上限，打完1次困难即自动收工)；加固2/6意识岛屿防漏残怪、终局分区禁屏蔽盲滑、重复原地大转向绕栏脱困与空Boss台2分钟速退。",
+  "version": "2.9.11",
+  "published_at": "2026-12-21T23:08:16+08:00",
+  "notes": "v2.9.11 贸易战云端最佳策略双向同步 + 紫货波峰狙击：\n1. 新增云端实时策略文件（仅 ~12KB）：每次跑商自动拉取最新策略参数、全团共享紫货走廊榜与站点自产避让表（含廷根车站），无需等更新客户端即可热生效；本地实测发现更优走廊或新站特产时自动脱敏回传云端造福全员。\n2. 紫货波峰狙击：体力未接近上限时拒绝贱卖给平庸单，最多原地蹲守 3 轮 5 分钟调价抓低买高卖大波峰；体力 >=85% 自动放宽防溢出。\n3. 解除 60 体力迁徙锁死：20 体力即可顺路满仓带货撤离古堡等蓝绿低上限区，直奔雪山/花海等紫货核心走廊，并自动首探新解锁低税站。\n4. 乌托邦小修：补读楼层生态时无条件刷新对应 3D 地图，杜绝切层残留上一层地图。",
   "files": [
+    {
+      "path": "_internal/base_library.zip",
+      "sha256": "31a911b1ff9be396532a72fc3708e1134dad2ddd477b8feec19f1a0649069b7f",
+      "size": 1333717,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/31a911b1ff9b__base_library_08b7d3.zip",
+      "blob_path": "files/31a911b1ff9b__base_library_08b7d3.zip",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/31a911b1ff9b__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/31a911b1ff9b__base_library_08b7d3.zip"
+      ]
+    },
     {
       "path": "assets/lotm_banner.png",
       "sha256": "755bdccdead95cf2833df0d15c68006f50b15ed349a6eb9f5253f2a73e3a5367",
@@ -435,16 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "11988eea5d98db3ab636900309d9b3aec55226358f2beabb5e165660ccc910ab",
-      "size": 9047781,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/11988eea5d98__app.exe",
-      "blob_path": "files/11988eea5d98__app.exe",
+      "sha256": "a93f17c6912b7b6837ec264f212a2a5ec99601abd81907e4c95eda0bf0e12fbf",
+      "size": 9071041,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a93f17c6912b__app.exe",
+      "blob_path": "files/a93f17c6912b__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/11988eea5d98__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/11988eea5d98__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a93f17c6912b__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a93f17c6912b__app.exe"
       ]
     }
   ],
-  "delete": []
+  "delete": [],
+  "total_size": 269838323
 }
