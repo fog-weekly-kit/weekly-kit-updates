@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.9.9",
-  "published_at": "2026-12-21T00:55:25+08:00",
-  "notes": "v2.9.9 强化贸易战行情清洗与收益独立核算：1) 拦截并自动清洗跨行切页残影导致的离谱脏收购价（如 >3.2× 买价的异常报价）及「未知站点」记录；2) 单趟纯跑商利润与每日双倍委托任务奖励严格分开独立核算，遇到纯紫货暴利线高于委托总收益时优先跑纯跑商；3) 已身处 0%~1% 顶级紫货核心站高盈利时，不再为 3 跳外次级站点绕远跑偏。",
+  "version": "2.9.10",
+  "published_at": "2026-12-21T14:06:19+08:00",
+  "notes": "v2.9.10: 乌托邦剧院进层自动机械归零最远视距(根治滚轮视距漂移导致3D内点暴跌与撞墙转圈)；修复战后跨6帧重锁时高水位路标冻结在旧区引发的反复12×30°重锁；适配S2赛季每周进度1600上限(自动识别界面真实上限，打完1次困难即自动收工)；加固2/6意识岛屿防漏残怪、终局分区禁屏蔽盲滑、重复原地大转向绕栏脱困与空Boss台2分钟速退。",
   "files": [
     {
       "path": "assets/lotm_banner.png",
@@ -435,14 +435,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "e87b62565a3986a9daa5fe4fc111153e8b6a0ed28d7147f127b76f05a01084a7",
-      "size": 9044432,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/e87b62565a39__app.exe",
-      "blob_path": "files/e87b62565a39__app.exe",
+      "sha256": "11988eea5d98db3ab636900309d9b3aec55226358f2beabb5e165660ccc910ab",
+      "size": 9047781,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/11988eea5d98__app.exe",
+      "blob_path": "files/11988eea5d98__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/e87b62565a39__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/e87b62565a39__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/11988eea5d98__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/11988eea5d98__app.exe"
       ]
     }
   ],
