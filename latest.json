@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.9.11",
-  "published_at": "2026-12-21T23:08:16+08:00",
-  "notes": "v2.9.11 贸易战云端最佳策略双向同步 + 紫货波峰狙击：\n1. 新增云端实时策略文件（仅 ~12KB）：每次跑商自动拉取最新策略参数、全团共享紫货走廊榜与站点自产避让表（含廷根车站），无需等更新客户端即可热生效；本地实测发现更优走廊或新站特产时自动脱敏回传云端造福全员。\n2. 紫货波峰狙击：体力未接近上限时拒绝贱卖给平庸单，最多原地蹲守 3 轮 5 分钟调价抓低买高卖大波峰；体力 >=85% 自动放宽防溢出。\n3. 解除 60 体力迁徙锁死：20 体力即可顺路满仓带货撤离古堡等蓝绿低上限区，直奔雪山/花海等紫货核心走廊，并自动首探新解锁低税站。\n4. 乌托邦小修：补读楼层生态时无条件刷新对应 3D 地图，杜绝切层残留上一层地图。",
+  "version": "2.9.12",
+  "published_at": "2026-12-22T12:40:18+08:00",
+  "notes": "v2.9.12 乌托邦阵亡复苏死循环根治 + 贸易战双倍委托图谱顺路满仓：\n1. 根治乌托邦阵亡复苏 497 次死循环：检测到剩余复苏次数为 0 / 已用尽时直接退本结算；正常复活采用 3 级阶梯点击（图标→文字中心→Alt解锁+二次确认）并严格校验是否真回到副本 HUD；复活未生效绝不重置看门狗/不空校镜头，连续 3 次失败立即自动退本熔断重开。\n2. 贸易战双倍委托升级：当目标站超过 12 分钟无实时缓存时，自动用永久图谱精准估算顺路纯跑商收益并顺路满仓装货，绝不空仓跑委托或错失高收益委托。\n3. 持续支持云端最佳策略双向实时同步与紫货波峰狙击。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "31a911b1ff9be396532a72fc3708e1134dad2ddd477b8feec19f1a0649069b7f",
+      "sha256": "eb3c5801ffc2a53fd064efdc69242379380ddb93aaf1e808e51387fa73ac600c",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/31a911b1ff9b__base_library_08b7d3.zip",
-      "blob_path": "files/31a911b1ff9b__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/eb3c5801ffc2__base_library_08b7d3.zip",
+      "blob_path": "files/eb3c5801ffc2__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/31a911b1ff9b__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/31a911b1ff9b__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/eb3c5801ffc2__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/eb3c5801ffc2__base_library_08b7d3.zip"
       ]
     },
     {
@@ -447,17 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "a93f17c6912b7b6837ec264f212a2a5ec99601abd81907e4c95eda0bf0e12fbf",
-      "size": 9071041,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a93f17c6912b__app.exe",
-      "blob_path": "files/a93f17c6912b__app.exe",
+      "sha256": "9f962371a15a88b014eb0506fa8ce128ace5b222bf8f66e3b6a7fa331f57ed4f",
+      "size": 9074765,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9f962371a15a__app.exe",
+      "blob_path": "files/9f962371a15a__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a93f17c6912b__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a93f17c6912b__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9f962371a15a__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9f962371a15a__app.exe"
       ]
     }
   ],
   "delete": [],
-  "total_size": 269838323
+  "total_size": 269842047
 }
