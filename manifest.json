@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.9.13",
-  "published_at": "2026-12-22T13:27:42+08:00",
-  "notes": "v2.9.13 根治贸易战空车换站 + 云端波峰狙击线热调优至 5.2×：\n1. 彻底移除旧版 wait_or_reloc 盲目空车换站逻辑，杜绝蹲满 3 轮后空车耗体力乱跳进纯绿货站；所有跨区搬家统一走带盈利顺路货的 atlas_migrate，未刷出波峰时原地保留体力收手。\n2. 云端策略狙击线热调优为 5.2×负重（绿买红卖真波峰 4.6×），兼顾挡掉平庸单与稳吃紫货大波峰。\n3. 完整包含 v2.9.12 乌托邦阵亡复苏闭环校验与双倍委托图谱顺路满仓。",
+  "version": "2.9.14",
+  "published_at": "2026-12-22T17:31:32+08:00",
+  "notes": "v2.9.14 廷根中央紫货核心圈防外漂 + 2跳拓扑修正 + 跨公会自适应开图：\n1. 选线引入「目的地走廊续航加权」（云端热调参数 dest_continuation_weight=0.28），不再为单程多赚两三百从廷根/雪山紫货核心圈跳进无紫货死胡同站，稳锁廷根中央周边高频紫货循环。\n2. 修正 廷根中央 <-> 廷根港口 实测 2 跳（40 体力）拓扑误差，并更新廷根西北/东北/中央/车站实测紫货枢纽权重。\n3. 廷根/贝城新站首探税率门槛改为片区自适应（7% 税公会也能自动顺路探明廷根大学/廷根东南/廷根南并同步云端策略）。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "8c1d71ea9e7d6b59b4bbcc02d2d3ef7382785d05eb23dbd8f247b76acc29beb3",
+      "sha256": "3aff55527bf970439b3d3ae0bcc1fe187c1f301d4539f41ad9aeff2963de2d4b",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/8c1d71ea9e7d__base_library_08b7d3.zip",
-      "blob_path": "files/8c1d71ea9e7d__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3aff55527bf9__base_library_08b7d3.zip",
+      "blob_path": "files/3aff55527bf9__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/8c1d71ea9e7d__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8c1d71ea9e7d__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3aff55527bf9__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3aff55527bf9__base_library_08b7d3.zip"
       ]
     },
     {
@@ -447,17 +447,17 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "a9f45a7f561a1ba8182f2d71b71b62310d906838b46d7297454456068e15ed9a",
-      "size": 9073610,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a9f45a7f561a__app.exe",
-      "blob_path": "files/a9f45a7f561a__app.exe",
+      "sha256": "da3d435d66e399e4adacbfb48d6b7454f441a115f220fb1d91b612d71a1a5fa7",
+      "size": 9075008,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/da3d435d66e3__app.exe",
+      "blob_path": "files/da3d435d66e3__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a9f45a7f561a__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a9f45a7f561a__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/da3d435d66e3__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/da3d435d66e3__app.exe"
       ]
     }
   ],
   "delete": [],
-  "total_size": 269840892
+  "total_size": 269842290
 }
