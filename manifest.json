@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.9.15",
-  "published_at": "2026-12-23T12:31:18+08:00",
-  "notes": "v2.9.15 根治贸易战满仓未售触发委托折返 + 廷根东南三紫神站收录：\n1. 新增「满仓清仓路由器」：若车上仍有 >=35% 负重未清库存（如当前站亏本暂未售出，或当前站正是该货产地不收购），严禁顶着满仓接每日委托或重复采购，直接把存货运往 1~2 跳内最高价收货站清仓变现（连续 2 站未售自动放宽止损防永久卡死）。\n2. 每日委托新增剩余负重校验、防空跑购货校验及同轮防重复接单守卫。\n3. 内置知识库收录新探明的第二座三紫神站「廷根东南」（珐琅开信刀+琥珀虾干+蕾丝领花）及「廷根大学」。",
+  "version": "2.9.17",
+  "published_at": "2026-12-25T13:46:53+08:00",
+  "notes": "v2.9.17：① 新增「罪恶贝克兰德·射击俱乐部」全自动打靶并接入主界面序列，支持蓝靶/加号靶/金环沙漏靶识别、红三角避让、最终狂欢自动切散弹枪、首局灵敏度自校准与时装特效过滤，刷满每周 1000/2000 悬赏上限自动停；② 贸易战新增金货（雕花立式钢琴/黑珍珠鱼子酱）产销枢纽映射、卖出 7 屏全量扫价与贝城全站白名单；③ 乌托邦剧院支持「满周进度继续刷经验」并检测左上角每日满级锁自动停机。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "7da3c305ee1b0e509cf13113fd24893c5b6027fc48a6be7d38cbff9f54ea97b4",
+      "sha256": "04619d6013eacf8ce1d6b775a59f09d9a251a568d6bee4a100ceb177292f9751",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7da3c305ee1b__base_library_08b7d3.zip",
-      "blob_path": "files/7da3c305ee1b__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/04619d6013ea__base_library_08b7d3.zip",
+      "blob_path": "files/04619d6013ea__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/7da3c305ee1b__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7da3c305ee1b__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/04619d6013ea__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/04619d6013ea__base_library_08b7d3.zip"
       ]
     },
     {
@@ -435,29 +435,28 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "ed357ca1a00c2315f3ac5fab9b7cccd8747bc8cb78e4f5d5c4547ab82da1f88f",
-      "size": 3716,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ed357ca1a00c__readme.txt",
-      "blob_path": "files/ed357ca1a00c__readme.txt",
+      "sha256": "001f438aaea49b9b910916a26a1ccd50ff34ddaa117ae4c3390f1877ec42d105",
+      "size": 4547,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/001f438aaea4__readme.txt",
+      "blob_path": "files/001f438aaea4__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ed357ca1a00c__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ed357ca1a00c__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/001f438aaea4__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/001f438aaea4__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "68e5f981b7381ce55348d1a4044c4c89ecdd181d781675c9e72d8ee60f42b943",
-      "size": 9078496,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/68e5f981b738__app.exe",
-      "blob_path": "files/68e5f981b738__app.exe",
+      "sha256": "3e443ce90a893e4544a42e333eddf784d68844cdebe589685b267472177d98bb",
+      "size": 9111986,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3e443ce90a89__app.exe",
+      "blob_path": "files/3e443ce90a89__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/68e5f981b738__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/68e5f981b738__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3e443ce90a89__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3e443ce90a89__app.exe"
       ]
     }
   ],
-  "delete": [],
-  "total_size": 269845778
+  "delete": []
 }
