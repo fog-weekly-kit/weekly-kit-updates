@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.9.17",
-  "published_at": "2026-12-25T13:46:53+08:00",
-  "notes": "v2.9.17：① 新增「罪恶贝克兰德·射击俱乐部」全自动打靶并接入主界面序列，支持蓝靶/加号靶/金环沙漏靶识别、红三角避让、最终狂欢自动切散弹枪、首局灵敏度自校准与时装特效过滤，刷满每周 1000/2000 悬赏上限自动停；② 贸易战新增金货（雕花立式钢琴/黑珍珠鱼子酱）产销枢纽映射、卖出 7 屏全量扫价与贝城全站白名单；③ 乌托邦剧院支持「满周进度继续刷经验」并检测左上角每日满级锁自动停机。",
+  "version": "2.9.18",
+  "published_at": "2026-12-25T14:29:12+08:00",
+  "notes": "v2.9.18：① 修复贸易战停在古堡等低上限区时因波峰狙击门槛过高导致的原地死锁（当本地单程不达标且外部存在更优金/紫货走廊时，按剩余体力可跑趟数自动顺路满仓带货突围进廷根/雪山核心圈）；② 补全金货「秘酿黄金血酒」产地映射（廷根中央）与高权重枢纽评分。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "04619d6013eacf8ce1d6b775a59f09d9a251a568d6bee4a100ceb177292f9751",
+      "sha256": "7dde1a5bd18119e6f733bb91ddf4c64e8112bf5eb13eb89b0838d6f743485a02",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/04619d6013ea__base_library_08b7d3.zip",
-      "blob_path": "files/04619d6013ea__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7dde1a5bd181__base_library_08b7d3.zip",
+      "blob_path": "files/7dde1a5bd181__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/04619d6013ea__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/04619d6013ea__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/7dde1a5bd181__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7dde1a5bd181__base_library_08b7d3.zip"
       ]
     },
     {
@@ -447,14 +447,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "3e443ce90a893e4544a42e333eddf784d68844cdebe589685b267472177d98bb",
-      "size": 9111986,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3e443ce90a89__app.exe",
-      "blob_path": "files/3e443ce90a89__app.exe",
+      "sha256": "991edcbb711db329c8aa4d7d7305e427b53f02adfcadaa9b0b11487b0cd1993d",
+      "size": 9112433,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/991edcbb711d__app.exe",
+      "blob_path": "files/991edcbb711d__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3e443ce90a89__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3e443ce90a89__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/991edcbb711d__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/991edcbb711d__app.exe"
       ]
     }
   ],
