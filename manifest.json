@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.9.18",
-  "published_at": "2026-12-25T14:29:12+08:00",
-  "notes": "v2.9.18：① 修复贸易战停在古堡等低上限区时因波峰狙击门槛过高导致的原地死锁（当本地单程不达标且外部存在更优金/紫货走廊时，按剩余体力可跑趟数自动顺路满仓带货突围进廷根/雪山核心圈）；② 补全金货「秘酿黄金血酒」产地映射（廷根中央）与高权重枢纽评分。",
+  "version": "2.10.0",
+  "published_at": "2026-12-26T03:41:56+08:00",
+  "notes": "v2.10.0：① 新增「五月庄园团本」可选 AI 视觉模块（支持困难人机花园 3/3 + 城堡 3/3，进本自动按 Y 切 PVE 方案、6 大 Boss 视觉攻略、默认 0 喝药躲红圈、卡障自动迷茫的灵 NPC 传送）；② 支持本地 NVIDIA GPU（≥12GB 显存）一键从国内镜像按需下载 4B 视觉模型与通用 CUDA 引擎，以及远程共享推理模式（0 显存占用、免下载）；③ 清理失效的 ghfast.top 备用镜像，提升国内更新稳定性。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "7dde1a5bd18119e6f733bb91ddf4c64e8112bf5eb13eb89b0838d6f743485a02",
+      "sha256": "1113ddf0acd3c12ab5230e0c7edaa93ac0b892eab5076e6783805f08190bc6da",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7dde1a5bd181__base_library_08b7d3.zip",
-      "blob_path": "files/7dde1a5bd181__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/1113ddf0acd3__base_library_08b7d3.zip",
+      "blob_path": "files/1113ddf0acd3__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/7dde1a5bd181__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7dde1a5bd181__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/1113ddf0acd3__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/1113ddf0acd3__base_library_08b7d3.zip"
       ]
     },
     {
@@ -171,14 +171,14 @@
     },
     {
       "path": "packs/update_config.json",
-      "sha256": "5f80d697535e5a37fbfcb54be1acfc7d71856321bd836bd573a3cd171b989445",
-      "size": 398,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/5f80d697535e__update_config_a0bbd7.json",
-      "blob_path": "files/5f80d697535e__update_config_a0bbd7.json",
+      "sha256": "32c09743e65229b5c488eb880b5c823ef28a5b2d44a304c85de48d3b9afb76ae",
+      "size": 371,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/32c09743e652__update_config_a0bbd7.json",
+      "blob_path": "files/32c09743e652__update_config_a0bbd7.json",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/5f80d697535e__update_config_a0bbd7.json",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5f80d697535e__update_config_a0bbd7.json"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/32c09743e652__update_config_a0bbd7.json",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/32c09743e652__update_config_a0bbd7.json"
       ]
     },
     {
@@ -435,26 +435,25 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "001f438aaea49b9b910916a26a1ccd50ff34ddaa117ae4c3390f1877ec42d105",
-      "size": 4547,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/001f438aaea4__readme.txt",
-      "blob_path": "files/001f438aaea4__readme.txt",
+      "sha256": "676d6ca6d0ff885a902a7cd9dad498541b1076c836a65a24a591c4c690f82346",
+      "size": 5466,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/676d6ca6d0ff__readme.txt",
+      "blob_path": "files/676d6ca6d0ff__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/001f438aaea4__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/001f438aaea4__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/676d6ca6d0ff__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/676d6ca6d0ff__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "991edcbb711db329c8aa4d7d7305e427b53f02adfcadaa9b0b11487b0cd1993d",
-      "size": 9112433,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/991edcbb711d__app.exe",
-      "blob_path": "files/991edcbb711d__app.exe",
+      "sha256": "3a5c64874db8c053352e64b9153aaae4b73313026231056aed48d0fe315531fd",
+      "size": 9177585,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3a5c64874db8__app.exe",
+      "blob_path": "files/3a5c64874db8__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/991edcbb711d__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/991edcbb711d__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3a5c64874db8__app.exe"
       ]
     }
   ],

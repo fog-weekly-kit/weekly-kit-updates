@@ -5,7 +5,6 @@
     "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/manifest.json"
   ],
   "china_gh_proxies": [
-    "https://ghfast.top/",
     "https://gh-proxy.com/"
   ],
   "auto_check_on_start": true
