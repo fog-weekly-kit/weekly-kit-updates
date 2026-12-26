@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.10.1",
-  "published_at": "2026-12-26T11:34:43+08:00",
-  "notes": "v2.10.1：① 修复点击「五月庄园 AI 模型与设置」时因未定义主题色常量导致弹窗下半部分（含模型下载按钮）未渲染的紧急 Bug；② 在「五月庄园团本」任务行右侧新增醒目金色「⬇ 下载模型」快捷按钮，弹窗改为按模式切换卡片并自动适配 100%/125%/150% DPI 缩放；③ 增强 nvidia-smi 多路径查找，避免部分环境误报无 N 卡。",
+  "version": "2.10.2",
+  "published_at": "2026-12-26T11:36:41+08:00",
+  "notes": "v2.10.2：① 在「五月庄园团本」主界面任务条与 AI 设置弹窗显眼补充「仅困难·人机·再战模式可用」提示；② 补充模型体积较大（约 4.2 GB）的醒目提示，并在点击「一键下载」前增加二次确认弹窗提醒考虑好再下载（随时可卸载释放空间）。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "65fb34ba6506a0b6f2b187d921fd8f9583ba264c0a81d4290719878549d30b22",
+      "sha256": "73bd9f3182b0a1e6560da8dc691156808da42b45df92f49556e96f2df11ec2e4",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/65fb34ba6506__base_library_08b7d3.zip",
-      "blob_path": "files/65fb34ba6506__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/73bd9f3182b0__base_library_08b7d3.zip",
+      "blob_path": "files/73bd9f3182b0__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/65fb34ba6506__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/65fb34ba6506__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/73bd9f3182b0__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/73bd9f3182b0__base_library_08b7d3.zip"
       ]
     },
     {
@@ -435,25 +435,25 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "676d6ca6d0ff885a902a7cd9dad498541b1076c836a65a24a591c4c690f82346",
-      "size": 5466,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/676d6ca6d0ff__readme.txt",
-      "blob_path": "files/676d6ca6d0ff__readme.txt",
+      "sha256": "40e3805c80c49f86b905ad1f64be1f5e3061255259dbde905a99342693902111",
+      "size": 5602,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/40e3805c80c4__readme.txt",
+      "blob_path": "files/40e3805c80c4__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/676d6ca6d0ff__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/676d6ca6d0ff__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/40e3805c80c4__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/40e3805c80c4__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "4733330fcc8d5f893571bc1f36fdcf57a97aa976ec7d7212dcbc82d4570c3a89",
-      "size": 9179286,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4733330fcc8d__app.exe",
-      "blob_path": "files/4733330fcc8d__app.exe",
+      "sha256": "54ec93b99c3ed05f2ffc09abd44a2f4b4c28cf99ed3c47ca23e360f1ee70093d",
+      "size": 9179808,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/54ec93b99c3e__app.exe",
+      "blob_path": "files/54ec93b99c3e__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/4733330fcc8d__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/54ec93b99c3e__app.exe"
       ]
     }
   ],
