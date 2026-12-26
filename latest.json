@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "version": "2.10.2",
-  "published_at": "2026-12-26T11:36:41+08:00",
-  "notes": "v2.10.2：① 在「五月庄园团本」主界面任务条与 AI 设置弹窗显眼补充「仅困难·人机·再战模式可用」提示；② 补充模型体积较大（约 4.2 GB）的醒目提示，并在点击「一键下载」前增加二次确认弹窗提醒考虑好再下载（随时可卸载释放空间）。",
+  "version": "2.10.3",
+  "published_at": "2026-12-26T17:50:23+08:00",
+  "notes": "v2.10.3：① 五月庄园团本新增「固定团本 3D 航点图 + CPU Depth 深度走廊避障（0 显存）+ 全 4 座白雾传送拱门两段视觉精对中」混合导航，实测全自动打通花园 3/3 + 城堡 3/3；② 优化远近程/奶妈自动拉怪开怪、低 SAN 红边 Boss 血条过滤、暗场防误判卡死与通关自动退本；③ 修复过场动画「跳过」连点误开大地图及副本倒计时误识别为坐标的问题。",
   "files": [
     {
       "path": "_internal/base_library.zip",
@@ -435,25 +435,25 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "40e3805c80c49f86b905ad1f64be1f5e3061255259dbde905a99342693902111",
-      "size": 5602,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/40e3805c80c4__readme.txt",
-      "blob_path": "files/40e3805c80c4__readme.txt",
+      "sha256": "3a78916df2bf3d99687964a335a378662130688ae49c2c918f01dc4bdf7d1a47",
+      "size": 5683,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3a78916df2bf__readme.txt",
+      "blob_path": "files/3a78916df2bf__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/40e3805c80c4__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/40e3805c80c4__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3a78916df2bf__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3a78916df2bf__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "54ec93b99c3ed05f2ffc09abd44a2f4b4c28cf99ed3c47ca23e360f1ee70093d",
-      "size": 9179808,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/54ec93b99c3e__app.exe",
-      "blob_path": "files/54ec93b99c3e__app.exe",
+      "sha256": "401156a3751564e7deee86adbca72fbec242f9848597b3a455d92952ca349af3",
+      "size": 9200868,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/401156a37515__app.exe",
+      "blob_path": "files/401156a37515__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/54ec93b99c3e__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/401156a37515__app.exe"
       ]
     }
   ],
