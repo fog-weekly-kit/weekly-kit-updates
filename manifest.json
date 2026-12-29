@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.11.1",
-  "published_at": "2026-12-29T20:45:30+08:00",
-  "notes": "v2.11.1\n1. 贸易战完成每日双倍后继续跑商，直至体力不足一趟。最后一程按剩余体力估算收益，复核车队负重和体力。默认只用免费快速到达。\n2. 工坊卖货后复核周资产，俱乐部捐献复核完成数。改进射击目标定位。\n3. 改进乌托邦意识岛屿漏怪与卡点处理、进度恢复和结算识别。优化人机再战的传送、寻路及战斗恢复。\n4. 人机再战的本地模型、推理引擎和 CUDA 组件支持更多下载线路，自动测速和低速切换，校验断点后续传。下载页显示当前来源和速度，已有完整模型可复用。",
+  "version": "2.11.2",
+  "published_at": "2026-12-29T21:07:21+08:00",
+  "notes": "v2.11.2\n1. 贸易战按地图站名和菱形图标校准点击位置，支持普通站点和带收购列表的加高卡片。识别重叠控件并拖动地图，核对站名与前往按钮后才发车。点击未命中不再误判整片区域未解锁。\n2. 私有反馈通过授权编号和随机安装编号关联。开启自动反馈时，在授权确认后关联一次并附本次激活后的最近一份模型下载记录。关闭自动反馈可停用自动回传。\n3. 人机再战模型下载在慢速、切换、完成、取消或失败时反馈进度与速度，下载诊断不附截图。游戏反馈只在游戏位于前台时附打码画面。不会上传验证码原文或硬件指纹。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "81a21503888dc6fd8d5a9adb61abe3f726402703ba46507b83406f563e4832de",
+      "sha256": "4d71ee757ccaecff09b034e92e4bb105e08e71e92a4eb0fb63df8524c05d6f83",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/81a21503888d__base_library_08b7d3.zip",
-      "blob_path": "files/81a21503888d__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4d71ee757cca__base_library_08b7d3.zip",
+      "blob_path": "files/4d71ee757cca__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/81a21503888d__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/81a21503888d__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/4d71ee757cca__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4d71ee757cca__base_library_08b7d3.zip"
       ]
     },
     {
@@ -435,26 +435,26 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "f8b2c8124dc66187ff5ca47e3511363e56ea585843809917dd7f99db7bfdf497",
-      "size": 7814,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f8b2c8124dc6__readme.txt",
-      "blob_path": "files/f8b2c8124dc6__readme.txt",
+      "sha256": "7d366883e4a1a5fd53d5a5ab1c30c9519ac2eb8b3d1114e8406b13133a9f6992",
+      "size": 8203,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7d366883e4a1__readme.txt",
+      "blob_path": "files/7d366883e4a1__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/f8b2c8124dc6__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f8b2c8124dc6__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/7d366883e4a1__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7d366883e4a1__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "cd7bc20f7da434138c64b2f49b446f618166937a23b246375f48b9e7ea8b7df0",
-      "size": 9326553,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/cd7bc20f7da4__app.exe",
-      "blob_path": "files/cd7bc20f7da4__app.exe",
+      "sha256": "53839e62f484868a106aaa13cc0a3038452d09fef48d33cda9c91887e0d9294f",
+      "size": 9336164,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/53839e62f484__app.exe",
+      "blob_path": "files/53839e62f484__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/cd7bc20f7da4__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/cd7bc20f7da4__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/53839e62f484__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/53839e62f484__app.exe"
       ]
     }
   ],
