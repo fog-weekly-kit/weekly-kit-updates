@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.11.0",
-  "published_at": "2026-12-28T23:53:34+08:00",
-  "notes": "v2.11.0 更新：\n1. 新增 PVP 竞技场自动战斗（6v6 神座之争 / 12v12 命运时刻，纯 CPU）：支持治疗职业优先识别与界面三档模式切换（自动识别/治疗/攻击手）、自动读取个人技能键位、12v12 中央黄圈加分、6v6 优先跳过治疗与战士、治疗复活防连点及双段跳脱战；\n2. 贸易战重大升级：新增聊天频道（贸易战/俱乐部）定时行情雷达，自动解析全服高利播报并联动全图爆款产地追击；补全 S2 高价金货产地映射与廊道中位估值，修复高利廊道下委托反拉、到站超时与卡片点击异常导致提前退出问题；\n3. 修复城市暗面·射击俱乐部多局左偏锁死与顶部沙漏/右上靶遮挡，结束后自动回到秩序世界；\n4. 修复乌托邦剧场「装配方案存在空缺」弹窗阻塞，自动点击确认继续。\n",
+  "version": "2.11.1",
+  "published_at": "2026-12-29T20:45:30+08:00",
+  "notes": "v2.11.1\n1. 贸易战完成每日双倍后继续跑商，直至体力不足一趟。最后一程按剩余体力估算收益，复核车队负重和体力。默认只用免费快速到达。\n2. 工坊卖货后复核周资产，俱乐部捐献复核完成数。改进射击目标定位。\n3. 改进乌托邦意识岛屿漏怪与卡点处理、进度恢复和结算识别。优化人机再战的传送、寻路及战斗恢复。\n4. 人机再战的本地模型、推理引擎和 CUDA 组件支持更多下载线路，自动测速和低速切换，校验断点后续传。下载页显示当前来源和速度，已有完整模型可复用。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "1ac5a4a5eab32a614492f31c090b54e84549cda740f3c738f6d2c7b5a83e4209",
+      "sha256": "81a21503888dc6fd8d5a9adb61abe3f726402703ba46507b83406f563e4832de",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/1ac5a4a5eab3__base_library_08b7d3.zip",
-      "blob_path": "files/1ac5a4a5eab3__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/81a21503888d__base_library_08b7d3.zip",
+      "blob_path": "files/81a21503888d__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/1ac5a4a5eab3__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/1ac5a4a5eab3__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/81a21503888d__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/81a21503888d__base_library_08b7d3.zip"
       ]
     },
     {
@@ -435,26 +435,26 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "47bc936a2511e136a6bab958f8ec015185f7590012858bc5cc3ab8bb9d07533f",
-      "size": 7556,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/47bc936a2511__readme.txt",
-      "blob_path": "files/47bc936a2511__readme.txt",
+      "sha256": "f8b2c8124dc66187ff5ca47e3511363e56ea585843809917dd7f99db7bfdf497",
+      "size": 7814,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f8b2c8124dc6__readme.txt",
+      "blob_path": "files/f8b2c8124dc6__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/47bc936a2511__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/47bc936a2511__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/f8b2c8124dc6__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f8b2c8124dc6__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "f5fd91d749272167e65b2709fae58d6df6accd37d2dfe7b6239903eaaaff6d85",
-      "size": 9276213,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f5fd91d74927__app.exe",
-      "blob_path": "files/f5fd91d74927__app.exe",
+      "sha256": "cd7bc20f7da434138c64b2f49b446f618166937a23b246375f48b9e7ea8b7df0",
+      "size": 9326553,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/cd7bc20f7da4__app.exe",
+      "blob_path": "files/cd7bc20f7da4__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/f5fd91d74927__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f5fd91d74927__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/cd7bc20f7da4__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/cd7bc20f7da4__app.exe"
       ]
     }
   ],
