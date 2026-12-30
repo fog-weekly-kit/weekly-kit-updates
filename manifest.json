@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.11.2",
-  "published_at": "2026-12-29T21:07:21+08:00",
-  "notes": "v2.11.2\n1. 贸易战按地图站名和菱形图标校准点击位置，支持普通站点和带收购列表的加高卡片。识别重叠控件并拖动地图，核对站名与前往按钮后才发车。点击未命中不再误判整片区域未解锁。\n2. 私有反馈通过授权编号和随机安装编号关联。开启自动反馈时，在授权确认后关联一次并附本次激活后的最近一份模型下载记录。关闭自动反馈可停用自动回传。\n3. 人机再战模型下载在慢速、切换、完成、取消或失败时反馈进度与速度，下载诊断不附截图。游戏反馈只在游戏位于前台时附打码画面。不会上传验证码原文或硬件指纹。",
+  "version": "2.11.3",
+  "published_at": "2026-12-30T15:32:51+08:00",
+  "notes": "v2.11.3\n1. 竞技场治疗开场跟队，按附近队友和敌人的位置选择后排站位。离队时优先追上队友，贴身受压时避让和自保。\n2. 按实际技能键施放单体急救、群疗和减伤。修正 6v6 与 12v12 队伍栏识别，避免把战斗特效或冷却数字当作复活按钮，等待确认的队友不再重复点击。\n3. 治疗可在 PVP 设置中单独启用 SenseNova 远程走位辅助，默认关闭，使用已配置的再战服务。局数设为 0 可持续匹配，按 End 或 F10 停止。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "4d71ee757ccaecff09b034e92e4bb105e08e71e92a4eb0fb63df8524c05d6f83",
+      "sha256": "9b1db54479ca40be1f409cb3c195fc6b015c84a90909d2384743741199f6342a",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4d71ee757cca__base_library_08b7d3.zip",
-      "blob_path": "files/4d71ee757cca__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9b1db54479ca__base_library_08b7d3.zip",
+      "blob_path": "files/9b1db54479ca__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/4d71ee757cca__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4d71ee757cca__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9b1db54479ca__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9b1db54479ca__base_library_08b7d3.zip"
       ]
     },
     {
@@ -435,26 +435,26 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "7d366883e4a1a5fd53d5a5ab1c30c9519ac2eb8b3d1114e8406b13133a9f6992",
-      "size": 8203,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7d366883e4a1__readme.txt",
-      "blob_path": "files/7d366883e4a1__readme.txt",
+      "sha256": "0620fa39436f9651d2e847ee9d8bb9d51d6358ab78725f699faf105458c5d1bd",
+      "size": 8644,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0620fa39436f__readme.txt",
+      "blob_path": "files/0620fa39436f__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/7d366883e4a1__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7d366883e4a1__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0620fa39436f__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0620fa39436f__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "53839e62f484868a106aaa13cc0a3038452d09fef48d33cda9c91887e0d9294f",
-      "size": 9336164,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/53839e62f484__app.exe",
-      "blob_path": "files/53839e62f484__app.exe",
+      "sha256": "a9c6c3137be3afd4ea2d9be4e2c6c86c53caf1c8c8177ce875a33c8ca080f244",
+      "size": 9351540,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a9c6c3137be3__app.exe",
+      "blob_path": "files/a9c6c3137be3__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/53839e62f484__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/53839e62f484__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a9c6c3137be3__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a9c6c3137be3__app.exe"
       ]
     }
   ],
