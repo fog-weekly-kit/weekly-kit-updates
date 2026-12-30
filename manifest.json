@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.11.3",
-  "published_at": "2026-12-30T15:32:51+08:00",
-  "notes": "v2.11.3\n1. 竞技场治疗开场跟队，按附近队友和敌人的位置选择后排站位。离队时优先追上队友，贴身受压时避让和自保。\n2. 按实际技能键施放单体急救、群疗和减伤。修正 6v6 与 12v12 队伍栏识别，避免把战斗特效或冷却数字当作复活按钮，等待确认的队友不再重复点击。\n3. 治疗可在 PVP 设置中单独启用 SenseNova 远程走位辅助，默认关闭，使用已配置的再战服务。局数设为 0 可持续匹配，按 End 或 F10 停止。",
+  "version": "2.11.4",
+  "published_at": "2026-12-30T15:52:13+08:00",
+  "notes": "v2.11.4\n1. 12v12 治疗持续匹配会等结算场地关闭，确认回到大世界后自动重新排队，减少跨局地图异常。局数填 0 可持续匹配，按 End 或 F10 停止。\n2. 小地图暂时读不到本人箭头时，忽略边缘亮点，限制向前移动的时间，保留队伍栏治疗与复活检查。\n3. 包含 v2.11.3 的开场跟队、后排避让、按实际快捷键治疗、复活冷却保护和可选的远程 SenseNova 走位辅助。远程功能默认关闭，启用后使用再战设置的服务地址。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "9b1db54479ca40be1f409cb3c195fc6b015c84a90909d2384743741199f6342a",
+      "sha256": "d29e580152f7e0812e1f7a7161878279cabbde09ca92869193f8c93400abd537",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/9b1db54479ca__base_library_08b7d3.zip",
-      "blob_path": "files/9b1db54479ca__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d29e580152f7__base_library_08b7d3.zip",
+      "blob_path": "files/d29e580152f7__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/9b1db54479ca__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/9b1db54479ca__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/d29e580152f7__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d29e580152f7__base_library_08b7d3.zip"
       ]
     },
     {
@@ -435,26 +435,26 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "0620fa39436f9651d2e847ee9d8bb9d51d6358ab78725f699faf105458c5d1bd",
-      "size": 8644,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0620fa39436f__readme.txt",
-      "blob_path": "files/0620fa39436f__readme.txt",
+      "sha256": "31f15c1a9814da95b9c0be9ddb3353888159e3e241eb0a5da21b75a2d97b5f04",
+      "size": 8728,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/31f15c1a9814__readme.txt",
+      "blob_path": "files/31f15c1a9814__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0620fa39436f__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0620fa39436f__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/31f15c1a9814__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/31f15c1a9814__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "a9c6c3137be3afd4ea2d9be4e2c6c86c53caf1c8c8177ce875a33c8ca080f244",
-      "size": 9351540,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a9c6c3137be3__app.exe",
-      "blob_path": "files/a9c6c3137be3__app.exe",
+      "sha256": "18415707a3d696529d654a9c38226a0b057b13dfa5541a950431644b434f55d8",
+      "size": 9353407,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/18415707a3d6__app.exe",
+      "blob_path": "files/18415707a3d6__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a9c6c3137be3__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a9c6c3137be3__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/18415707a3d6__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/18415707a3d6__app.exe"
       ]
     }
   ],
