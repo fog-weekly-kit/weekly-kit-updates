@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.12.1",
-  "published_at": "2027-01-02T12:40:12+08:00",
-  "notes": "斗邪恶支持一键安装牌模。首次点击任务右侧的「下载并安装」，助手会检查运行环境，自动下载、校验并加载四个模型，无需打开浏览器或选择 ZIP。支持取消和断点续传。已安装的模型可直接复用，更新助手时不会自动下载牌模。",
+  "version": "2.12.2",
+  "published_at": "2027-01-02T13:43:42+08:00",
+  "notes": "修复斗邪恶「打满本周落子即停」在部分界面上读不到进度、直接跳过的问题。助手会根据落子图标的实际位置读取本周获取量，连续核对两次再开始。任务未完成时，日志会列出未完成的项目。无需重新下载牌模。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "c748ac1fa84b407c514a53a08f4b9ab5d4d553291a781a522ad9815ee042965e",
+      "sha256": "616bcf37907c27bf73dcfafbc89143f85123eb7e865c59d0ea1ff9ddca1c313a",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c748ac1fa84b__base_library_08b7d3.zip",
-      "blob_path": "files/c748ac1fa84b__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/616bcf37907c__base_library_08b7d3.zip",
+      "blob_path": "files/616bcf37907c__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/c748ac1fa84b__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c748ac1fa84b__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/616bcf37907c__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/616bcf37907c__base_library_08b7d3.zip"
       ]
     },
     {
@@ -579,14 +579,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "5fce77afd9e213041536b35aefd1a1d89f83f9d7e77e86d0b1ad15d2c145c3f9",
-      "size": 9455544,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/5fce77afd9e2__app.exe",
-      "blob_path": "files/5fce77afd9e2__app.exe",
+      "sha256": "f72001595a78c81faaa1699850d5ef9692d96c991abd489ec0ad9cf9823f3dc6",
+      "size": 9456515,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f72001595a78__app.exe",
+      "blob_path": "files/f72001595a78__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/5fce77afd9e2__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5fce77afd9e2__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/f72001595a78__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f72001595a78__app.exe"
       ]
     }
   ],
