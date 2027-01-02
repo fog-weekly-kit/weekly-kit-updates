@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.12.3",
-  "published_at": "2027-01-02T23:46:28+08:00",
-  "notes": "新增「救赎圣典·下卷」普通人机再战。在「人机再战 AI 设置」中勾选下卷，沿用现有再战模型。支持王庭追猎者和救赎蔷薇的入口、战斗与转场。按本周已开放的宝箱核实进度，满额后跳过。第三位首领尚未实测。本次不改变已有副本选择。",
+  "version": "2.12.4",
+  "published_at": "2027-01-03T01:09:22+08:00",
+  "notes": "贸易战新增「可以使用疾行药剂」选项。主界面贸易战任务行和自动跑商窗口同步设置，默认关闭，重启后保留。勾选后先用免费次数，再用已有药剂，每次只用 1 瓶。药剂不足或无法确认消耗时正常行驶，不花金镑购买。设置从下次启动跑商或任务队列时生效。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "d3140b9870a1c14919b004a83e8d95287433c58bdef2abb1466efbaf38318625",
+      "sha256": "7b502fe42b0536cc240125bb72ff2288a295bc17bed50341f2fba9747e79e7b8",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d3140b9870a1__base_library_08b7d3.zip",
-      "blob_path": "files/d3140b9870a1__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/7b502fe42b05__base_library_08b7d3.zip",
+      "blob_path": "files/7b502fe42b05__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/d3140b9870a1__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d3140b9870a1__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/7b502fe42b05__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/7b502fe42b05__base_library_08b7d3.zip"
       ]
     },
     {
@@ -579,14 +579,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "ba34bbca3c505eb8465f1835ffa0466d169b826e184823f4b9d3d54d160e565c",
-      "size": 9464135,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ba34bbca3c50__app.exe",
-      "blob_path": "files/ba34bbca3c50__app.exe",
+      "sha256": "8e9acf6d90da8d3a728532aa938d070b4b7547fdd96faedea6bdc58c77fdd74e",
+      "size": 9465134,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/8e9acf6d90da__app.exe",
+      "blob_path": "files/8e9acf6d90da__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ba34bbca3c50__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ba34bbca3c50__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/8e9acf6d90da__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/8e9acf6d90da__app.exe"
       ]
     }
   ],
