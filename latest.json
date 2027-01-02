@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.12.0",
-  "published_at": "2027-01-02T12:32:57+08:00",
-  "notes": "新增「斗邪恶」新手场自动打牌，默认关闭。可指定局数、连续留桌或打满本周落子，缺人时重新匹配。首次使用请打开斗邪恶设置，点击「浏览器下载」，再导入原始 ZIP，无需解压。牌模约 43.7 MB，使用 CPU 推理，不随更新下载，也不需要再战模型。\n6v6、12v12 在北京时间 02:00 至 10:00 暂停新匹配，修复休场后反复退团重试的问题。",
+  "version": "2.12.1",
+  "published_at": "2027-01-02T12:40:12+08:00",
+  "notes": "斗邪恶支持一键安装牌模。首次点击任务右侧的「下载并安装」，助手会检查运行环境，自动下载、校验并加载四个模型，无需打开浏览器或选择 ZIP。支持取消和断点续传。已安装的模型可直接复用，更新助手时不会自动下载牌模。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "0104c364ee5bfee994b3c1eeeef046a6e4048bca38b40402c3eac8e44ecc0211",
+      "sha256": "c748ac1fa84b407c514a53a08f4b9ab5d4d553291a781a522ad9815ee042965e",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0104c364ee5b__base_library_08b7d3.zip",
-      "blob_path": "files/0104c364ee5b__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c748ac1fa84b__base_library_08b7d3.zip",
+      "blob_path": "files/c748ac1fa84b__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0104c364ee5b__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0104c364ee5b__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/c748ac1fa84b__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c748ac1fa84b__base_library_08b7d3.zip"
       ]
     },
     {
@@ -567,26 +567,26 @@
     },
     {
       "path": "使用说明.txt",
-      "sha256": "c56691d0bfbb88b2808ef3b7f779840c58a53a5355317fc095600921dde6a4fb",
-      "size": 10168,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c56691d0bfbb__readme.txt",
-      "blob_path": "files/c56691d0bfbb__readme.txt",
+      "sha256": "2376c201db90f8a9bde9fa608cd55932c5aa204a257238eb86f9edeeca864f47",
+      "size": 10153,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/2376c201db90__readme.txt",
+      "blob_path": "files/2376c201db90__readme.txt",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/c56691d0bfbb__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c56691d0bfbb__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/2376c201db90__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/2376c201db90__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "a43dd42fb5aca0a603ac883610144537465a39c979ab4bb6be7429347e3beca2",
-      "size": 9452508,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a43dd42fb5ac__app.exe",
-      "blob_path": "files/a43dd42fb5ac__app.exe",
+      "sha256": "5fce77afd9e213041536b35aefd1a1d89f83f9d7e77e86d0b1ad15d2c145c3f9",
+      "size": 9455544,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/5fce77afd9e2__app.exe",
+      "blob_path": "files/5fce77afd9e2__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a43dd42fb5ac__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a43dd42fb5ac__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/5fce77afd9e2__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/5fce77afd9e2__app.exe"
       ]
     }
   ],
