@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.11.4",
-  "published_at": "2026-12-30T15:52:13+08:00",
-  "notes": "v2.11.4\n1. 12v12 治疗持续匹配会等结算场地关闭，确认回到大世界后自动重新排队，减少跨局地图异常。局数填 0 可持续匹配，按 End 或 F10 停止。\n2. 小地图暂时读不到本人箭头时，忽略边缘亮点，限制向前移动的时间，保留队伍栏治疗与复活检查。\n3. 包含 v2.11.3 的开场跟队、后排避让、按实际快捷键治疗、复活冷却保护和可选的远程 SenseNova 走位辅助。远程功能默认关闭，启用后使用再战设置的服务地址。",
+  "version": "2.12.0",
+  "published_at": "2027-01-02T12:32:57+08:00",
+  "notes": "新增「斗邪恶」新手场自动打牌，默认关闭。可指定局数、连续留桌或打满本周落子，缺人时重新匹配。首次使用请打开斗邪恶设置，点击「浏览器下载」，再导入原始 ZIP，无需解压。牌模约 43.7 MB，使用 CPU 推理，不随更新下载，也不需要再战模型。\n6v6、12v12 在北京时间 02:00 至 10:00 暂停新匹配，修复休场后反复退团重试的问题。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "d29e580152f7e0812e1f7a7161878279cabbde09ca92869193f8c93400abd537",
+      "sha256": "0104c364ee5bfee994b3c1eeeef046a6e4048bca38b40402c3eac8e44ecc0211",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d29e580152f7__base_library_08b7d3.zip",
-      "blob_path": "files/d29e580152f7__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0104c364ee5b__base_library_08b7d3.zip",
+      "blob_path": "files/0104c364ee5b__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/d29e580152f7__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d29e580152f7__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0104c364ee5b__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0104c364ee5b__base_library_08b7d3.zip"
       ]
     },
     {
@@ -434,27 +434,159 @@
       ]
     },
     {
-      "path": "使用说明.txt",
-      "sha256": "31f15c1a9814da95b9c0be9ddb3353888159e3e241eb0a5da21b75a2d97b5f04",
-      "size": 8728,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/31f15c1a9814__readme.txt",
-      "blob_path": "files/31f15c1a9814__readme.txt",
+      "path": "third_party/alphadou/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "size": 35149,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/3972dc9744f6__LICENSE_929aaf",
+      "blob_path": "files/3972dc9744f6__LICENSE_929aaf",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/31f15c1a9814__readme.txt",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/31f15c1a9814__readme.txt"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/3972dc9744f6__LICENSE_929aaf",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/3972dc9744f6__LICENSE_929aaf"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/NOTICE.md",
+      "sha256": "0e0f238bfa36378066434486cf132e0302718d7141a11573c20170911feb4c81",
+      "size": 1481,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/0e0f238bfa36__NOTICE_66f727.md",
+      "blob_path": "files/0e0f238bfa36__NOTICE_66f727.md",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/0e0f238bfa36__NOTICE_66f727.md",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/0e0f238bfa36__NOTICE_66f727.md"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/__init__.py",
+      "sha256": "740928103b7de4f82b1d6fa472f516f79f8b0d870a4a9452eed6512a4b74dbd0",
+      "size": 70,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/740928103b7d__init_4406e7.py",
+      "blob_path": "files/740928103b7d__init_4406e7.py",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/740928103b7d__init_4406e7.py",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/740928103b7d__init_4406e7.py"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/bid_model.py",
+      "sha256": "2b8b1350a71b795521573a964b095fe2da392df2d667cea2bfd9f64083450db3",
+      "size": 904,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/2b8b1350a71b__bid_model_ab908a.py",
+      "blob_path": "files/2b8b1350a71b__bid_model_ab908a.py",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/2b8b1350a71b__bid_model_ab908a.py",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/2b8b1350a71b__bid_model_ab908a.py"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/env_res.py",
+      "sha256": "6cae032d68596cbf1e38f7615341bd9b065e55235bd15b3118f66365995e61cb",
+      "size": 7667,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/6cae032d6859__env_res_688716.py",
+      "blob_path": "files/6cae032d6859__env_res_688716.py",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/6cae032d6859__env_res_688716.py",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/6cae032d6859__env_res_688716.py"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/game.py",
+      "sha256": "4d677f0f005167810b7d89fe628892b2a574f4920a6b450e1b6377cad096177b",
+      "size": 4330,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4d677f0f0051__game_1b606d.py",
+      "blob_path": "files/4d677f0f0051__game_1b606d.py",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/4d677f0f0051__game_1b606d.py",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4d677f0f0051__game_1b606d.py"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/models_res.py",
+      "sha256": "b8035025efdfd230e5c944c88bd0b1d356137d31f079db4457c4208da9f5e8be",
+      "size": 3600,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/b8035025efdf__models_res_39c8e0.py",
+      "blob_path": "files/b8035025efdf__models_res_39c8e0.py",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/b8035025efdf__models_res_39c8e0.py",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/b8035025efdf__models_res_39c8e0.py"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/move_detector.py",
+      "sha256": "ee143ace774477355b9aad3d9b74688679c3c6ba73601afadec3acd1a43b406e",
+      "size": 4046,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ee143ace7744__move_detector_2b5ec1.py",
+      "blob_path": "files/ee143ace7744__move_detector_2b5ec1.py",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ee143ace7744__move_detector_2b5ec1.py",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ee143ace7744__move_detector_2b5ec1.py"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/move_generator.py",
+      "sha256": "4cbed85965939874a9d13013c44640a50e7004163f3c5872afb8248684690483",
+      "size": 7800,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/4cbed8596593__move_generator_9f3088.py",
+      "blob_path": "files/4cbed8596593__move_generator_9f3088.py",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/4cbed8596593__move_generator_9f3088.py",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/4cbed8596593__move_generator_9f3088.py"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/move_selector.py",
+      "sha256": "eca6b1677def8575b33a77193d77553a91505cb128cc58ab13169a6c55e4ff4b",
+      "size": 3265,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/eca6b1677def__move_selector_27ced0.py",
+      "blob_path": "files/eca6b1677def__move_selector_27ced0.py",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/eca6b1677def__move_selector_27ced0.py",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/eca6b1677def__move_selector_27ced0.py"
+      ]
+    },
+    {
+      "path": "third_party/alphadou/utils.py",
+      "sha256": "fa32561e067b84903bb6a7a800384b0e38669ef58f1a3fb1aecd6e87770f3f7f",
+      "size": 826,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/fa32561e067b__utils_7e148c.py",
+      "blob_path": "files/fa32561e067b__utils_7e148c.py",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/fa32561e067b__utils_7e148c.py",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/fa32561e067b__utils_7e148c.py"
+      ]
+    },
+    {
+      "path": "使用说明.txt",
+      "sha256": "c56691d0bfbb88b2808ef3b7f779840c58a53a5355317fc095600921dde6a4fb",
+      "size": 10168,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/c56691d0bfbb__readme.txt",
+      "blob_path": "files/c56691d0bfbb__readme.txt",
+      "kind": "file",
+      "mirrors": [
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/c56691d0bfbb__readme.txt",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/c56691d0bfbb__readme.txt"
       ]
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "18415707a3d696529d654a9c38226a0b057b13dfa5541a950431644b434f55d8",
-      "size": 9353407,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/18415707a3d6__app.exe",
-      "blob_path": "files/18415707a3d6__app.exe",
+      "sha256": "a43dd42fb5aca0a603ac883610144537465a39c979ab4bb6be7429347e3beca2",
+      "size": 9452508,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/a43dd42fb5ac__app.exe",
+      "blob_path": "files/a43dd42fb5ac__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/18415707a3d6__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/18415707a3d6__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/a43dd42fb5ac__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/a43dd42fb5ac__app.exe"
       ]
     }
   ],
