@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "version": "2.12.2",
-  "published_at": "2027-01-02T13:43:42+08:00",
-  "notes": "修复斗邪恶「打满本周落子即停」在部分界面上读不到进度、直接跳过的问题。助手会根据落子图标的实际位置读取本周获取量，连续核对两次再开始。任务未完成时，日志会列出未完成的项目。无需重新下载牌模。",
+  "version": "2.12.3",
+  "published_at": "2027-01-02T23:46:28+08:00",
+  "notes": "新增「救赎圣典·下卷」普通人机再战。在「人机再战 AI 设置」中勾选下卷，沿用现有再战模型。支持王庭追猎者和救赎蔷薇的入口、战斗与转场。按本周已开放的宝箱核实进度，满额后跳过。第三位首领尚未实测。本次不改变已有副本选择。",
   "files": [
     {
       "path": "_internal/base_library.zip",
-      "sha256": "616bcf37907c27bf73dcfafbc89143f85123eb7e865c59d0ea1ff9ddca1c313a",
+      "sha256": "d3140b9870a1c14919b004a83e8d95287433c58bdef2abb1466efbaf38318625",
       "size": 1333717,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/616bcf37907c__base_library_08b7d3.zip",
-      "blob_path": "files/616bcf37907c__base_library_08b7d3.zip",
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/d3140b9870a1__base_library_08b7d3.zip",
+      "blob_path": "files/d3140b9870a1__base_library_08b7d3.zip",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/616bcf37907c__base_library_08b7d3.zip",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/616bcf37907c__base_library_08b7d3.zip"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/d3140b9870a1__base_library_08b7d3.zip",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/d3140b9870a1__base_library_08b7d3.zip"
       ]
     },
     {
@@ -579,14 +579,14 @@
     },
     {
       "path": "诡秘之主自动助手.exe",
-      "sha256": "f72001595a78c81faaa1699850d5ef9692d96c991abd489ec0ad9cf9823f3dc6",
-      "size": 9456515,
-      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/f72001595a78__app.exe",
-      "blob_path": "files/f72001595a78__app.exe",
+      "sha256": "ba34bbca3c505eb8465f1835ffa0466d169b826e184823f4b9d3d54d160e565c",
+      "size": 9464135,
+      "url": "https://raw.githubusercontent.com/fog-weekly-kit/weekly-kit-updates/main/files/ba34bbca3c50__app.exe",
+      "blob_path": "files/ba34bbca3c50__app.exe",
       "kind": "file",
       "mirrors": [
-        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/f72001595a78__app.exe",
-        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/f72001595a78__app.exe"
+        "https://weekly-kit-cdn.oss-cn-hangzhou.aliyuncs.com/files/ba34bbca3c50__app.exe",
+        "https://cdn.jsdelivr.net/gh/fog-weekly-kit/weekly-kit-updates@main/files/ba34bbca3c50__app.exe"
       ]
     }
   ],
